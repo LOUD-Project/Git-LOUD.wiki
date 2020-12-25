@@ -8,6 +8,7 @@ Player Resources
 - [Integrated Storage](Integrated-storage)
 - [LOUD Unit Additions](Loud-unit-additions)
 - [Structure Enhancements](Structure-enhancements)
+- [Zulan's Hotbuild](Zulan's-Hotbuild)
 
 ***
 
