@@ -6,7 +6,7 @@ The two big priorities of the overhaul are performance and the AI. Several chang
 
 The titular AI has been refined over several years to be aggressive, economically smart, opportunistic, and easy on the CPU. It is also highly customisable and has no reliance on intelligence cheats which offer it perfect map knowledge.
 
-The [list of changes from vanilla](List-of-changes-from-vanilla) will help you to understand what LOUD generally changes from the base game; if anything is not there, then it is unchanged from out-of-the-box Forged Alliance.
+The [list of changes from vanilla](Changes-from-Vanilla) will help you to understand what LOUD generally changes from the base game; if anything is not there, then it is unchanged from out-of-the-box Forged Alliance.
 
 LOUD is also a mod-pack of sorts; a number of third-party modifications have been rebalanced and reworked to work well with everything else included in this package. All of these mods get downloaded by the launcher; just enable them and play.
 
