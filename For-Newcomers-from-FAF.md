@@ -10,4 +10,4 @@ The [list of changes from vanilla](Changes-from-Vanilla) will help you to unders
 
 LOUD is also a mod-pack of sorts; a number of third-party modifications have been rebalanced and reworked to work well with everything else included in this package. All of these mods get downloaded by the launcher; just enable them and play.
 
-It is also worth mentioning the social aspect. The community which has formed around LOUD is PvE-oriented, since the aim is to test and be tested by the AI. It's probably smaller, but since there's no need to compete, it's become pretty friendly. Naturally, you can still play PvP with LOUD, and nothing will get in your way.
+It is also worth mentioning the social aspect. The community which has formed around LOUD is PvE-oriented, since the aim is to challenge and be challenged by the AI. It's probably smaller, but since there's no need to compete, it's become pretty friendly. Naturally, you can still play PvP with LOUD, and nothing will get in your way.
