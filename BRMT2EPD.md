@@ -1,0 +1,199 @@
+"Anode": Tech 2 Adv. Shielded PD/AA
+----
+<table align="right">
+    <thead>
+        <tr>
+            <th align="left" colspan="2">
+                <img align="left" title="Anode unit icon" src="icons/units/BRMT2EPD_icon.png" />Anode<br />Tech 2 Adv. Shielded PD/AA
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align="right"><strong>Source:</strong></td>
+            <td><a href="Total Mayhem for LOUD">Total Mayhem for LOUD</a></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>brmt2epd</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Faction:</strong></td>
+            <td>Cybran</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Tech level:</strong></td>
+            <td><img src="icons/T2.png" title="Tech 2" /> 2</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Health:</strong></td>
+            <td><img src="icons/health.png" title="Health" /> 2400 (+3/s)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Armour:</strong></td>
+            <td><code>Structure</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Shield health:</strong></td>
+            <td><img src="icons/shield.png" title="Shield" /> 2000 (+100/s)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Shield radius:</strong></td>
+            <td>1.4</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Energy cost:</strong></td>
+            <td><img src="icons/energy.png" title="Energy" /> 16500</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Mass cost:</strong></td>
+            <td><img src="icons/mass.png" title="Mass" /> 1800</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build time:</strong></td>
+            <td>1800 (<a href="#construction">Details</a>)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Maintenance cost:</strong></td>
+            <td><img src="icons/energy.png" title="Energy" /> 40/s</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Vision radius:</strong></td>
+            <td>34</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Water vision radius:</strong></td>
+            <td>10</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Motion type:</strong></td>
+            <td><code>RULEUMT_None</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Buildable layers:</strong></td>
+            <td>Land</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Weapons:</strong></td>
+            <td>1 (<a href="#weapons">Details</a>)</td>
+        </tr>
+    </tbody>
+</table>
+
+"Anode" is a Cybran structure unit included in *Total Mayhem for LOUD*.
+It is classified as a tech 2 adv. shielded pd/aa unit.
+The build description for this unit is:
+
+<blockquote>The Anode is a superior PD system - unique in the use of a bubble shield, allowing it to trade armor for quick traverse and the ability to engage air targets. With its Hi-V railgun, the Anode is truly high-end, and high cost.</blockquote>
+
+<details>
+<summary>Contents</summary>
+
+1. – <a href="#abilities">Abilities</a>
+2. – <a href="#adjacency">Adjacency</a>
+3. – <a href="#construction">Construction</a>
+4. – <a href="#order-capabilities">Order capabilities</a>
+5. – <a href="#weapons">Weapons</a>
+6. – <a href="#veteran-levels">Veteran levels</a>
+</details>
+
+### Abilities
+
+* Dual Role PD/Anti-Air
+
+### Adjacency
+This unit counts as `SIZE4` for adjacency effects from other structures. This theoretically means that it can be surrounded by exactly 4 structures the size of a standard tech 1 power generator, which is accurate; meaning it can get the maximum intended buff effects. 
+
+### Construction
+
+* <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 92/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="URL0208">Tech 2 T2 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 02:30 ‒ <img src="icons/energy.png" title="Energy" /> 110/s ‒ <img src="icons/mass.png" title="Mass" /> 12/s — Built by <a href="SRL0209">Tech 2 Field Engineer</a>
+* <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 138/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="SRS0219">Tech 2 Field Engineering Ship</a>
+* <img src="icons/time.png" title="Time" /> 00:30 ‒ <img src="icons/energy.png" title="Energy" /> 550/s ‒ <img src="icons/mass.png" title="Mass" /> 60/s — Built by <a href="URL0301">Tech 3 Support Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 138/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="URL0309">Tech 3 T3 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 01:40 ‒ <img src="icons/energy.png" title="Energy" /> 165/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="SRL0319">Tech 3 Field Engineer</a>
+* <img src="icons/time.png" title="Time" /> 01:21 ‒ <img src="icons/energy.png" title="Energy" /> 202/s ‒ <img src="icons/mass.png" title="Mass" /> 22/s — Built by <a href="SRS0319">Tech 3 Field Engineering Ship</a>
+* <img src="icons/time.png" title="Time" /> 00:36 ‒ <img src="icons/energy.png" title="Energy" /> 458/s ‒ <img src="icons/mass.png" title="Mass" /> 50/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
+* <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 138/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="SSA0001">Drone</a>
+* <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 92/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="ERL0001">Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 92/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="URL0001">Armored Command Unit</a>
+
+### Order capabilities
+The following orders can be issued to the unit:
+<table>
+<td><img float="left" src="icons/orders/attack.png" title="Attack" /></td>
+<td><img float="left" src="icons/orders/stop.png" title="Stop" /></td>
+<td><img float="left" src="icons/orders/stand-ground.png" title="Fire State" /></td>
+<tr>
+<td><img float="left" src="icons/orders/shield.png" title="Shield Toggle
+Turn the selected units shields on/off" /></td>
+</table>
+
+### Weapons
+<details>
+<summary>Ionized Plasma Cannon</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><error:Weapon hits high alt air and other stuff></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>DPS estimate:</strong></td>
+            <td>229 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>160 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage radius:</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td>50</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Min range:</strong></td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 0.7s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Buffs:</strong></td>
+            <td><code>STUN</code></td>
+        </tr>
+    </table>
+</p>
+</details>
+
+
+### Veteran levels
+Note: Each veteran level buff replaces the previous by default; values are shown here as written.
+
+1. 10 kills gives: <img src="icons/health.png" title="Health" /> +240 (+4/s) VisionRadius: 2
+2. 20 kills gives: <img src="icons/health.png" title="Health" /> +480 (+8/s) VisionRadius: 3
+3. 30 kills gives: <img src="icons/health.png" title="Health" /> +720 (+12/s) VisionRadius: 4
+4. 40 kills gives: <img src="icons/health.png" title="Health" /> +960 (+16/s) VisionRadius: 5
+5. 50 kills gives: <img src="icons/health.png" title="Health" /> +1200 (+20/s) VisionRadius: 6
+
+<table align="center">
+<td width="1215px">Categories : 
+<a href="_categories.CYBRAN">CYBRAN</a> · 
+<a href="_categories.TECH2">TECH2</a> · 
+<a href="_categories.ANTIAIR">ANTIAIR</a> · 
+<a href="_categories.DIRECTFIRE">DIRECTFIRE</a> · 
+<a href="_categories.STRUCTURE">STRUCTURE</a></td>
+</table>

@@ -1,0 +1,313 @@
+"MadBolo": Experimental Heavy Assault Mech
+----
+<table align="right">
+    <thead>
+        <tr>
+            <th align="left" colspan="2">
+                <img align="left" title="MadBolo unit icon" src="icons/units/BRMT3MCM2_icon.png" />MadBolo<br />Experimental Heavy Assault Mech
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align="right"><strong>Source:</strong></td>
+            <td><a href="Total Mayhem for LOUD">Total Mayhem for LOUD</a></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>brmt3mcm2</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Faction:</strong></td>
+            <td>Cybran</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Tech level:</strong></td>
+            <td><img src="icons/T4.png" title="Experimental" /> 4 (Experimental)</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Health:</strong></td>
+            <td><img src="icons/health.png" title="Health" /> 62000 (+20/s)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Armour:</strong></td>
+            <td><code>Experimental</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Energy cost:</strong></td>
+            <td><img src="icons/energy.png" title="Energy" /> 300000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Mass cost:</strong></td>
+            <td><img src="icons/mass.png" title="Mass" /> 23000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build time:</strong></td>
+            <td>30000 (<a href="#construction">Details</a>)</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Vision radius:</strong></td>
+            <td>34</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Water vision radius:</strong></td>
+            <td>21</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Motion type:</strong></td>
+            <td><code>RULEUMT_Amphibious</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Movement speed:</strong></td>
+            <td>2.9</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Weapons:</strong></td>
+            <td>6 (<a href="#weapons">Details</a>)</td>
+        </tr>
+    </tbody>
+</table>
+
+"MadBolo" is a Cybran seabed amphibious unit included in *Total Mayhem for LOUD*.
+It is classified as a experimental heavy assault mech unit.
+The build description for this unit is:
+
+<blockquote>The MadBolo is veritably an up-armoured and up-gunned Madcat. Be wary of its volatility.</blockquote>
+
+<details>
+<summary>Contents</summary>
+
+1. – <a href="#abilities">Abilities</a>
+2. – <a href="#construction">Construction</a>
+3. – <a href="#order-capabilities">Order capabilities</a>
+4. – <a href="#weapons">Weapons</a>
+5. – <a href="#veteran-levels">Veteran levels</a>
+</details>
+
+### Abilities
+
+* Amphibious
+
+### Construction
+
+* <img src="icons/time.png" title="Time" /> 08:20 ‒ <img src="icons/energy.png" title="Energy" /> 600/s ‒ <img src="icons/mass.png" title="Mass" /> 46/s — Built by <a href="URL0301">Tech 3 Support Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 10:00 ‒ <img src="icons/energy.png" title="Energy" /> 500/s ‒ <img src="icons/mass.png" title="Mass" /> 38/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
+* <img src="icons/time.png" title="Time" /> 33:20 ‒ <img src="icons/energy.png" title="Energy" /> 150/s ‒ <img src="icons/mass.png" title="Mass" /> 12/s — Built by <a href="SSA0001">Drone</a>
+* <img src="icons/time.png" title="Time" /> 50:00 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="ERL0001">Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 50:00 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="URL0001">Armored Command Unit</a>
+
+### Order capabilities
+The following orders can be issued to the unit:
+<table>
+<td><img float="left" src="icons/orders/move.png" title="Move" /></td>
+<td><img float="left" src="icons/orders/attack.png" title="Attack" /></td>
+<td><img float="left" src="icons/orders/patrol.png" title="Patrol" /></td>
+<td><img float="left" src="icons/orders/stop.png" title="Stop" /></td>
+<td><img float="left" src="icons/orders/guard.png" title="Assist" /></td>
+<td><img float="left" src="icons/orders/stand-ground.png" title="Fire State" /></td>
+<tr>
+<td><img float="left" src="icons/orders/pause.png" title="Pause Construction
+Pause/unpause current construction order" /></td>
+</table>
+
+### Weapons
+<details>
+<summary>Gauss Cannon</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>375 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage radius:</strong></td>
+            <td>2.5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage instances:</strong></td>
+            <td>32 projectiles</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td>50</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Min range:</strong></td>
+            <td>15</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 20.0s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>Gauss Cannon (×2)</summary>
+<p>
+    <table>
+        <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>DPS estimate:</strong></td>
+            <td>450 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>900 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage radius:</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td>41</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing arc:</strong></td>
+            <td>90°</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 2.0s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>AutoCannon</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>DPS estimate:</strong></td>
+            <td>200 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>30 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage instances:</strong></td>
+            <td>2 projectiles</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td>36</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 0.3s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>Microwave Laser</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><br />(Anti-Surface, Low-Altidude Anti-Air)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>DPS estimate:</strong></td>
+            <td>300 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>75 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage instances:</strong></td>
+            <td>2 beam collisions</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td>36</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 0.3s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cost:</strong></td>
+            <td><img src="icons/energy.png" title="Energy" /> 100 (200/s for 0.5s)</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>Death Nuke</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>6000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage radius:</strong></td>
+            <td>8</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Flags:</strong></td>
+            <td>Damage friendly</td>
+        </tr>
+    </table>
+</p>
+</details>
+
+
+### Veteran levels
+Note: Each veteran level buff replaces the previous by default; values are shown here as written.
+
+1. 25 kills gives: <img src="icons/health.png" title="Health" /> +6200 (+15/s)
+2. 50 kills gives: <img src="icons/health.png" title="Health" /> +12400 (+30/s)
+3. 75 kills gives: <img src="icons/health.png" title="Health" /> +18600 (+45/s)
+4. 100 kills gives: <img src="icons/health.png" title="Health" /> +24800 (+60/s)
+5. 125 kills gives: <img src="icons/health.png" title="Health" /> +31000 (+75/s)
+
+<table align="center">
+<td width="1215px">Categories : 
+<a href="_categories.CYBRAN">CYBRAN</a> · 
+<a href="_categories.EXPERIMENTAL">EXPERIMENTAL</a> · 
+<a href="_categories.MOBILE">MOBILE</a> · 
+<a href="_categories.DIRECTFIRE">DIRECTFIRE</a> · 
+<a href="_categories.LAND">LAND</a></td>
+</table>

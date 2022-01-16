@@ -1,0 +1,102 @@
+<table align="right">
+    <thead>
+        <tr>
+            <th colspan="2">
+                Research & Daiquiris - LOUD Edition
+            </th>
+        </tr>
+        <tr>
+            <th colspan="2">
+                <img src="images/mods/research-&-daiquiris---loud-edition.png" width="256px" />
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td align="right"><strong>Author:</strong></td>
+            <td>Balthazar</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Version:</strong></td>
+            <td>0.5</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
+        <tr>
+            <td align="right"><strong>UEF:</strong></td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Aeon:</strong></td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Cybran:</strong></td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Seraphim:</strong></td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Total:</strong></td>
+            <td>20</td>
+        </tr>
+    </tbody>
+</table>
+
+***Research & Daiquiris - LOUD Edition*** is a mod by Balthazar. Its mod menu description is:
+<blockquote>Separates the hardware and software for tech levels, and adds research for unlocking tech tevels and units.</blockquote>
+Version 0.5 contains the following units:
+
+## UEF
+
+### Tech 1
+<a href="SEB1101" title="Turbine"><img src="icons/units/SEB1101_icon.png" /></a>
+<a href="SEB9101" title="Tyson Campus"><img src="icons/units/SEB9101_icon.png" /></a>
+
+### Tech 2
+<a href="SEB1201" title="EG–100 Fusion Reactor"><img src="icons/units/SEB1201_icon.png" /></a>
+<a href="SEB9201" title="Sagan Campus"><img src="icons/units/SEB9201_icon.png" /></a>
+
+### Tech 3
+<a href="SEB9301" title="Hawking Campus"><img src="icons/units/SEB9301_icon.png" /></a>
+
+## Aeon
+
+### Tech 1
+<a href="SAB1101" title="Lamp"><img src="icons/units/SAB1101_icon.png" /></a>
+<a href="SAB9101" title="Insight"><img src="icons/units/SAB9101_icon.png" /></a>
+
+### Tech 2
+<a href="SAB1201" title="SAB1201"><img src="icons/units/SAB1201_icon.png" /></a>
+<a href="SAB9201" title="Guidance"><img src="icons/units/SAB9201_icon.png" /></a>
+
+### Tech 3
+<a href="SAB9301" title="Enlightenment"><img src="icons/units/SAB9301_icon.png" /></a>
+
+## Cybran
+
+### Tech 1
+<a href="SRB1101" title="W.A.T"><img src="icons/units/SRB1101_icon.png" /></a>
+<a href="SRB9101" title="Einstein Facility"><img src="icons/units/SRB9101_icon.png" /></a>
+
+### Tech 2
+<a href="SRB1201" title="SRB1201"><img src="icons/units/SRB1201_icon.png" /></a>
+<a href="SRB9201" title="Schrodinger Facility"><img src="icons/units/SRB9201_icon.png" /></a>
+
+### Tech 3
+<a href="SRB9301" title="Heisenberg Facility"><img src="icons/units/SRB9301_icon.png" /></a>
+
+## Seraphim
+
+### Tech 1
+<a href="SSB1101" title="Uyalai"><img src="icons/units/SSB1101_icon.png" /></a>
+<a href="SSB9101" title="Iyathlabistle"><img src="icons/units/SSB9101_icon.png" /></a>
+
+### Tech 2
+<a href="SSB1201" title="Uya-iya"><img src="icons/units/SSB1201_icon.png" /></a>
+<a href="SSB9201" title="Iyathlab"><img src="icons/units/SSB9201_icon.png" /></a>
+
+### Tech 3
+<a href="SSB9301" title="Iyathluub"><img src="icons/units/SSB9301_icon.png" /></a>
