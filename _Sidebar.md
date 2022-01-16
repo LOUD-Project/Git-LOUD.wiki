@@ -1,9 +1,5 @@
 <table>
-<tr><th>
-
-[LOUD Wiki Home](Home)
-
-<tr><td>
+<tr><th width="269px"><a href=Home>LOUD Wiki Home</a><tr><td>
 
 - [Game Setup Tips](Game-setup-tips)
 - [EvenFlow](Evenflow)
@@ -12,11 +8,14 @@
 - [Structure Enhancements](Structure-enhancements)
 - [Zulan's Hotbuild](Zulan's-Hotbuild)
 
-<tr><td>
+</table>
 
 <details markdown="1">
 <summary>[Show] Other Topics</summary>
 <p>
+<table>
+<tr>
+<td width="269px">
 
 - [Changes from Vanilla](Changes-from-Vanilla)
 - [For Newcomers from FAF](For-Newcomers-from-FAF)
@@ -26,10 +25,11 @@
 - [Troubleshooting](Troubleshooting)
 - [Unit Mechanics In Detail](Unit-Mechanics-In-Detail)
 
+</table>
 </details>
 
-<tr><th>Unit pages
-<tr><td>
+<table>
+<tr><th width="269px">Unit pages</table>
 
 <brewwikisidebar>
 <details markdown="1">
