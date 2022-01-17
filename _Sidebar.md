@@ -1019,7 +1019,7 @@
 <summary>Seraphim</summary>
 <p>
 
-* <a href="xSS0403" title="Vergra">Experimental Medium AA Cruiser</a>
+* <a href="XSS0403" title="Vergra">Experimental Medium AA Cruiser</a>
 * <a href="XSBSSG02" title="Thanatos">Experimental Squareshield & Storage</a>
 * <a href="XSBSSG01" title="Thanatos">Experimental Squareshield</a>
 * <a href="WSL0405" title="Echibum">Experimental Ultra Heavy Hover Tank</a>

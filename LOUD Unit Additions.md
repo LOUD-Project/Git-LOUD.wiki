@@ -103,4 +103,4 @@ Version 5.4 contains the following units:
 <a href="XSB8765" title="Hala-Vishual"><img src="icons/units/XSB8765_icon.png" /></a>
 <a href="XSBSSG01" title="Thanatos"><img src="icons/units/XSBSSG01_icon.png" /></a>
 <a href="XSBSSG02" title="Thanatos"><img src="icons/units/XSBSSG02_icon.png" /></a>
-<a href="xSS0403" title="Vergra"><img src="icons/units/xSS0403_icon.png" /></a>
+<a href="XSS0403" title="Vergra"><img src="icons/units/XSS0403_icon.png" /></a>
