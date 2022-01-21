@@ -1,3 +1,36 @@
+<table>
+<tr><th width="269px"><a href=Home>LOUD Wiki Home</a><tr><td>
+
+- [Game Setup Tips](Game-setup-tips)
+- [EvenFlow](Evenflow)
+- [Integrated Storage](Integrated-storage)
+- [LOUD Unit Additions](Loud-unit-additions)
+- [Structure Enhancements](Structure-enhancements)
+- [Zulan's Hotbuild](Zulan's-Hotbuild)
+
+</table>
+
+<details markdown="1">
+<summary>[Show] Other Topics</summary>
+<p>
+<table>
+<tr>
+<td width="269px">
+
+- [Changes from Vanilla](Changes-from-Vanilla)
+- [For Newcomers from FAF](For-Newcomers-from-FAF)
+- [Git and GitHub Tutorials](Git-and-GitHub-Tutorials)
+- [LOUD Balance Mini Mods](LOUD-Balance-Mini-Mods)
+- [LOUD Map Options Specification](LOUD-Map-Options-Specification)
+- [Troubleshooting](Troubleshooting)
+- [Unit Mechanics In Detail](Unit-Mechanics-In-Detail)
+
+</table>
+</details>
+
+<table>
+<tr><th width="269px">Unit pages</table>
+
 <brewwikisidebar>
 <details markdown="1">
 <summary>[Show] <a href="LOUD">LOUD</a></summary>
