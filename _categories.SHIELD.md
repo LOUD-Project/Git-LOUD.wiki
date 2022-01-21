@@ -4,7 +4,7 @@ Units with the <code>SHIELD</code> category.
         <td><a href="UAB4202"><img src="icons/units/UAB4202_icon.png" width="21px" /></a></td>
         <td><code>uab4202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB4202">Shield of Light: Tech 2 Standard Shield Generator</a></td>
+        <td><a href="UAB4202">Shield of Light: Tech 2 Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="UAL0307"><img src="icons/units/UAL0307_icon.png" width="21px" /></a></td>
@@ -16,7 +16,7 @@ Units with the <code>SHIELD</code> category.
         <td><a href="UEB4202"><img src="icons/units/UEB4202_icon.png" width="21px" /></a></td>
         <td><code>ueb4202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB4202">SD - Pulse: Tech 2 Standard Shield Generator</a></td>
+        <td><a href="UEB4202">SD - Pulse: Tech 2 Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="UEL0307"><img src="icons/units/UEL0307_icon.png" width="21px" /></a></td>
@@ -28,25 +28,25 @@ Units with the <code>SHIELD</code> category.
         <td><a href="URB4202"><img src="icons/units/URB4202_icon.png" width="21px" /></a></td>
         <td><code>urb4202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB4202">ED1: Tech 2 Basic Shield Generator</a></td>
+        <td><a href="URB4202">ED1: Tech 2 Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="URB4204"><img src="icons/units/URB4204_icon.png" width="21px" /></a></td>
         <td><code>urb4204</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB4204">ED2: Tech 2 Improved Shield Generator</a></td>
+        <td><a href="URB4204">ED2: Tech 2 Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="URB4205"><img src="icons/units/URB4205_icon.png" width="21px" /></a></td>
         <td><code>urb4205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB4205">ED3: Tech 2 Improved Shield Generator</a></td>
+        <td><a href="URB4205">ED3: Tech 2 Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="URB4206"><img src="icons/units/URB4206_icon.png" width="21px" /></a></td>
         <td><code>urb4206</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB4206">ED4: Tech 2 Improved Shield Generator</a></td>
+        <td><a href="URB4206">ED4: Tech 2 Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="WRL0207"><img src="icons/units/WRL0207_icon.png" width="21px" /></a></td>
@@ -64,7 +64,7 @@ Units with the <code>SHIELD</code> category.
         <td><a href="XSB4202"><img src="icons/units/XSB4202_icon.png" width="21px" /></a></td>
         <td><code>xsb4202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB4202">Atha: Tech 2 Basic Shield Generator</a></td>
+        <td><a href="XSB4202">Atha: Tech 2 Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="SEB4303"><img src="icons/units/SEB4303_icon.png" width="21px" /></a></td>
@@ -88,7 +88,7 @@ Units with the <code>SHIELD</code> category.
         <td><a href="UAL0308"><img src="icons/units/UAL0308_icon.png" width="21px" /></a></td>
         <td><code>ual0308</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0308">Refuge: Tech 3 Hvy Mobile Shield Generator</a></td>
+        <td><a href="UAL0308">Refuge: Tech 3 Mobile Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="UEB4301"><img src="icons/units/UEB4301_icon.png" width="21px" /></a></td>
@@ -106,13 +106,13 @@ Units with the <code>SHIELD</code> category.
         <td><a href="UEL0308"><img src="icons/units/UEL0308_icon.png" width="21px" /></a></td>
         <td><code>uel0308</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0308">Veloshield: Tech 3 Amphibious Mobile Shield</a></td>
+        <td><a href="UEL0308">Veloshield: Tech 3 Mobile Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="URB4207"><img src="icons/units/URB4207_icon.png" width="21px" /></a></td>
         <td><code>urb4207</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB4207">ED5: Tech 3 Heavy Shield Generator</a></td>
+        <td><a href="URB4207">ED5: Tech 3 Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="URB4303"><img src="icons/units/URB4303_icon.png" width="21px" /></a></td>
@@ -136,7 +136,7 @@ Units with the <code>SHIELD</code> category.
         <td><a href="XSL0307"><img src="icons/units/XSL0307_icon.png" width="21px" /></a></td>
         <td><code>xsl0307</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0307">Athanah: Tech 3 Hover Shield Generator</a></td>
+        <td><a href="XSL0307">Athanah: Tech 3 Mobile Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="SAB4401"><img src="icons/units/SAB4401_icon.png" width="21px" /></a></td>

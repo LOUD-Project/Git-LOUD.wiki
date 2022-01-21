@@ -92,9 +92,9 @@ It is classified as a tech 1 assault bot unit.
 
 ### Construction
 
-* <img src="icons/time.png" title="Time" /> 00:21 ‒ <img src="icons/energy.png" title="Energy" /> 61/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="UAB0101">Tech 1 Basic Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:12 ‒ <img src="icons/energy.png" title="Energy" /> 107/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="UAB0201">Tech 2 Improved Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:08 ‒ <img src="icons/energy.png" title="Energy" /> 153/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="UAB0301">Tech 3 Advanced Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:21 ‒ <img src="icons/energy.png" title="Energy" /> 61/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="UAB0101">Tech 1 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:12 ‒ <img src="icons/energy.png" title="Energy" /> 107/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="UAB0201">Tech 2 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:08 ‒ <img src="icons/energy.png" title="Energy" /> 153/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="UAB0301">Tech 3 Land Factory</a>
 * <img src="icons/time.png" title="Time" /> 00:05 ‒ <img src="icons/energy.png" title="Energy" /> 245/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="UAB0304">Tech 3 Quantum Gateway</a>
 * <img src="icons/time.png" title="Time" /> 00:17 ‒ <img src="icons/energy.png" title="Energy" /> 76/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:56 ‒ <img src="icons/energy.png" title="Energy" /> 23/s ‒ <img src="icons/mass.png" title="Mass" /> 3/s — Built by <a href="SSA0001">Drone</a>

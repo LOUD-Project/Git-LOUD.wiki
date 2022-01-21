@@ -28,25 +28,25 @@ Units with the <code>ANTINAVY</code> category.
         <td><a href="UAB2109"><img src="icons/units/UAB2109_icon.png" width="21px" /></a></td>
         <td><code>uab2109</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB2109">Tide: Tech 1 Basic Torpedo Launcher</a></td>
+        <td><a href="UAB2109">Tide: Tech 1 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="UEB2109"><img src="icons/units/UEB2109_icon.png" width="21px" /></a></td>
         <td><code>ueb2109</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2109">DN1: Tech 1 Basic Torpedo Launcher</a></td>
+        <td><a href="UEB2109">DN1: Tech 1 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="URB2109"><img src="icons/units/URB2109_icon.png" width="21px" /></a></td>
         <td><code>urb2109</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB2109">Scuttle: Tech 1 Basic Torpedo Launcher</a></td>
+        <td><a href="URB2109">Scuttle: Tech 1 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="XSB2109"><img src="icons/units/XSB2109_icon.png" width="21px" /></a></td>
         <td><code>xsb2109</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2109">Sou-atha: Tech 1 Basic Torpedo Launcher</a></td>
+        <td><a href="XSB2109">Sou-atha: Tech 1 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="UAA0204"><img src="icons/units/UAA0204_icon.png" width="21px" /></a></td>
@@ -58,7 +58,7 @@ Units with the <code>ANTINAVY</code> category.
         <td><a href="UAB2205"><img src="icons/units/UAB2205_icon.png" width="21px" /></a></td>
         <td><code>uab2205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB2205">Wave Break: Tech 2 Improved Torpedo Launcher</a></td>
+        <td><a href="UAB2205">Wave Break: Tech 2 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="UEA0204"><img src="icons/units/UEA0204_icon.png" width="21px" /></a></td>
@@ -70,7 +70,7 @@ Units with the <code>ANTINAVY</code> category.
         <td><a href="UEB2205"><img src="icons/units/UEB2205_icon.png" width="21px" /></a></td>
         <td><code>ueb2205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2205">Tsunami: Tech 2 Improved Torpedo Launcher</a></td>
+        <td><a href="UEB2205">Tsunami: Tech 2 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="UES0206"><img src="icons/units/UES0206_icon.png" width="21px" /></a></td>
@@ -88,7 +88,7 @@ Units with the <code>ANTINAVY</code> category.
         <td><a href="URB2205"><img src="icons/units/URB2205_icon.png" width="21px" /></a></td>
         <td><code>urb2205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB2205">Tentacle: Tech 2 Improved Torpedo Launcher</a></td>
+        <td><a href="URB2205">Nanite Torpedo Array: Tech 2 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="XES0102"><img src="icons/units/XES0102_icon.png" width="21px" /></a></td>
@@ -106,7 +106,7 @@ Units with the <code>ANTINAVY</code> category.
         <td><a href="XSB2205"><img src="icons/units/XSB2205_icon.png" width="21px" /></a></td>
         <td><code>xsb2205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2205">Uosthu: Tech 2 Improved Torpedo Launcher</a></td>
+        <td><a href="XSB2205">Uosthu: Tech 2 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="SAB2308"><img src="icons/units/SAB2308_icon.png" width="21px" /></a></td>
@@ -148,7 +148,7 @@ Units with the <code>ANTINAVY</code> category.
         <td><a href="XAA0306"><img src="icons/units/XAA0306_icon.png" width="21px" /></a></td>
         <td><code>xaa0306</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAA0306">Solace: Tech 3 Advanced Torpedo Bomber</a></td>
+        <td><a href="XAA0306">Solace: Tech 3 Torpedo Bomber</a></td>
     </tr>
     <tr>
         <td><a href="XRB2308"><img src="icons/units/XRB2308_icon.png" width="21px" /></a></td>

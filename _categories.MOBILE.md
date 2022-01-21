@@ -118,7 +118,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UAL0101"><img src="icons/units/UAL0101_icon.png" width="21px" /></a></td>
         <td><code>ual0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0101">Spirit: Tech 1 Hover Scout</a></td>
+        <td><a href="UAL0101">Spirit: Tech 1 Land Scout</a></td>
     </tr>
     <tr>
         <td><a href="UAL0103"><img src="icons/units/UAL0103_icon.png" width="21px" /></a></td>
@@ -154,13 +154,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UAL0201"><img src="icons/units/UAL0201_icon.png" width="21px" /></a></td>
         <td><code>ual0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0201">Aurora: Tech 1 Light HoverTank</a></td>
+        <td><a href="UAL0201">Aurora: Tech 1 Light Tank</a></td>
     </tr>
     <tr>
         <td><a href="UAS0102"><img src="icons/units/UAS0102_icon.png" width="21px" /></a></td>
         <td><code>uas0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0102">Shard: Tech 1 AA Support Boat</a></td>
+        <td><a href="UAS0102">Shard: Tech 1 Attack Boat</a></td>
     </tr>
     <tr>
         <td><a href="UAS0103"><img src="icons/units/UAS0103_icon.png" width="21px" /></a></td>
@@ -172,19 +172,19 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UAS0203"><img src="icons/units/UAS0203_icon.png" width="21px" /></a></td>
         <td><code>uas0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0203">Sylph: Tech 1 Submarine</a></td>
+        <td><a href="UAS0203">Sylph: Tech 1 Attack Submarine</a></td>
     </tr>
     <tr>
         <td><a href="UEA0001"><img src="icons/units/UEA0001_icon.png" width="21px" /></a></td>
         <td><code>uea0001</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0001">C-D1 "Rover": Tech 1 Engineer Drone</a></td>
+        <td><a href="UEA0001">C-D1 "Rover": Tech 1 Engineering Drone</a></td>
     </tr>
     <tr>
         <td><a href="UEA0003"><img src="icons/units/UEA0003_icon.png" width="21px" /></a></td>
         <td><code>uea0003</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0003">C-D2 "Rover": Tech 1 Engineer Drone</a></td>
+        <td><a href="UEA0003">C-D2 "Rover": Tech 1 Engineering Drone</a></td>
     </tr>
     <tr>
         <td><a href="UEA0101"><img src="icons/units/UEA0101_icon.png" width="21px" /></a></td>
@@ -208,7 +208,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UEA0107"><img src="icons/units/UEA0107_icon.png" width="21px" /></a></td>
         <td><code>uea0107</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0107">Courier: Tech 1 Light Air Transport</a></td>
+        <td><a href="UEA0107">C-6 Courier: Tech 1 Light Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="UEL0101"><img src="icons/units/UEL0101_icon.png" width="21px" /></a></td>
@@ -226,13 +226,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UEL0104"><img src="icons/units/UEL0104_icon.png" width="21px" /></a></td>
         <td><code>uel0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0104">Archer: Tech 1 Mobile AA Gun</a></td>
+        <td><a href="UEL0104">Archer: Tech 1 Mobile Anti-Air Gun</a></td>
     </tr>
     <tr>
         <td><a href="UEL0105"><img src="icons/units/UEL0105_icon.png" width="21px" /></a></td>
         <td><code>uel0105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0105">Tech 1 T1 Engineer</a></td>
+        <td><a href="UEL0105">Tech 1 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="UEL0106"><img src="icons/units/UEL0106_icon.png" width="21px" /></a></td>
@@ -256,7 +256,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UEL0201"><img src="icons/units/UEL0201_icon.png" width="21px" /></a></td>
         <td><code>uel0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0201">Striker: Tech 1 Medium Tank</a></td>
+        <td><a href="UEL0201">MA12 Striker: Tech 1 Medium Tank</a></td>
     </tr>
     <tr>
         <td><a href="UES0103"><img src="icons/units/UES0103_icon.png" width="21px" /></a></td>
@@ -268,13 +268,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UES0203"><img src="icons/units/UES0203_icon.png" width="21px" /></a></td>
         <td><code>ues0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0203">Tigershark: Tech 1 Submarine</a></td>
+        <td><a href="UES0203">Tigershark: Tech 1 Attack Submarine</a></td>
     </tr>
     <tr>
         <td><a href="URA0101"><img src="icons/units/URA0101_icon.png" width="21px" /></a></td>
         <td><code>ura0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URA0101">Peeker: Tech 1 Air Scout</a></td>
+        <td><a href="URA0101">Flying Eyes: Tech 1 Air Scout</a></td>
     </tr>
     <tr>
         <td><a href="URA0102"><img src="icons/units/URA0102_icon.png" width="21px" /></a></td>
@@ -310,13 +310,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="URL0104"><img src="icons/units/URL0104_icon.png" width="21px" /></a></td>
         <td><code>url0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0104">Sky Slammer: Tech 1 AA Vehicle</a></td>
+        <td><a href="URL0104">Sky Slammer: Tech 1 Mobile Anti-Air Gun</a></td>
     </tr>
     <tr>
         <td><a href="URL0105"><img src="icons/units/URL0105_icon.png" width="21px" /></a></td>
         <td><code>url0105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0105">Tech 1 T1 Engineer</a></td>
+        <td><a href="URL0105">Tech 1 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="URL0106"><img src="icons/units/URL0106_icon.png" width="21px" /></a></td>
@@ -340,13 +340,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="URS0203"><img src="icons/units/URS0203_icon.png" width="21px" /></a></td>
         <td><code>urs0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URS0203">Sliver: Tech 1 Submarine</a></td>
+        <td><a href="URS0203">Sliver: Tech 1 Attack Submarine</a></td>
     </tr>
     <tr>
         <td><a href="XEA3204"><img src="icons/units/XEA3204_icon.png" width="21px" /></a></td>
         <td><code>xea3204</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XEA3204">C-D2 "Rover-2": Tech 1 T2 Engineer Drone</a></td>
+        <td><a href="XEA3204">C-D2 "Rover-2": Tech 1 Engineering Drone</a></td>
     </tr>
     <tr>
         <td><a href="XRA0105"><img src="icons/units/XRA0105_icon.png" width="21px" /></a></td>
@@ -388,19 +388,19 @@ Units with the <code>MOBILE</code> category.
         <td><a href="XSL0103"><img src="icons/units/XSL0103_icon.png" width="21px" /></a></td>
         <td><code>xsl0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0103">Zthuee: Tech 1 Light Artillery Hovertank</a></td>
+        <td><a href="XSL0103">Zthuee: Tech 1 Mobile Light Artillery</a></td>
     </tr>
     <tr>
         <td><a href="XSL0104"><img src="icons/units/XSL0104_icon.png" width="21px" /></a></td>
         <td><code>xsl0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0104">Ia-istle: Tech 1 Mobile AA Gun</a></td>
+        <td><a href="XSL0104">Ia-istle: Tech 1 Mobile Anti-Air Gun</a></td>
     </tr>
     <tr>
         <td><a href="XSL0105"><img src="icons/units/XSL0105_icon.png" width="21px" /></a></td>
         <td><code>xsl0105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0105">Tech 1 T1 Engineer</a></td>
+        <td><a href="XSL0105">Tech 1 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="XSL0201"><img src="icons/units/XSL0201_icon.png" width="21px" /></a></td>
@@ -538,7 +538,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="DRA0202"><img src="icons/units/DRA0202_icon.png" width="21px" /></a></td>
         <td><code>dra0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="DRA0202">Talon: Tech 2 Fighter Bomber</a></td>
+        <td><a href="DRA0202">Corsair: Tech 2 Fighter/Bomber</a></td>
     </tr>
     <tr>
         <td><a href="DRL0204"><img src="icons/units/DRL0204_icon.png" width="21px" /></a></td>
@@ -640,7 +640,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UAA0104"><img src="icons/units/UAA0104_icon.png" width="21px" /></a></td>
         <td><code>uaa0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAA0104">Aluminar: Tech 2 Combat Air Transport</a></td>
+        <td><a href="UAA0104">Aluminar: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="UAA0203"><img src="icons/units/UAA0203_icon.png" width="21px" /></a></td>
@@ -682,7 +682,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UAL0205"><img src="icons/units/UAL0205_icon.png" width="21px" /></a></td>
         <td><code>ual0205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0205">Ascendant: Tech 2 AA Flak Hovertank</a></td>
+        <td><a href="UAL0205">Ascendant: Tech 2 Mobile AA Flak Artillery</a></td>
     </tr>
     <tr>
         <td><a href="UAL0208"><img src="icons/units/UAL0208_icon.png" width="21px" /></a></td>
@@ -706,13 +706,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UAS0202"><img src="icons/units/UAS0202_icon.png" width="21px" /></a></td>
         <td><code>uas0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0202">Infinity Class: Tech 2 AA Cruiser</a></td>
+        <td><a href="UAS0202">Infinity Class: Tech 2 Cruiser</a></td>
     </tr>
     <tr>
         <td><a href="UEA0104"><img src="icons/units/UEA0104_icon.png" width="21px" /></a></td>
         <td><code>uea0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0104">Star Lifter: Tech 2 Combat Air Transport</a></td>
+        <td><a href="UEA0104">C14 Star Lifter: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="UEA0203"><img src="icons/units/UEA0203_icon.png" width="21px" /></a></td>
@@ -742,19 +742,19 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UEL0203"><img src="icons/units/UEL0203_icon.png" width="21px" /></a></td>
         <td><code>uel0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0203">Riptide: Tech 2 Hovertank</a></td>
+        <td><a href="UEL0203">Riptide: Tech 2 Amphibious Tank</a></td>
     </tr>
     <tr>
         <td><a href="UEL0205"><img src="icons/units/UEL0205_icon.png" width="21px" /></a></td>
         <td><code>uel0205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0205">Sky Boxer: Tech 2 Mobile Flak Tank</a></td>
+        <td><a href="UEL0205">Sky Boxer: Tech 2 Mobile AA Flak Artillery</a></td>
     </tr>
     <tr>
         <td><a href="UEL0208"><img src="icons/units/UEL0208_icon.png" width="21px" /></a></td>
         <td><code>uel0208</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0208">Tech 2 T2 Engineer</a></td>
+        <td><a href="UEL0208">Tech 2 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="UEL0307"><img src="icons/units/UEL0307_icon.png" width="21px" /></a></td>
@@ -772,19 +772,19 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UES0202"><img src="icons/units/UES0202_icon.png" width="21px" /></a></td>
         <td><code>ues0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0202">Governor Class: Tech 2 Light Cruiser</a></td>
+        <td><a href="UES0202">Governor Class: Tech 2 Cruiser</a></td>
     </tr>
     <tr>
         <td><a href="URA0104"><img src="icons/units/URA0104_icon.png" width="21px" /></a></td>
         <td><code>ura0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URA0104">Dragon Fly: Tech 2 Combat Air Transport</a></td>
+        <td><a href="URA0104">Dragon Fly: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="URA0203"><img src="icons/units/URA0203_icon.png" width="21px" /></a></td>
         <td><code>ura0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URA0203">Sky Spider: Tech 2 Gunship</a></td>
+        <td><a href="URA0203">Renegade: Tech 2 Gunship</a></td>
     </tr>
     <tr>
         <td><a href="URA0204"><img src="icons/units/URA0204_icon.png" width="21px" /></a></td>
@@ -814,13 +814,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="URL0205"><img src="icons/units/URL0205_icon.png" width="21px" /></a></td>
         <td><code>url0205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0205">Banger: Tech 2 Mobile Flak</a></td>
+        <td><a href="URL0205">Banger: Tech 2 Mobile AA Flak Artillery</a></td>
     </tr>
     <tr>
         <td><a href="URL0208"><img src="icons/units/URL0208_icon.png" width="21px" /></a></td>
         <td><code>url0208</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0208">Tech 2 T2 Engineer</a></td>
+        <td><a href="URL0208">Tech 2 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="URL0306"><img src="icons/units/URL0306_icon.png" width="21px" /></a></td>
@@ -868,13 +868,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="XAA0202"><img src="icons/units/XAA0202_icon.png" width="21px" /></a></td>
         <td><code>xaa0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAA0202">Swift Wind: Tech 2 Improved Fighter</a></td>
+        <td><a href="XAA0202">Swift Wind: Tech 2 Combat Fighter</a></td>
     </tr>
     <tr>
         <td><a href="XAL0203"><img src="icons/units/XAL0203_icon.png" width="21px" /></a></td>
         <td><code>xal0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAL0203">Blaze: Tech 2 Assault HoverTank</a></td>
+        <td><a href="XAL0203">Blaze: Tech 2 Assault Tank</a></td>
     </tr>
     <tr>
         <td><a href="XAS0204"><img src="icons/units/XAS0204_icon.png" width="21px" /></a></td>
@@ -916,13 +916,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="XRS0205"><img src="icons/units/XRS0205_icon.png" width="21px" /></a></td>
         <td><code>xrs0205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XRS0205">Mermaid: Tech 2 Counter-Intelligence Boat</a></td>
+        <td><a href="XRS0205">CI:18 Mermaid: Tech 2 Counter-Intelligence Boat</a></td>
     </tr>
     <tr>
         <td><a href="XSA0104"><img src="icons/units/XSA0104_icon.png" width="21px" /></a></td>
         <td><code>xsa0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSA0104">Vishala: Tech 2 Combat Air Transport</a></td>
+        <td><a href="XSA0104">Vishala: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="XSA0201"><img src="icons/units/XSA0201_icon.png" width="21px" /></a></td>
@@ -934,7 +934,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="XSA0202"><img src="icons/units/XSA0202_icon.png" width="21px" /></a></td>
         <td><code>xsa0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSA0202">Notha: Tech 2 Fighter Bomber</a></td>
+        <td><a href="XSA0202">Notha: Tech 2 Fighter/Bomber</a></td>
     </tr>
     <tr>
         <td><a href="XSA0203"><img src="icons/units/XSA0203_icon.png" width="21px" /></a></td>
@@ -970,13 +970,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="XSL0205"><img src="icons/units/XSL0205_icon.png" width="21px" /></a></td>
         <td><code>xsl0205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0205">Iashavoh: Tech 2 AA Hovertank</a></td>
+        <td><a href="XSL0205">Iashavoh: Tech 2 Mobile Anti-Air Cannon</a></td>
     </tr>
     <tr>
         <td><a href="XSL0208"><img src="icons/units/XSL0208_icon.png" width="21px" /></a></td>
         <td><code>xsl0208</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0208">Tech 2 T2 Engineer</a></td>
+        <td><a href="XSL0208">Tech 2 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="XSS0201"><img src="icons/units/XSS0201_icon.png" width="21px" /></a></td>
@@ -988,7 +988,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="XSS0202"><img src="icons/units/XSS0202_icon.png" width="21px" /></a></td>
         <td><code>xss0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSS0202">Ithalua: Tech 2 Light Cruiser</a></td>
+        <td><a href="XSS0202">Ithalua: Tech 2 Cruiser</a></td>
     </tr>
     <tr>
         <td><a href="BAA0309"><img src="icons/units/BAA0309_icon.png" width="21px" /></a></td>
@@ -1474,7 +1474,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UAL0303"><img src="icons/units/UAL0303_icon.png" width="21px" /></a></td>
         <td><code>ual0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0303">Harbinger: Tech 3 Heavy Assault Bot</a></td>
+        <td><a href="UAL0303">Harbinger Mark IV: Tech 3 Heavy Assault Bot</a></td>
     </tr>
     <tr>
         <td><a href="UAL0304"><img src="icons/units/UAL0304_icon.png" width="21px" /></a></td>
@@ -1486,13 +1486,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UAL0308"><img src="icons/units/UAL0308_icon.png" width="21px" /></a></td>
         <td><code>ual0308</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0308">Refuge: Tech 3 Hvy Mobile Shield Generator</a></td>
+        <td><a href="UAL0308">Refuge: Tech 3 Mobile Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="UAL0309"><img src="icons/units/UAL0309_icon.png" width="21px" /></a></td>
         <td><code>ual0309</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0309">Tech 3 T3 Engineer</a></td>
+        <td><a href="UAL0309">Tech 3 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="UAL0310"><img src="icons/units/UAL0310_icon.png" width="21px" /></a></td>
@@ -1522,13 +1522,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UAS0305"><img src="icons/units/UAS0305_icon.png" width="21px" /></a></td>
         <td><code>uas0305</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0305">Tech 3 Mobile Sonar Platform</a></td>
+        <td><a href="UAS0305">Tech 3 Sonar Platform</a></td>
     </tr>
     <tr>
         <td><a href="UEA0302"><img src="icons/units/UEA0302_icon.png" width="21px" /></a></td>
         <td><code>uea0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0302">Blackbird: Tech 3 Spy Plane</a></td>
+        <td><a href="UEA0302">SR90 Blackbird: Tech 3 Spy Plane</a></td>
     </tr>
     <tr>
         <td><a href="UEA0303"><img src="icons/units/UEA0303_icon.png" width="21px" /></a></td>
@@ -1558,7 +1558,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UEL0303"><img src="icons/units/UEL0303_icon.png" width="21px" /></a></td>
         <td><code>uel0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0303">Titan: Tech 3 Rapid Assault Bot</a></td>
+        <td><a href="UEL0303">Titan: Tech 3 Heavy Assault Bot</a></td>
     </tr>
     <tr>
         <td><a href="UEL0304"><img src="icons/units/UEL0304_icon.png" width="21px" /></a></td>
@@ -1570,13 +1570,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UEL0308"><img src="icons/units/UEL0308_icon.png" width="21px" /></a></td>
         <td><code>uel0308</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0308">Veloshield: Tech 3 Amphibious Mobile Shield</a></td>
+        <td><a href="UEL0308">Veloshield: Tech 3 Mobile Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="UEL0309"><img src="icons/units/UEL0309_icon.png" width="21px" /></a></td>
         <td><code>uel0309</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0309">Tech 3 T3 Engineer</a></td>
+        <td><a href="UEL0309">Tech 3 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="UES0302"><img src="icons/units/UES0302_icon.png" width="21px" /></a></td>
@@ -1594,7 +1594,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="UES0305"><img src="icons/units/UES0305_icon.png" width="21px" /></a></td>
         <td><code>ues0305</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0305">Tech 3 Mobile Sonar Platform</a></td>
+        <td><a href="UES0305">Tech 3 Sonar Platform</a></td>
     </tr>
     <tr>
         <td><a href="URA0302"><img src="icons/units/URA0302_icon.png" width="21px" /></a></td>
@@ -1642,13 +1642,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="URL0307"><img src="icons/units/URL0307_icon.png" width="21px" /></a></td>
         <td><code>url0307</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0307">Deviator: Tech 3 Adv Mobile Stealth Field System</a></td>
+        <td><a href="URL0307">Deviator: Tech 3 Mobile Stealth Field System</a></td>
     </tr>
     <tr>
         <td><a href="URL0309"><img src="icons/units/URL0309_icon.png" width="21px" /></a></td>
         <td><code>url0309</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0309">Tech 3 T3 Engineer</a></td>
+        <td><a href="URL0309">Tech 3 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="URS0302"><img src="icons/units/URS0302_icon.png" width="21px" /></a></td>
@@ -1672,7 +1672,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="URS0305"><img src="icons/units/URS0305_icon.png" width="21px" /></a></td>
         <td><code>urs0305</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URS0305">Flood XR: Tech 3 Mobile Sonar Platform</a></td>
+        <td><a href="URS0305">Flood XR: Tech 3 Sonar Platform</a></td>
     </tr>
     <tr>
         <td><a href="WAS0332"><img src="icons/units/WAS0332_icon.png" width="21px" /></a></td>
@@ -1750,7 +1750,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="XAA0306"><img src="icons/units/XAA0306_icon.png" width="21px" /></a></td>
         <td><code>xaa0306</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAA0306">Solace: Tech 3 Advanced Torpedo Bomber</a></td>
+        <td><a href="XAA0306">Solace: Tech 3 Torpedo Bomber</a></td>
     </tr>
     <tr>
         <td><a href="XAL0305"><img src="icons/units/XAL0305_icon.png" width="21px" /></a></td>
@@ -1762,13 +1762,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="XAS0306"><img src="icons/units/XAS0306_icon.png" width="21px" /></a></td>
         <td><code>xas0306</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAS0306">Torrent Class: Tech 3 Missile Cruiser</a></td>
+        <td><a href="XAS0306">Torrent Class: Tech 3 Missile Ship</a></td>
     </tr>
     <tr>
         <td><a href="XEA0002"><img src="icons/units/XEA0002_icon.png" width="21px" /></a></td>
         <td><code>xea0002</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XEA0002">Tech 3 Intelligence Satellite</a></td>
+        <td><a href="XEA0002">Tech 3 Defense Satellite</a></td>
     </tr>
     <tr>
         <td><a href="XEA0306"><img src="icons/units/XEA0306_icon.png" width="21px" /></a></td>
@@ -1810,13 +1810,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="XRA0305"><img src="icons/units/XRA0305_icon.png" width="21px" /></a></td>
         <td><code>xra0305</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XRA0305">Wailer: Tech 3 Advanced Gunship</a></td>
+        <td><a href="XRA0305">Wailer: Tech 3 Heavy Gunship</a></td>
     </tr>
     <tr>
         <td><a href="XRL0305"><img src="icons/units/XRL0305_icon.png" width="21px" /></a></td>
         <td><code>xrl0305</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XRL0305">Brick: Tech 3 Armored Assault Bot</a></td>
+        <td><a href="XRL0305">The Brick: Tech 3 Armored Assault Bot</a></td>
     </tr>
     <tr>
         <td><a href="XSA0302"><img src="icons/units/XSA0302_icon.png" width="21px" /></a></td>
@@ -1864,13 +1864,13 @@ Units with the <code>MOBILE</code> category.
         <td><a href="XSL0307"><img src="icons/units/XSL0307_icon.png" width="21px" /></a></td>
         <td><code>xsl0307</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0307">Athanah: Tech 3 Hover Shield Generator</a></td>
+        <td><a href="XSL0307">Athanah: Tech 3 Mobile Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="XSL0309"><img src="icons/units/XSL0309_icon.png" width="21px" /></a></td>
         <td><code>xsl0309</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0309">Tech 3 T3 Engineer</a></td>
+        <td><a href="XSL0309">Tech 3 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="XSS0302"><img src="icons/units/XSS0302_icon.png" width="21px" /></a></td>
@@ -2086,7 +2086,7 @@ Units with the <code>MOBILE</code> category.
         <td><a href="SAA0306"><img src="icons/units/SAA0306_icon.png" width="21px" /></a></td>
         <td><code>saa0306</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAA0306">Solaris: Experimental Air Transport</a></td>
+        <td><a href="SAA0306">Solaris: Heavy Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="SAL0401"><img src="icons/units/SAL0401_icon.png" width="21px" /></a></td>

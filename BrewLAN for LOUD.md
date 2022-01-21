@@ -77,7 +77,7 @@ Version 0.87 contains the following units:
 <a href="SEB2308" title="Harpoon"><img src="icons/units/SEB2308_icon.png" /></a>
 <a href="SEB2311" title="Guardian"><img src="icons/units/SEB2311_icon.png" /></a>
 <a href="SEB2320" title="Hiro"><img src="icons/units/SEB2320_icon.png" /></a>
-<a href="SEB3303" title="Recon Sat Center"><img src="icons/units/SEB3303_icon.png" /></a>
+<a href="SEB3303" title="Novax Center"><img src="icons/units/SEB3303_icon.png" /></a>
 <a href="SEB4303" title="Recoil"><img src="icons/units/SEB4303_icon.png" /></a>
 <a href="SEB5310" title="Citadel"><img src="icons/units/SEB5310_icon.png" /></a>
 <a href="SEB5311" title="Harrow"><img src="icons/units/SEB5311_icon.png" /></a>

@@ -99,8 +99,8 @@ The build description for this unit is:
 
 ### Abilities
 
-* <LOC ability_amphibious>Amphibious
-* <LOC ability_aa>Anti-Air
+* Amphibious
+* Anti-Air
 * Radar
 * Radar & Sonar Stealth
 

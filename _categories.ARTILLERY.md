@@ -46,7 +46,7 @@ Units with the <code>ARTILLERY</code> category.
         <td><a href="XSL0103"><img src="icons/units/XSL0103_icon.png" width="21px" /></a></td>
         <td><code>xsl0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0103">Zthuee: Tech 1 Light Artillery Hovertank</a></td>
+        <td><a href="XSL0103">Zthuee: Tech 1 Mobile Light Artillery</a></td>
     </tr>
     <tr>
         <td><a href="BAB2303"><img src="icons/units/BAB2303_icon.png" width="21px" /></a></td>
@@ -70,25 +70,25 @@ Units with the <code>ARTILLERY</code> category.
         <td><a href="UAB2303"><img src="icons/units/UAB2303_icon.png" width="21px" /></a></td>
         <td><code>uab2303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB2303">Miasma: Tech 2 Field Artillery</a></td>
+        <td><a href="UAB2303">Miasma: Tech 2 Artillery Installation</a></td>
     </tr>
     <tr>
         <td><a href="UEB2303"><img src="icons/units/UEB2303_icon.png" width="21px" /></a></td>
         <td><code>ueb2303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2303">Klink Hammer: Tech 2 Field Artillery</a></td>
+        <td><a href="UEB2303">Klink Hammer: Tech 2 Artillery Installation</a></td>
     </tr>
     <tr>
         <td><a href="URB2303"><img src="icons/units/URB2303_icon.png" width="21px" /></a></td>
         <td><code>urb2303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB2303">Gunther: Tech 2 Field Artillery</a></td>
+        <td><a href="URB2303">Gunther: Tech 2 Artillery Installation</a></td>
     </tr>
     <tr>
         <td><a href="XSB2303"><img src="icons/units/XSB2303_icon.png" width="21px" /></a></td>
         <td><code>xsb2303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2303">Zthuthaam: Tech 2 Field Artillery Installation</a></td>
+        <td><a href="XSB2303">Zthuthaam: Tech 2 Artillery Installation</a></td>
     </tr>
     <tr>
         <td><a href="BRPT3ML"><img src="icons/units/BRPT3ML_icon.png" width="21px" /></a></td>

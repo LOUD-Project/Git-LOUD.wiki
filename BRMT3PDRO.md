@@ -99,7 +99,7 @@ The build description for this unit is:
 ### Construction
 
 * <img src="icons/time.png" title="Time" /> 00:45 ‒ <img src="icons/energy.png" title="Energy" /> 889/s ‒ <img src="icons/mass.png" title="Mass" /> 72/s — Built by <a href="URL0301">Tech 3 Support Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 222/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="URL0309">Tech 3 T3 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 222/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="URL0309">Tech 3 Engineer</a>
 * <img src="icons/time.png" title="Time" /> 02:30 ‒ <img src="icons/energy.png" title="Energy" /> 267/s ‒ <img src="icons/mass.png" title="Mass" /> 22/s — Built by <a href="SRL0319">Tech 3 Field Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:54 ‒ <img src="icons/energy.png" title="Energy" /> 741/s ‒ <img src="icons/mass.png" title="Mass" /> 60/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
 * <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 222/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="SSA0001">Drone</a>

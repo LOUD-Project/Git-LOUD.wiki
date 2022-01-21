@@ -97,7 +97,7 @@ It is classified as a tech 3 rapid assault tank unit.
 
 ### Construction
 
-* <img src="icons/time.png" title="Time" /> 00:46 ‒ <img src="icons/energy.png" title="Energy" /> 207/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="UEB0301">Tech 3 Advanced Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:46 ‒ <img src="icons/energy.png" title="Energy" /> 207/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="UEB0301">Tech 3 Land Factory</a>
 * <img src="icons/time.png" title="Time" /> 00:28 ‒ <img src="icons/energy.png" title="Energy" /> 330/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="UEB0304">Tech 3 Quantum Gateway</a>
 * <img src="icons/time.png" title="Time" /> 00:25 ‒ <img src="icons/energy.png" title="Energy" /> 372/s ‒ <img src="icons/mass.png" title="Mass" /> 36/s — Built by <a href="SEB2404">Experimental Drop-Pod Artillery</a>
 * <img src="icons/time.png" title="Time" /> 01:32 ‒ <img src="icons/energy.png" title="Energy" /> 103/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>

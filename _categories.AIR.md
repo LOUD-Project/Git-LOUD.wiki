@@ -52,19 +52,19 @@ Units with the <code>AIR</code> category.
         <td><a href="UAB0102"><img src="icons/units/UAB0102_icon.png" width="21px" /></a></td>
         <td><code>uab0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0102">Tech 1 Basic Air Factory</a></td>
+        <td><a href="UAB0102">Tech 1 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEA0001"><img src="icons/units/UEA0001_icon.png" width="21px" /></a></td>
         <td><code>uea0001</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0001">C-D1 "Rover": Tech 1 Engineer Drone</a></td>
+        <td><a href="UEA0001">C-D1 "Rover": Tech 1 Engineering Drone</a></td>
     </tr>
     <tr>
         <td><a href="UEA0003"><img src="icons/units/UEA0003_icon.png" width="21px" /></a></td>
         <td><code>uea0003</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0003">C-D2 "Rover": Tech 1 Engineer Drone</a></td>
+        <td><a href="UEA0003">C-D2 "Rover": Tech 1 Engineering Drone</a></td>
     </tr>
     <tr>
         <td><a href="UEA0101"><img src="icons/units/UEA0101_icon.png" width="21px" /></a></td>
@@ -88,19 +88,19 @@ Units with the <code>AIR</code> category.
         <td><a href="UEA0107"><img src="icons/units/UEA0107_icon.png" width="21px" /></a></td>
         <td><code>uea0107</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0107">Courier: Tech 1 Light Air Transport</a></td>
+        <td><a href="UEA0107">C-6 Courier: Tech 1 Light Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="UEB0102"><img src="icons/units/UEB0102_icon.png" width="21px" /></a></td>
         <td><code>ueb0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0102">Tech 1 Basic Air Factory</a></td>
+        <td><a href="UEB0102">Tech 1 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="URA0101"><img src="icons/units/URA0101_icon.png" width="21px" /></a></td>
         <td><code>ura0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URA0101">Peeker: Tech 1 Air Scout</a></td>
+        <td><a href="URA0101">Flying Eyes: Tech 1 Air Scout</a></td>
     </tr>
     <tr>
         <td><a href="URA0102"><img src="icons/units/URA0102_icon.png" width="21px" /></a></td>
@@ -124,13 +124,13 @@ Units with the <code>AIR</code> category.
         <td><a href="URB0102"><img src="icons/units/URB0102_icon.png" width="21px" /></a></td>
         <td><code>urb0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0102">Tech 1 Basic Air Factory</a></td>
+        <td><a href="URB0102">Tech 1 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="XEA3204"><img src="icons/units/XEA3204_icon.png" width="21px" /></a></td>
         <td><code>xea3204</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XEA3204">C-D2 "Rover-2": Tech 1 T2 Engineer Drone</a></td>
+        <td><a href="XEA3204">C-D2 "Rover-2": Tech 1 Engineering Drone</a></td>
     </tr>
     <tr>
         <td><a href="XRA0105"><img src="icons/units/XRA0105_icon.png" width="21px" /></a></td>
@@ -166,7 +166,7 @@ Units with the <code>AIR</code> category.
         <td><a href="XSB0102"><img src="icons/units/XSB0102_icon.png" width="21px" /></a></td>
         <td><code>xsb0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0102">Ia-iya: Tech 1 Basic Air Factory</a></td>
+        <td><a href="XSB0102">Ia-iya: Tech 1 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="BRPAT2BOMBER"><img src="icons/units/BRPAT2BOMBER_icon.png" width="21px" /></a></td>
@@ -202,7 +202,7 @@ Units with the <code>AIR</code> category.
         <td><a href="DRA0202"><img src="icons/units/DRA0202_icon.png" width="21px" /></a></td>
         <td><code>dra0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="DRA0202">Talon: Tech 2 Fighter Bomber</a></td>
+        <td><a href="DRA0202">Corsair: Tech 2 Fighter/Bomber</a></td>
     </tr>
     <tr>
         <td><a href="SAA0201"><img src="icons/units/SAA0201_icon.png" width="21px" /></a></td>
@@ -256,7 +256,7 @@ Units with the <code>AIR</code> category.
         <td><a href="UAA0104"><img src="icons/units/UAA0104_icon.png" width="21px" /></a></td>
         <td><code>uaa0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAA0104">Aluminar: Tech 2 Combat Air Transport</a></td>
+        <td><a href="UAA0104">Aluminar: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="UAA0203"><img src="icons/units/UAA0203_icon.png" width="21px" /></a></td>
@@ -280,13 +280,13 @@ Units with the <code>AIR</code> category.
         <td><a href="UAB0202"><img src="icons/units/UAB0202_icon.png" width="21px" /></a></td>
         <td><code>uab0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0202">Tech 2 Improved Air Factory</a></td>
+        <td><a href="UAB0202">Tech 2 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEA0104"><img src="icons/units/UEA0104_icon.png" width="21px" /></a></td>
         <td><code>uea0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0104">Star Lifter: Tech 2 Combat Air Transport</a></td>
+        <td><a href="UEA0104">C14 Star Lifter: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="UEA0203"><img src="icons/units/UEA0203_icon.png" width="21px" /></a></td>
@@ -304,19 +304,19 @@ Units with the <code>AIR</code> category.
         <td><a href="UEB0202"><img src="icons/units/UEB0202_icon.png" width="21px" /></a></td>
         <td><code>ueb0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0202">Tech 2 Improved Air Factory</a></td>
+        <td><a href="UEB0202">Tech 2 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="URA0104"><img src="icons/units/URA0104_icon.png" width="21px" /></a></td>
         <td><code>ura0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URA0104">Dragon Fly: Tech 2 Combat Air Transport</a></td>
+        <td><a href="URA0104">Dragon Fly: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="URA0203"><img src="icons/units/URA0203_icon.png" width="21px" /></a></td>
         <td><code>ura0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URA0203">Sky Spider: Tech 2 Gunship</a></td>
+        <td><a href="URA0203">Renegade: Tech 2 Gunship</a></td>
     </tr>
     <tr>
         <td><a href="URA0204"><img src="icons/units/URA0204_icon.png" width="21px" /></a></td>
@@ -328,19 +328,19 @@ Units with the <code>AIR</code> category.
         <td><a href="URB0202"><img src="icons/units/URB0202_icon.png" width="21px" /></a></td>
         <td><code>urb0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0202">Tech 2 Improved Air Factory</a></td>
+        <td><a href="URB0202">Tech 2 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="XAA0202"><img src="icons/units/XAA0202_icon.png" width="21px" /></a></td>
         <td><code>xaa0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAA0202">Swift Wind: Tech 2 Improved Fighter</a></td>
+        <td><a href="XAA0202">Swift Wind: Tech 2 Combat Fighter</a></td>
     </tr>
     <tr>
         <td><a href="XSA0104"><img src="icons/units/XSA0104_icon.png" width="21px" /></a></td>
         <td><code>xsa0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSA0104">Vishala: Tech 2 Combat Air Transport</a></td>
+        <td><a href="XSA0104">Vishala: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="XSA0201"><img src="icons/units/XSA0201_icon.png" width="21px" /></a></td>
@@ -352,7 +352,7 @@ Units with the <code>AIR</code> category.
         <td><a href="XSA0202"><img src="icons/units/XSA0202_icon.png" width="21px" /></a></td>
         <td><code>xsa0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSA0202">Notha: Tech 2 Fighter Bomber</a></td>
+        <td><a href="XSA0202">Notha: Tech 2 Fighter/Bomber</a></td>
     </tr>
     <tr>
         <td><a href="XSA0203"><img src="icons/units/XSA0203_icon.png" width="21px" /></a></td>
@@ -370,7 +370,7 @@ Units with the <code>AIR</code> category.
         <td><a href="XSB0202"><img src="icons/units/XSB0202_icon.png" width="21px" /></a></td>
         <td><code>xsb0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0202">Tech 2 Improved Air Factory</a></td>
+        <td><a href="XSB0202">Tech 2 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="BAA0309"><img src="icons/units/BAA0309_icon.png" width="21px" /></a></td>
@@ -520,13 +520,13 @@ Units with the <code>AIR</code> category.
         <td><a href="UAB0302"><img src="icons/units/UAB0302_icon.png" width="21px" /></a></td>
         <td><code>uab0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0302">Tech 3 Advanced Air Factory</a></td>
+        <td><a href="UAB0302">Tech 3 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEA0302"><img src="icons/units/UEA0302_icon.png" width="21px" /></a></td>
         <td><code>uea0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0302">Blackbird: Tech 3 Spy Plane</a></td>
+        <td><a href="UEA0302">SR90 Blackbird: Tech 3 Spy Plane</a></td>
     </tr>
     <tr>
         <td><a href="UEA0303"><img src="icons/units/UEA0303_icon.png" width="21px" /></a></td>
@@ -550,7 +550,7 @@ Units with the <code>AIR</code> category.
         <td><a href="UEB0302"><img src="icons/units/UEB0302_icon.png" width="21px" /></a></td>
         <td><code>ueb0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0302">Tech 3 Advanced Air Factory</a></td>
+        <td><a href="UEB0302">Tech 3 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="URA0302"><img src="icons/units/URA0302_icon.png" width="21px" /></a></td>
@@ -574,7 +574,7 @@ Units with the <code>AIR</code> category.
         <td><a href="URB0302"><img src="icons/units/URB0302_icon.png" width="21px" /></a></td>
         <td><code>urb0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0302">Tech 3 Advanced Air Factory</a></td>
+        <td><a href="URB0302">Tech 3 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="XAA0305"><img src="icons/units/XAA0305_icon.png" width="21px" /></a></td>
@@ -586,7 +586,7 @@ Units with the <code>AIR</code> category.
         <td><a href="XAA0306"><img src="icons/units/XAA0306_icon.png" width="21px" /></a></td>
         <td><code>xaa0306</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAA0306">Solace: Tech 3 Advanced Torpedo Bomber</a></td>
+        <td><a href="XAA0306">Solace: Tech 3 Torpedo Bomber</a></td>
     </tr>
     <tr>
         <td><a href="XEA0306"><img src="icons/units/XEA0306_icon.png" width="21px" /></a></td>
@@ -598,7 +598,7 @@ Units with the <code>AIR</code> category.
         <td><a href="XRA0305"><img src="icons/units/XRA0305_icon.png" width="21px" /></a></td>
         <td><code>xra0305</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XRA0305">Wailer: Tech 3 Advanced Gunship</a></td>
+        <td><a href="XRA0305">Wailer: Tech 3 Heavy Gunship</a></td>
     </tr>
     <tr>
         <td><a href="XSA0302"><img src="icons/units/XSA0302_icon.png" width="21px" /></a></td>
@@ -622,7 +622,7 @@ Units with the <code>AIR</code> category.
         <td><a href="XSB0302"><img src="icons/units/XSB0302_icon.png" width="21px" /></a></td>
         <td><code>xsb0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0302">Tech 3 Advanced Air Factory</a></td>
+        <td><a href="XSB0302">Tech 3 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="BEA0402"><img src="icons/units/BEA0402_icon.png" width="21px" /></a></td>
@@ -652,7 +652,7 @@ Units with the <code>AIR</code> category.
         <td><a href="SAA0306"><img src="icons/units/SAA0306_icon.png" width="21px" /></a></td>
         <td><code>saa0306</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAA0306">Solaris: Experimental Air Transport</a></td>
+        <td><a href="SAA0306">Solaris: Heavy Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="SEA0401"><img src="icons/units/SEA0401_icon.png" width="21px" /></a></td>

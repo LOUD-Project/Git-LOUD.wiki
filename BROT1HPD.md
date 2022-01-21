@@ -92,7 +92,7 @@ It is classified as a tech 1 enhanced point defense unit.
 * <img src="icons/time.png" title="Time" /> 00:50 ‒ <img src="icons/energy.png" title="Energy" /> 86/s ‒ <img src="icons/mass.png" title="Mass" /> 9/s — Built by <a href="UAL0208">Tech 2 Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:41 ‒ <img src="icons/energy.png" title="Energy" /> 103/s ‒ <img src="icons/mass.png" title="Mass" /> 11/s — Built by <a href="SAL0209">Tech 2 Defense Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:08 ‒ <img src="icons/energy.png" title="Energy" /> 516/s ‒ <img src="icons/mass.png" title="Mass" /> 54/s — Built by <a href="UAL0301">Tech 3 Support Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 00:33 ‒ <img src="icons/energy.png" title="Energy" /> 129/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="UAL0309">Tech 3 T3 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 00:33 ‒ <img src="icons/energy.png" title="Energy" /> 129/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="UAL0309">Tech 3 Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:27 ‒ <img src="icons/energy.png" title="Energy" /> 155/s ‒ <img src="icons/mass.png" title="Mass" /> 16/s — Built by <a href="SAL0319">Tech 3 Defense Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:10 ‒ <img src="icons/energy.png" title="Energy" /> 430/s ‒ <img src="icons/mass.png" title="Mass" /> 45/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:33 ‒ <img src="icons/energy.png" title="Energy" /> 129/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="SSA0001">Drone</a>

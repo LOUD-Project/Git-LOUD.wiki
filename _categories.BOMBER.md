@@ -46,7 +46,7 @@ Units with the <code>BOMBER</code> category.
         <td><a href="DRA0202"><img src="icons/units/DRA0202_icon.png" width="21px" /></a></td>
         <td><code>dra0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="DRA0202">Talon: Tech 2 Fighter Bomber</a></td>
+        <td><a href="DRA0202">Corsair: Tech 2 Fighter/Bomber</a></td>
     </tr>
     <tr>
         <td><a href="SAA0211"><img src="icons/units/SAA0211_icon.png" width="21px" /></a></td>
@@ -76,7 +76,7 @@ Units with the <code>BOMBER</code> category.
         <td><a href="XSA0202"><img src="icons/units/XSA0202_icon.png" width="21px" /></a></td>
         <td><code>xsa0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSA0202">Notha: Tech 2 Fighter Bomber</a></td>
+        <td><a href="XSA0202">Notha: Tech 2 Fighter/Bomber</a></td>
     </tr>
     <tr>
         <td><a href="SAA0314"><img src="icons/units/SAA0314_icon.png" width="21px" /></a></td>

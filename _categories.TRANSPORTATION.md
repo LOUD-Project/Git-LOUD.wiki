@@ -10,7 +10,7 @@ Units with the <code>TRANSPORTATION</code> category.
         <td><a href="UEA0107"><img src="icons/units/UEA0107_icon.png" width="21px" /></a></td>
         <td><code>uea0107</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0107">Courier: Tech 1 Light Air Transport</a></td>
+        <td><a href="UEA0107">C-6 Courier: Tech 1 Light Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="URA0107"><img src="icons/units/URA0107_icon.png" width="21px" /></a></td>
@@ -28,13 +28,13 @@ Units with the <code>TRANSPORTATION</code> category.
         <td><a href="UAA0104"><img src="icons/units/UAA0104_icon.png" width="21px" /></a></td>
         <td><code>uaa0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAA0104">Aluminar: Tech 2 Combat Air Transport</a></td>
+        <td><a href="UAA0104">Aluminar: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="UEA0104"><img src="icons/units/UEA0104_icon.png" width="21px" /></a></td>
         <td><code>uea0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0104">Star Lifter: Tech 2 Combat Air Transport</a></td>
+        <td><a href="UEA0104">C14 Star Lifter: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="UEA0203"><img src="icons/units/UEA0203_icon.png" width="21px" /></a></td>
@@ -46,13 +46,13 @@ Units with the <code>TRANSPORTATION</code> category.
         <td><a href="URA0104"><img src="icons/units/URA0104_icon.png" width="21px" /></a></td>
         <td><code>ura0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URA0104">Dragon Fly: Tech 2 Combat Air Transport</a></td>
+        <td><a href="URA0104">Dragon Fly: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="XSA0104"><img src="icons/units/XSA0104_icon.png" width="21px" /></a></td>
         <td><code>xsa0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSA0104">Vishala: Tech 2 Combat Air Transport</a></td>
+        <td><a href="XSA0104">Vishala: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="BAA0309"><img src="icons/units/BAA0309_icon.png" width="21px" /></a></td>
@@ -100,7 +100,7 @@ Units with the <code>TRANSPORTATION</code> category.
         <td><a href="SAA0306"><img src="icons/units/SAA0306_icon.png" width="21px" /></a></td>
         <td><code>saa0306</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAA0306">Solaris: Experimental Air Transport</a></td>
+        <td><a href="SAA0306">Solaris: Heavy Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="SRL0401"><img src="icons/units/SRL0401_icon.png" width="21px" /></a></td>

@@ -88,79 +88,79 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSB0101"><img src="icons/units/XSB0101_icon.png" width="21px" /></a></td>
         <td><code>xsb0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0101">Tech 1 Basic Land Factory</a></td>
+        <td><a href="XSB0101">Tech 1 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0102"><img src="icons/units/XSB0102_icon.png" width="21px" /></a></td>
         <td><code>xsb0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0102">Ia-iya: Tech 1 Basic Air Factory</a></td>
+        <td><a href="XSB0102">Ia-iya: Tech 1 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0103"><img src="icons/units/XSB0103_icon.png" width="21px" /></a></td>
         <td><code>xsb0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0103">Tech 1 Basic Naval Factory</a></td>
+        <td><a href="XSB0103">Tech 1 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB1101"><img src="icons/units/XSB1101_icon.png" width="21px" /></a></td>
         <td><code>xsb1101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB1101">Tech 1 Basic Power Generator</a></td>
+        <td><a href="XSB1101">Tech 1 Power Generator</a></td>
     </tr>
     <tr>
         <td><a href="XSB1102"><img src="icons/units/XSB1102_icon.png" width="21px" /></a></td>
         <td><code>xsb1102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB1102">Tech 1 Basic Hydrocarbon Power Plant</a></td>
+        <td><a href="XSB1102">Tech 1 Hydrocarbon Power Plant</a></td>
     </tr>
     <tr>
         <td><a href="XSB1103"><img src="icons/units/XSB1103_icon.png" width="21px" /></a></td>
         <td><code>xsb1103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB1103">Tech 1 Basic Mass Extractor</a></td>
+        <td><a href="XSB1103">Tech 1 Mass Extractor</a></td>
     </tr>
     <tr>
         <td><a href="XSB1105"><img src="icons/units/XSB1105_icon.png" width="21px" /></a></td>
         <td><code>xsb1105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB1105">Tech 1 Basic Energy Storage</a></td>
+        <td><a href="XSB1105">Tech 1 Energy Storage</a></td>
     </tr>
     <tr>
         <td><a href="XSB1106"><img src="icons/units/XSB1106_icon.png" width="21px" /></a></td>
         <td><code>xsb1106</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB1106">Tech 1 Basic Mass Storage</a></td>
+        <td><a href="XSB1106">Tech 1 Mass Storage</a></td>
     </tr>
     <tr>
         <td><a href="XSB2101"><img src="icons/units/XSB2101_icon.png" width="21px" /></a></td>
         <td><code>xsb2101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2101">Uttaus: Tech 1 Basic Point Defense</a></td>
+        <td><a href="XSB2101">Uttaus: Tech 1 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="XSB2104"><img src="icons/units/XSB2104_icon.png" width="21px" /></a></td>
         <td><code>xsb2104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2104">Ialla: Tech 1 Basic AA Defense</a></td>
+        <td><a href="XSB2104">Ialla: Tech 1 Anti-Air Defense</a></td>
     </tr>
     <tr>
         <td><a href="XSB2109"><img src="icons/units/XSB2109_icon.png" width="21px" /></a></td>
         <td><code>xsb2109</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2109">Sou-atha: Tech 1 Basic Torpedo Launcher</a></td>
+        <td><a href="XSB2109">Sou-atha: Tech 1 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="XSB3101"><img src="icons/units/XSB3101_icon.png" width="21px" /></a></td>
         <td><code>xsb3101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB3101">Esel: Tech 1 Basic Radar System</a></td>
+        <td><a href="XSB3101">Esel: Tech 1 Radar System</a></td>
     </tr>
     <tr>
         <td><a href="XSB3102"><img src="icons/units/XSB3102_icon.png" width="21px" /></a></td>
         <td><code>xsb3102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB3102">Tech 1 Basic Sonar System</a></td>
+        <td><a href="XSB3102">Tech 1 Sonar System</a></td>
     </tr>
     <tr>
         <td><a href="XSB5101"><img src="icons/units/XSB5101_icon.png" width="21px" /></a></td>
@@ -178,19 +178,19 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSL0103"><img src="icons/units/XSL0103_icon.png" width="21px" /></a></td>
         <td><code>xsl0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0103">Zthuee: Tech 1 Light Artillery Hovertank</a></td>
+        <td><a href="XSL0103">Zthuee: Tech 1 Mobile Light Artillery</a></td>
     </tr>
     <tr>
         <td><a href="XSL0104"><img src="icons/units/XSL0104_icon.png" width="21px" /></a></td>
         <td><code>xsl0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0104">Ia-istle: Tech 1 Mobile AA Gun</a></td>
+        <td><a href="XSL0104">Ia-istle: Tech 1 Mobile Anti-Air Gun</a></td>
     </tr>
     <tr>
         <td><a href="XSL0105"><img src="icons/units/XSL0105_icon.png" width="21px" /></a></td>
         <td><code>xsl0105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0105">Tech 1 T1 Engineer</a></td>
+        <td><a href="XSL0105">Tech 1 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="XSL0201"><img src="icons/units/XSL0201_icon.png" width="21px" /></a></td>
@@ -340,7 +340,7 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSA0104"><img src="icons/units/XSA0104_icon.png" width="21px" /></a></td>
         <td><code>xsa0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSA0104">Vishala: Tech 2 Combat Air Transport</a></td>
+        <td><a href="XSA0104">Vishala: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="XSA0201"><img src="icons/units/XSA0201_icon.png" width="21px" /></a></td>
@@ -352,7 +352,7 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSA0202"><img src="icons/units/XSA0202_icon.png" width="21px" /></a></td>
         <td><code>xsa0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSA0202">Notha: Tech 2 Fighter Bomber</a></td>
+        <td><a href="XSA0202">Notha: Tech 2 Fighter/Bomber</a></td>
     </tr>
     <tr>
         <td><a href="XSA0203"><img src="icons/units/XSA0203_icon.png" width="21px" /></a></td>
@@ -370,19 +370,19 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSB0201"><img src="icons/units/XSB0201_icon.png" width="21px" /></a></td>
         <td><code>xsb0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0201">Tech 2 Improved Land Factory</a></td>
+        <td><a href="XSB0201">Tech 2 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0202"><img src="icons/units/XSB0202_icon.png" width="21px" /></a></td>
         <td><code>xsb0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0202">Tech 2 Improved Air Factory</a></td>
+        <td><a href="XSB0202">Tech 2 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0203"><img src="icons/units/XSB0203_icon.png" width="21px" /></a></td>
         <td><code>xsb0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0203">Uosiya: Tech 2 Improved Naval Factory</a></td>
+        <td><a href="XSB0203">Uosiya: Tech 2 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB1104"><img src="icons/units/XSB1104_icon.png" width="21px" /></a></td>
@@ -400,13 +400,13 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSB1201"><img src="icons/units/XSB1201_icon.png" width="21px" /></a></td>
         <td><code>xsb1201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB1201">Tech 2 Improved Power Generator</a></td>
+        <td><a href="XSB1201">Tech 2 Power Generator</a></td>
     </tr>
     <tr>
         <td><a href="XSB1202"><img src="icons/units/XSB1202_icon.png" width="21px" /></a></td>
         <td><code>xsb1202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB1202">Tech 2 Improved Mass Extractor</a></td>
+        <td><a href="XSB1202">Tech 2 Mass Extractor</a></td>
     </tr>
     <tr>
         <td><a href="XSB1203"><img src="icons/units/XSB1203_icon.png" width="21px" /></a></td>
@@ -418,13 +418,13 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSB2105"><img src="icons/units/XSB2105_icon.png" width="21px" /></a></td>
         <td><code>xsb2105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2105">Tech 2 Improved Energy Storage</a></td>
+        <td><a href="XSB2105">Tech 2 Energy Storage</a></td>
     </tr>
     <tr>
         <td><a href="XSB2106"><img src="icons/units/XSB2106_icon.png" width="21px" /></a></td>
         <td><code>xsb2106</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2106">Tech 2 Improved Mass Storage</a></td>
+        <td><a href="XSB2106">Tech 2 Mass Storage</a></td>
     </tr>
     <tr>
         <td><a href="XSB2108"><img src="icons/units/XSB2108_icon.png" width="21px" /></a></td>
@@ -436,37 +436,37 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSB2204"><img src="icons/units/XSB2204_icon.png" width="21px" /></a></td>
         <td><code>xsb2204</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2204">Sinnatha: Tech 2 AA Flak Artillery</a></td>
+        <td><a href="XSB2204">Sinnatha: Tech 2 Anti-Air Flak Artillery</a></td>
     </tr>
     <tr>
         <td><a href="XSB2205"><img src="icons/units/XSB2205_icon.png" width="21px" /></a></td>
         <td><code>xsb2205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2205">Uosthu: Tech 2 Improved Torpedo Launcher</a></td>
+        <td><a href="XSB2205">Uosthu: Tech 2 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="XSB2301"><img src="icons/units/XSB2301_icon.png" width="21px" /></a></td>
         <td><code>xsb2301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2301">Uttaushala: Tech 2 Improved Point Defense</a></td>
+        <td><a href="XSB2301">Uttaushala: Tech 2 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="XSB2303"><img src="icons/units/XSB2303_icon.png" width="21px" /></a></td>
         <td><code>xsb2303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2303">Zthuthaam: Tech 2 Field Artillery Installation</a></td>
+        <td><a href="XSB2303">Zthuthaam: Tech 2 Artillery Installation</a></td>
     </tr>
     <tr>
         <td><a href="XSB3201"><img src="icons/units/XSB3201_icon.png" width="21px" /></a></td>
         <td><code>xsb3201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB3201">Sele-esel: Tech 2 Improved Radar System</a></td>
+        <td><a href="XSB3201">Sele-esel: Tech 2 Radar System</a></td>
     </tr>
     <tr>
         <td><a href="XSB3202"><img src="icons/units/XSB3202_icon.png" width="21px" /></a></td>
         <td><code>xsb3202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB3202">Tech 2 Improved Sonar System</a></td>
+        <td><a href="XSB3202">Tech 2 Sonar System</a></td>
     </tr>
     <tr>
         <td><a href="XSB4201"><img src="icons/units/XSB4201_icon.png" width="21px" /></a></td>
@@ -478,7 +478,7 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSB4202"><img src="icons/units/XSB4202_icon.png" width="21px" /></a></td>
         <td><code>xsb4202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB4202">Atha: Tech 2 Basic Shield Generator</a></td>
+        <td><a href="XSB4202">Atha: Tech 2 Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="XSB4203"><img src="icons/units/XSB4203_icon.png" width="21px" /></a></td>
@@ -514,13 +514,13 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSL0205"><img src="icons/units/XSL0205_icon.png" width="21px" /></a></td>
         <td><code>xsl0205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0205">Iashavoh: Tech 2 AA Hovertank</a></td>
+        <td><a href="XSL0205">Iashavoh: Tech 2 Mobile Anti-Air Cannon</a></td>
     </tr>
     <tr>
         <td><a href="XSL0208"><img src="icons/units/XSL0208_icon.png" width="21px" /></a></td>
         <td><code>xsl0208</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0208">Tech 2 T2 Engineer</a></td>
+        <td><a href="XSL0208">Tech 2 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="XSM0001"><img src="icons/units/XSM0001_icon.png" width="21px" /></a></td>
@@ -538,7 +538,7 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSS0202"><img src="icons/units/XSS0202_icon.png" width="21px" /></a></td>
         <td><code>xss0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSS0202">Ithalua: Tech 2 Light Cruiser</a></td>
+        <td><a href="XSS0202">Ithalua: Tech 2 Cruiser</a></td>
     </tr>
     <tr>
         <td><a href="BRPAT3GUNSHIP"><img src="icons/units/BRPAT3GUNSHIP_icon.png" width="21px" /></a></td>
@@ -814,19 +814,19 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSB0301"><img src="icons/units/XSB0301_icon.png" width="21px" /></a></td>
         <td><code>xsb0301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0301">Tech 3 Advanced Land Factory</a></td>
+        <td><a href="XSB0301">Tech 3 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0302"><img src="icons/units/XSB0302_icon.png" width="21px" /></a></td>
         <td><code>xsb0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0302">Tech 3 Advanced Air Factory</a></td>
+        <td><a href="XSB0302">Tech 3 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0303"><img src="icons/units/XSB0303_icon.png" width="21px" /></a></td>
         <td><code>xsb0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0303">Uosiya: Tech 3 Advanced Naval Factory</a></td>
+        <td><a href="XSB0303">Uosiya: Tech 3 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0304"><img src="icons/units/XSB0304_icon.png" width="21px" /></a></td>
@@ -838,19 +838,19 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSB1301"><img src="icons/units/XSB1301_icon.png" width="21px" /></a></td>
         <td><code>xsb1301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB1301">Tech 3 Advanced Power Generator</a></td>
+        <td><a href="XSB1301">Tech 3 Power Generator</a></td>
     </tr>
     <tr>
         <td><a href="XSB1302"><img src="icons/units/XSB1302_icon.png" width="21px" /></a></td>
         <td><code>xsb1302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB1302">Tech 3 Advanced Mass Extractor</a></td>
+        <td><a href="XSB1302">Tech 3 Mass Extractor</a></td>
     </tr>
     <tr>
         <td><a href="XSB1303"><img src="icons/units/XSB1303_icon.png" width="21px" /></a></td>
         <td><code>xsb1303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB1303">Tech 3 Advanced Mass Fabricator</a></td>
+        <td><a href="XSB1303">Tech 3 Mass Fabricator</a></td>
     </tr>
     <tr>
         <td><a href="XSB1304"><img src="icons/units/XSB1304_icon.png" width="21px" /></a></td>
@@ -880,7 +880,7 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSB2304"><img src="icons/units/XSB2304_icon.png" width="21px" /></a></td>
         <td><code>xsb2304</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2304">Iathu-ioz: Tech 3 AutoCannon AA Defense</a></td>
+        <td><a href="XSB2304">Iathu-ioz: Tech 3 Anti-Air Defense</a></td>
     </tr>
     <tr>
         <td><a href="XSB2305"><img src="icons/units/XSB2305_icon.png" width="21px" /></a></td>
@@ -898,13 +898,13 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSB3105"><img src="icons/units/XSB3105_icon.png" width="21px" /></a></td>
         <td><code>xsb3105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB3105">Tech 3 Advanced Energy Storage</a></td>
+        <td><a href="XSB3105">Tech 3 Energy Storage</a></td>
     </tr>
     <tr>
         <td><a href="XSB3106"><img src="icons/units/XSB3106_icon.png" width="21px" /></a></td>
         <td><code>xsb3106</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB3106">Tech 3 Advanced Mass Storage</a></td>
+        <td><a href="XSB3106">Tech 3 Mass Storage</a></td>
     </tr>
     <tr>
         <td><a href="XSB3304"><img src="icons/units/XSB3304_icon.png" width="21px" /></a></td>
@@ -964,13 +964,13 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSL0307"><img src="icons/units/XSL0307_icon.png" width="21px" /></a></td>
         <td><code>xsl0307</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0307">Athanah: Tech 3 Hover Shield Generator</a></td>
+        <td><a href="XSL0307">Athanah: Tech 3 Mobile Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="XSL0309"><img src="icons/units/XSL0309_icon.png" width="21px" /></a></td>
         <td><code>xsl0309</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0309">Tech 3 T3 Engineer</a></td>
+        <td><a href="XSL0309">Tech 3 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="XSS0302"><img src="icons/units/XSS0302_icon.png" width="21px" /></a></td>

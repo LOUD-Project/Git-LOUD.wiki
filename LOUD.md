@@ -51,7 +51,7 @@
 <a href="UEA0101" title="Hummingbird"><img src="icons/units/UEA0101_icon.png" /></a>
 <a href="UEA0102" title="Cyclone"><img src="icons/units/UEA0102_icon.png" /></a>
 <a href="UEA0103" title="Scorcher"><img src="icons/units/UEA0103_icon.png" /></a>
-<a href="UEA0107" title="Courier"><img src="icons/units/UEA0107_icon.png" /></a>
+<a href="UEA0107" title="C-6 Courier"><img src="icons/units/UEA0107_icon.png" /></a>
 <a href="UEB0101" title="UEB0101"><img src="icons/units/UEB0101_icon.png" /></a>
 <a href="UEB0102" title="UEB0102"><img src="icons/units/UEB0102_icon.png" /></a>
 <a href="UEB0103" title="UEB0103"><img src="icons/units/UEB0103_icon.png" /></a>
@@ -60,8 +60,8 @@
 <a href="UEB1103" title="UEB1103"><img src="icons/units/UEB1103_icon.png" /></a>
 <a href="UEB1105" title="UEB1105"><img src="icons/units/UEB1105_icon.png" /></a>
 <a href="UEB1106" title="UEB1106"><img src="icons/units/UEB1106_icon.png" /></a>
-<a href="UEB2101" title="Plasma Cannon"><img src="icons/units/UEB2101_icon.png" /></a>
-<a href="UEB2104" title="Railgun"><img src="icons/units/UEB2104_icon.png" /></a>
+<a href="UEB2101" title="DM1 Plasma Cannon"><img src="icons/units/UEB2101_icon.png" /></a>
+<a href="UEB2104" title="DA1 Railgun"><img src="icons/units/UEB2104_icon.png" /></a>
 <a href="UEB2109" title="DN1"><img src="icons/units/UEB2109_icon.png" /></a>
 <a href="UEB3101" title="UEB3101"><img src="icons/units/UEB3101_icon.png" /></a>
 <a href="UEB3102" title="UEB3102"><img src="icons/units/UEB3102_icon.png" /></a>
@@ -71,7 +71,7 @@
 <a href="UEL0104" title="Archer"><img src="icons/units/UEL0104_icon.png" /></a>
 <a href="UEL0105" title="UEL0105"><img src="icons/units/UEL0105_icon.png" /></a>
 <a href="UEL0106" title="Mech Marine"><img src="icons/units/UEL0106_icon.png" /></a>
-<a href="UEL0201" title="Striker"><img src="icons/units/UEL0201_icon.png" /></a>
+<a href="UEL0201" title="MA12 Striker"><img src="icons/units/UEL0201_icon.png" /></a>
 <a href="UES0103" title="Thunderhead Class"><img src="icons/units/UES0103_icon.png" /></a>
 <a href="UES0203" title="Tigershark"><img src="icons/units/UES0203_icon.png" /></a>
 <a href="XEA3204" title="C-D2 ''Rover-2''"><img src="icons/units/XEA3204_icon.png" /></a>
@@ -79,7 +79,7 @@
 ### Tech 2
 <a href="DEA0202" title="Janus"><img src="icons/units/DEA0202_icon.png" /></a>
 <a href="DEL0204" title="Mongoose"><img src="icons/units/DEL0204_icon.png" /></a>
-<a href="UEA0104" title="Star Lifter"><img src="icons/units/UEA0104_icon.png" /></a>
+<a href="UEA0104" title="C14 Star Lifter"><img src="icons/units/UEA0104_icon.png" /></a>
 <a href="UEA0203" title="Stinger"><img src="icons/units/UEA0203_icon.png" /></a>
 <a href="UEA0204" title="Stork"><img src="icons/units/UEA0204_icon.png" /></a>
 <a href="UEB0201" title="UEB0201"><img src="icons/units/UEB0201_icon.png" /></a>
@@ -110,13 +110,13 @@
 <a href="UEM0006" title="Calcicrete 2.0"><img src="icons/units/UEM0006_icon.png" /></a>
 <a href="UES0201" title="Valiant Class"><img src="icons/units/UES0201_icon.png" /></a>
 <a href="UES0202" title="Governor Class"><img src="icons/units/UES0202_icon.png" /></a>
-<a href="XEB0104" title="Kennel"><img src="icons/units/XEB0104_icon.png" /></a>
+<a href="XEB0104" title="The Kennel"><img src="icons/units/XEB0104_icon.png" /></a>
 <a href="XEL0209" title="Sparky"><img src="icons/units/XEL0209_icon.png" /></a>
 <a href="XES0102" title="Cooper"><img src="icons/units/XES0102_icon.png" /></a>
 <a href="XES0205" title="Bulwark"><img src="icons/units/XES0205_icon.png" /></a>
 
 ### Tech 3
-<a href="UEA0302" title="Blackbird"><img src="icons/units/UEA0302_icon.png" /></a>
+<a href="UEA0302" title="SR90 Blackbird"><img src="icons/units/UEA0302_icon.png" /></a>
 <a href="UEA0303" title="Wasp"><img src="icons/units/UEA0303_icon.png" /></a>
 <a href="UEA0304" title="Ambassador"><img src="icons/units/UEA0304_icon.png" /></a>
 <a href="UEA0305" title="Broadsword"><img src="icons/units/UEA0305_icon.png" /></a>
@@ -146,7 +146,7 @@
 <a href="UES0305" title="UES0305"><img src="icons/units/UES0305_icon.png" /></a>
 <a href="XEA0002" title="XEA0002"><img src="icons/units/XEA0002_icon.png" /></a>
 <a href="XEA0306" title="Continental"><img src="icons/units/XEA0306_icon.png" /></a>
-<a href="XEB0204" title="Kennel"><img src="icons/units/XEB0204_icon.png" /></a>
+<a href="XEB0204" title="The Kennel"><img src="icons/units/XEB0204_icon.png" /></a>
 <a href="XEB2306" title="Ravager"><img src="icons/units/XEB2306_icon.png" /></a>
 <a href="XEL0305" title="Percival"><img src="icons/units/XEL0305_icon.png" /></a>
 <a href="XEL0306" title="Spearhead"><img src="icons/units/XEL0306_icon.png" /></a>
@@ -252,7 +252,7 @@
 <a href="UAB4301" title="Radiance"><img src="icons/units/UAB4301_icon.png" /></a>
 <a href="UAB4302" title="Patron"><img src="icons/units/UAB4302_icon.png" /></a>
 <a href="UAL0301" title="UAL0301"><img src="icons/units/UAL0301_icon.png" /></a>
-<a href="UAL0303" title="Harbinger"><img src="icons/units/UAL0303_icon.png" /></a>
+<a href="UAL0303" title="Harbinger Mark IV"><img src="icons/units/UAL0303_icon.png" /></a>
 <a href="UAL0304" title="Serenity"><img src="icons/units/UAL0304_icon.png" /></a>
 <a href="UAL0308" title="Refuge"><img src="icons/units/UAL0308_icon.png" /></a>
 <a href="UAL0309" title="UAL0309"><img src="icons/units/UAL0309_icon.png" /></a>
@@ -279,7 +279,7 @@
 ## Cybran
 
 ### Tech 1
-<a href="URA0101" title="Peeker"><img src="icons/units/URA0101_icon.png" /></a>
+<a href="URA0101" title="Flying Eyes"><img src="icons/units/URA0101_icon.png" /></a>
 <a href="URA0102" title="Prowler"><img src="icons/units/URA0102_icon.png" /></a>
 <a href="URA0103" title="Zeus"><img src="icons/units/URA0103_icon.png" /></a>
 <a href="URA0107" title="Skyhook"><img src="icons/units/URA0107_icon.png" /></a>
@@ -308,10 +308,10 @@
 <a href="XRA0105" title="Jester"><img src="icons/units/XRA0105_icon.png" /></a>
 
 ### Tech 2
-<a href="DRA0202" title="Talon"><img src="icons/units/DRA0202_icon.png" /></a>
+<a href="DRA0202" title="Corsair"><img src="icons/units/DRA0202_icon.png" /></a>
 <a href="DRL0204" title="Hoplite"><img src="icons/units/DRL0204_icon.png" /></a>
 <a href="URA0104" title="Dragon Fly"><img src="icons/units/URA0104_icon.png" /></a>
-<a href="URA0203" title="Sky Spider"><img src="icons/units/URA0203_icon.png" /></a>
+<a href="URA0203" title="Renegade"><img src="icons/units/URA0203_icon.png" /></a>
 <a href="URA0204" title="Cormorant"><img src="icons/units/URA0204_icon.png" /></a>
 <a href="URB0201" title="URB0201"><img src="icons/units/URB0201_icon.png" /></a>
 <a href="URB0202" title="URB0202"><img src="icons/units/URB0202_icon.png" /></a>
@@ -322,8 +322,8 @@
 <a href="URB2105" title="URB2105"><img src="icons/units/URB2105_icon.png" /></a>
 <a href="URB2106" title="URB2106"><img src="icons/units/URB2106_icon.png" /></a>
 <a href="URB2108" title="TML-4"><img src="icons/units/URB2108_icon.png" /></a>
-<a href="URB2204" title="Sky Web"><img src="icons/units/URB2204_icon.png" /></a>
-<a href="URB2205" title="Tentacle"><img src="icons/units/URB2205_icon.png" /></a>
+<a href="URB2204" title="Burst Master"><img src="icons/units/URB2204_icon.png" /></a>
+<a href="URB2205" title="Nanite Torpedo Array"><img src="icons/units/URB2205_icon.png" /></a>
 <a href="URB2301" title="Cerberus"><img src="icons/units/URB2301_icon.png" /></a>
 <a href="URB2303" title="Gunther"><img src="icons/units/URB2303_icon.png" /></a>
 <a href="URB3201" title="URB3201"><img src="icons/units/URB3201_icon.png" /></a>
@@ -345,11 +345,11 @@
 <a href="URS0201" title="Salem Class"><img src="icons/units/URS0201_icon.png" /></a>
 <a href="URS0202" title="Siren Class"><img src="icons/units/URS0202_icon.png" /></a>
 <a href="XRB0104" title="The Hive"><img src="icons/units/XRB0104_icon.png" /></a>
-<a href="XRB0204" title="Hive Mk. II"><img src="icons/units/XRB0204_icon.png" /></a>
+<a href="XRB0204" title="The Hive"><img src="icons/units/XRB0204_icon.png" /></a>
 <a href="XRL0004" title="XRL0004"><img src="icons/units/XRL0004_icon.png" /></a>
 <a href="XRL0302" title="Fire Beetle"><img src="icons/units/XRL0302_icon.png" /></a>
 <a href="XRS0204" title="Barracuda"><img src="icons/units/XRS0204_icon.png" /></a>
-<a href="XRS0205" title="Mermaid"><img src="icons/units/XRS0205_icon.png" /></a>
+<a href="XRS0205" title="CI:18 Mermaid"><img src="icons/units/XRS0205_icon.png" /></a>
 
 ### Tech 3
 <a href="BRA0309" title="Vanisher"><img src="icons/units/BRA0309_icon.png" /></a>
@@ -382,13 +382,13 @@
 <a href="URS0304" title="Plan B"><img src="icons/units/URS0304_icon.png" /></a>
 <a href="URS0305" title="Flood XR"><img src="icons/units/URS0305_icon.png" /></a>
 <a href="XRA0305" title="Wailer"><img src="icons/units/XRA0305_icon.png" /></a>
-<a href="XRB0304" title="Hive Mk. III"><img src="icons/units/XRB0304_icon.png" /></a>
+<a href="XRB0304" title="The Hive"><img src="icons/units/XRB0304_icon.png" /></a>
 <a href="XRB2308" title="HARMS"><img src="icons/units/XRB2308_icon.png" /></a>
 <a href="XRB3301" title="Soothsayer"><img src="icons/units/XRB3301_icon.png" /></a>
 <a href="XRL0002" title="XRL0002"><img src="icons/units/XRL0002_icon.png" /></a>
 <a href="XRL0003" title="XRL0003"><img src="icons/units/XRL0003_icon.png" /></a>
 <a href="XRL0005" title="XRL0005"><img src="icons/units/XRL0005_icon.png" /></a>
-<a href="XRL0305" title="Brick"><img src="icons/units/XRL0305_icon.png" /></a>
+<a href="XRL0305" title="The Brick"><img src="icons/units/XRL0305_icon.png" /></a>
 
 ### Experimental
 <a href="SRB1401" title="Demiurge"><img src="icons/units/SRB1401_icon.png" /></a>

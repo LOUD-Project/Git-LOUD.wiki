@@ -220,7 +220,7 @@ Units with the <code>EXPERIMENTAL</code> category.
         <td><a href="SAA0306"><img src="icons/units/SAA0306_icon.png" width="21px" /></a></td>
         <td><code>saa0306</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAA0306">Solaris: Experimental Air Transport</a></td>
+        <td><a href="SAA0306">Solaris: Heavy Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="SAB0401"><img src="icons/units/SAB0401_icon.png" width="21px" /></a></td>

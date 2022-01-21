@@ -106,49 +106,49 @@ Units with the <code>AEON</code> category.
         <td><a href="UAB0101"><img src="icons/units/UAB0101_icon.png" width="21px" /></a></td>
         <td><code>uab0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0101">Tech 1 Basic Land Factory</a></td>
+        <td><a href="UAB0101">Tech 1 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0102"><img src="icons/units/UAB0102_icon.png" width="21px" /></a></td>
         <td><code>uab0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0102">Tech 1 Basic Air Factory</a></td>
+        <td><a href="UAB0102">Tech 1 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0103"><img src="icons/units/UAB0103_icon.png" width="21px" /></a></td>
         <td><code>uab0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0103">Tech 1 Basic Naval Factory</a></td>
+        <td><a href="UAB0103">Tech 1 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB1101"><img src="icons/units/UAB1101_icon.png" width="21px" /></a></td>
         <td><code>uab1101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB1101">Tech 1 Basic Power Generator</a></td>
+        <td><a href="UAB1101">Tech 1 Power Generator</a></td>
     </tr>
     <tr>
         <td><a href="UAB1102"><img src="icons/units/UAB1102_icon.png" width="21px" /></a></td>
         <td><code>uab1102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB1102">Tech 1 Basic Hydrocarbon Power Plant</a></td>
+        <td><a href="UAB1102">Tech 1 Hydrocarbon Power Plant</a></td>
     </tr>
     <tr>
         <td><a href="UAB1103"><img src="icons/units/UAB1103_icon.png" width="21px" /></a></td>
         <td><code>uab1103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB1103">Tech 1 Basic Mass Extractor</a></td>
+        <td><a href="UAB1103">Tech 1 Mass Extractor</a></td>
     </tr>
     <tr>
         <td><a href="UAB1105"><img src="icons/units/UAB1105_icon.png" width="21px" /></a></td>
         <td><code>uab1105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB1105">Tech 1 Basic Energy Storage</a></td>
+        <td><a href="UAB1105">Tech 1 Energy Storage</a></td>
     </tr>
     <tr>
         <td><a href="UAB1106"><img src="icons/units/UAB1106_icon.png" width="21px" /></a></td>
         <td><code>uab1106</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB1106">Tech 1 Basic Mass Storage</a></td>
+        <td><a href="UAB1106">Tech 1 Mass Storage</a></td>
     </tr>
     <tr>
         <td><a href="UAB2101"><img src="icons/units/UAB2101_icon.png" width="21px" /></a></td>
@@ -160,19 +160,19 @@ Units with the <code>AEON</code> category.
         <td><a href="UAB2104"><img src="icons/units/UAB2104_icon.png" width="21px" /></a></td>
         <td><code>uab2104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB2104">Seeker: Tech 1 Basic AA Defense</a></td>
+        <td><a href="UAB2104">Seeker: Tech 1 Anti-Air Turret</a></td>
     </tr>
     <tr>
         <td><a href="UAB2109"><img src="icons/units/UAB2109_icon.png" width="21px" /></a></td>
         <td><code>uab2109</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB2109">Tide: Tech 1 Basic Torpedo Launcher</a></td>
+        <td><a href="UAB2109">Tide: Tech 1 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="UAB3101"><img src="icons/units/UAB3101_icon.png" width="21px" /></a></td>
         <td><code>uab3101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB3101">Tech 1 Basic Radar System</a></td>
+        <td><a href="UAB3101">Tech 1 Radar System</a></td>
     </tr>
     <tr>
         <td><a href="UAB3102"><img src="icons/units/UAB3102_icon.png" width="21px" /></a></td>
@@ -190,7 +190,7 @@ Units with the <code>AEON</code> category.
         <td><a href="UAL0101"><img src="icons/units/UAL0101_icon.png" width="21px" /></a></td>
         <td><code>ual0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0101">Spirit: Tech 1 Hover Scout</a></td>
+        <td><a href="UAL0101">Spirit: Tech 1 Land Scout</a></td>
     </tr>
     <tr>
         <td><a href="UAL0103"><img src="icons/units/UAL0103_icon.png" width="21px" /></a></td>
@@ -226,13 +226,13 @@ Units with the <code>AEON</code> category.
         <td><a href="UAL0201"><img src="icons/units/UAL0201_icon.png" width="21px" /></a></td>
         <td><code>ual0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0201">Aurora: Tech 1 Light HoverTank</a></td>
+        <td><a href="UAL0201">Aurora: Tech 1 Light Tank</a></td>
     </tr>
     <tr>
         <td><a href="UAS0102"><img src="icons/units/UAS0102_icon.png" width="21px" /></a></td>
         <td><code>uas0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0102">Shard: Tech 1 AA Support Boat</a></td>
+        <td><a href="UAS0102">Shard: Tech 1 Attack Boat</a></td>
     </tr>
     <tr>
         <td><a href="UAS0103"><img src="icons/units/UAS0103_icon.png" width="21px" /></a></td>
@@ -244,7 +244,7 @@ Units with the <code>AEON</code> category.
         <td><a href="UAS0203"><img src="icons/units/UAS0203_icon.png" width="21px" /></a></td>
         <td><code>uas0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0203">Sylph: Tech 1 Submarine</a></td>
+        <td><a href="UAS0203">Sylph: Tech 1 Attack Submarine</a></td>
     </tr>
     <tr>
         <td><a href="BAB1202"><img src="icons/units/BAB1202_icon.png" width="21px" /></a></td>
@@ -340,7 +340,7 @@ Units with the <code>AEON</code> category.
         <td><a href="UAA0104"><img src="icons/units/UAA0104_icon.png" width="21px" /></a></td>
         <td><code>uaa0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAA0104">Aluminar: Tech 2 Combat Air Transport</a></td>
+        <td><a href="UAA0104">Aluminar: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="UAA0203"><img src="icons/units/UAA0203_icon.png" width="21px" /></a></td>
@@ -364,19 +364,19 @@ Units with the <code>AEON</code> category.
         <td><a href="UAB0201"><img src="icons/units/UAB0201_icon.png" width="21px" /></a></td>
         <td><code>uab0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0201">Tech 2 Improved Land Factory</a></td>
+        <td><a href="UAB0201">Tech 2 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0202"><img src="icons/units/UAB0202_icon.png" width="21px" /></a></td>
         <td><code>uab0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0202">Tech 2 Improved Air Factory</a></td>
+        <td><a href="UAB0202">Tech 2 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0203"><img src="icons/units/UAB0203_icon.png" width="21px" /></a></td>
         <td><code>uab0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0203">Tech 2 Improved Naval Factory</a></td>
+        <td><a href="UAB0203">Tech 2 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB1104"><img src="icons/units/UAB1104_icon.png" width="21px" /></a></td>
@@ -394,13 +394,13 @@ Units with the <code>AEON</code> category.
         <td><a href="UAB1201"><img src="icons/units/UAB1201_icon.png" width="21px" /></a></td>
         <td><code>uab1201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB1201">Tech 2 Improved Power Generator</a></td>
+        <td><a href="UAB1201">Tech 2 Power Generator</a></td>
     </tr>
     <tr>
         <td><a href="UAB1202"><img src="icons/units/UAB1202_icon.png" width="21px" /></a></td>
         <td><code>uab1202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB1202">Tech 2 Improved Mass Extractor</a></td>
+        <td><a href="UAB1202">Tech 2 Mass Extractor</a></td>
     </tr>
     <tr>
         <td><a href="UAB1203"><img src="icons/units/UAB1203_icon.png" width="21px" /></a></td>
@@ -412,13 +412,13 @@ Units with the <code>AEON</code> category.
         <td><a href="UAB2105"><img src="icons/units/UAB2105_icon.png" width="21px" /></a></td>
         <td><code>uab2105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB2105">Tech 2 Improved Energy Storage</a></td>
+        <td><a href="UAB2105">Tech 2 Energy Storage</a></td>
     </tr>
     <tr>
         <td><a href="UAB2106"><img src="icons/units/UAB2106_icon.png" width="21px" /></a></td>
         <td><code>uab2106</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB2106">Tech 2 Improved Mass Storage</a></td>
+        <td><a href="UAB2106">Tech 2 Mass Storage</a></td>
     </tr>
     <tr>
         <td><a href="UAB2108"><img src="icons/units/UAB2108_icon.png" width="21px" /></a></td>
@@ -430,37 +430,37 @@ Units with the <code>AEON</code> category.
         <td><a href="UAB2204"><img src="icons/units/UAB2204_icon.png" width="21px" /></a></td>
         <td><code>uab2204</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB2204">Marr: Tech 2 AA Flak Battery</a></td>
+        <td><a href="UAB2204">Marr: Tech 2 Anti-Air Flak Artillery</a></td>
     </tr>
     <tr>
         <td><a href="UAB2205"><img src="icons/units/UAB2205_icon.png" width="21px" /></a></td>
         <td><code>uab2205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB2205">Wave Break: Tech 2 Improved Torpedo Launcher</a></td>
+        <td><a href="UAB2205">Wave Break: Tech 2 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="UAB2301"><img src="icons/units/UAB2301_icon.png" width="21px" /></a></td>
         <td><code>uab2301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB2301">Oblivion: Tech 2 Improved Point Defense</a></td>
+        <td><a href="UAB2301">Oblivion: Tech 2 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="UAB2303"><img src="icons/units/UAB2303_icon.png" width="21px" /></a></td>
         <td><code>uab2303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB2303">Miasma: Tech 2 Field Artillery</a></td>
+        <td><a href="UAB2303">Miasma: Tech 2 Artillery Installation</a></td>
     </tr>
     <tr>
         <td><a href="UAB3201"><img src="icons/units/UAB3201_icon.png" width="21px" /></a></td>
         <td><code>uab3201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB3201">Tech 2 Improved Radar System</a></td>
+        <td><a href="UAB3201">Tech 2 Radar System</a></td>
     </tr>
     <tr>
         <td><a href="UAB3202"><img src="icons/units/UAB3202_icon.png" width="21px" /></a></td>
         <td><code>uab3202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB3202">Tech 2 Improved Sonar System</a></td>
+        <td><a href="UAB3202">Tech 2 Sonar System</a></td>
     </tr>
     <tr>
         <td><a href="UAB4201"><img src="icons/units/UAB4201_icon.png" width="21px" /></a></td>
@@ -472,7 +472,7 @@ Units with the <code>AEON</code> category.
         <td><a href="UAB4202"><img src="icons/units/UAB4202_icon.png" width="21px" /></a></td>
         <td><code>uab4202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB4202">Shield of Light: Tech 2 Standard Shield Generator</a></td>
+        <td><a href="UAB4202">Shield of Light: Tech 2 Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="UAB4203"><img src="icons/units/UAB4203_icon.png" width="21px" /></a></td>
@@ -508,7 +508,7 @@ Units with the <code>AEON</code> category.
         <td><a href="UAL0205"><img src="icons/units/UAL0205_icon.png" width="21px" /></a></td>
         <td><code>ual0205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0205">Ascendant: Tech 2 AA Flak Hovertank</a></td>
+        <td><a href="UAL0205">Ascendant: Tech 2 Mobile AA Flak Artillery</a></td>
     </tr>
     <tr>
         <td><a href="UAL0208"><img src="icons/units/UAL0208_icon.png" width="21px" /></a></td>
@@ -538,19 +538,19 @@ Units with the <code>AEON</code> category.
         <td><a href="UAS0202"><img src="icons/units/UAS0202_icon.png" width="21px" /></a></td>
         <td><code>uas0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0202">Infinity Class: Tech 2 AA Cruiser</a></td>
+        <td><a href="UAS0202">Infinity Class: Tech 2 Cruiser</a></td>
     </tr>
     <tr>
         <td><a href="XAA0202"><img src="icons/units/XAA0202_icon.png" width="21px" /></a></td>
         <td><code>xaa0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAA0202">Swift Wind: Tech 2 Improved Fighter</a></td>
+        <td><a href="XAA0202">Swift Wind: Tech 2 Combat Fighter</a></td>
     </tr>
     <tr>
         <td><a href="XAL0203"><img src="icons/units/XAL0203_icon.png" width="21px" /></a></td>
         <td><code>xal0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAL0203">Blaze: Tech 2 Assault HoverTank</a></td>
+        <td><a href="XAL0203">Blaze: Tech 2 Assault Tank</a></td>
     </tr>
     <tr>
         <td><a href="XAS0204"><img src="icons/units/XAS0204_icon.png" width="21px" /></a></td>
@@ -664,7 +664,7 @@ Units with the <code>AEON</code> category.
         <td><a href="SAB2306"><img src="icons/units/SAB2306_icon.png" width="21px" /></a></td>
         <td><code>sab2306</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAB2306">Orbos: Tech 3 Heavy Point Defence</a></td>
+        <td><a href="SAB2306">Orbos: Tech 3 Heavy Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="SAB2308"><img src="icons/units/SAB2308_icon.png" width="21px" /></a></td>
@@ -748,19 +748,19 @@ Units with the <code>AEON</code> category.
         <td><a href="UAB0301"><img src="icons/units/UAB0301_icon.png" width="21px" /></a></td>
         <td><code>uab0301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0301">Tech 3 Advanced Land Factory</a></td>
+        <td><a href="UAB0301">Tech 3 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0302"><img src="icons/units/UAB0302_icon.png" width="21px" /></a></td>
         <td><code>uab0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0302">Tech 3 Advanced Air Factory</a></td>
+        <td><a href="UAB0302">Tech 3 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0303"><img src="icons/units/UAB0303_icon.png" width="21px" /></a></td>
         <td><code>uab0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0303">Tech 3 Advanced Naval Factory</a></td>
+        <td><a href="UAB0303">Tech 3 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0304"><img src="icons/units/UAB0304_icon.png" width="21px" /></a></td>
@@ -772,19 +772,19 @@ Units with the <code>AEON</code> category.
         <td><a href="UAB1301"><img src="icons/units/UAB1301_icon.png" width="21px" /></a></td>
         <td><code>uab1301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB1301">Tech 3 Advanced Power Generator</a></td>
+        <td><a href="UAB1301">Tech 3 Power Generator</a></td>
     </tr>
     <tr>
         <td><a href="UAB1302"><img src="icons/units/UAB1302_icon.png" width="21px" /></a></td>
         <td><code>uab1302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB1302">Tech 3 Advanced Mass Extractor</a></td>
+        <td><a href="UAB1302">Tech 3 Mass Extractor</a></td>
     </tr>
     <tr>
         <td><a href="UAB1303"><img src="icons/units/UAB1303_icon.png" width="21px" /></a></td>
         <td><code>uab1303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB1303">Tech 3 Advanced Mass Fabricator</a></td>
+        <td><a href="UAB1303">Tech 3 Mass Fabricator</a></td>
     </tr>
     <tr>
         <td><a href="UAB1304"><img src="icons/units/UAB1304_icon.png" width="21px" /></a></td>
@@ -814,7 +814,7 @@ Units with the <code>AEON</code> category.
         <td><a href="UAB2304"><img src="icons/units/UAB2304_icon.png" width="21px" /></a></td>
         <td><code>uab2304</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB2304">Transcender: Tech 3 SAM Launcher</a></td>
+        <td><a href="UAB2304">Transcender: Tech 3 Anti-Air SAM Launcher</a></td>
     </tr>
     <tr>
         <td><a href="UAB2305"><img src="icons/units/UAB2305_icon.png" width="21px" /></a></td>
@@ -838,13 +838,13 @@ Units with the <code>AEON</code> category.
         <td><a href="UAB3105"><img src="icons/units/UAB3105_icon.png" width="21px" /></a></td>
         <td><code>uab3105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB3105">Tech 3 Advanced Energy Storage</a></td>
+        <td><a href="UAB3105">Tech 3 Energy Storage</a></td>
     </tr>
     <tr>
         <td><a href="UAB3106"><img src="icons/units/UAB3106_icon.png" width="21px" /></a></td>
         <td><code>uab3106</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB3106">Tech 3 Advanced Mass Storage</a></td>
+        <td><a href="UAB3106">Tech 3 Mass Storage</a></td>
     </tr>
     <tr>
         <td><a href="UAB3304"><img src="icons/units/UAB3304_icon.png" width="21px" /></a></td>
@@ -886,7 +886,7 @@ Units with the <code>AEON</code> category.
         <td><a href="UAL0303"><img src="icons/units/UAL0303_icon.png" width="21px" /></a></td>
         <td><code>ual0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0303">Harbinger: Tech 3 Heavy Assault Bot</a></td>
+        <td><a href="UAL0303">Harbinger Mark IV: Tech 3 Heavy Assault Bot</a></td>
     </tr>
     <tr>
         <td><a href="UAL0304"><img src="icons/units/UAL0304_icon.png" width="21px" /></a></td>
@@ -898,13 +898,13 @@ Units with the <code>AEON</code> category.
         <td><a href="UAL0308"><img src="icons/units/UAL0308_icon.png" width="21px" /></a></td>
         <td><code>ual0308</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0308">Refuge: Tech 3 Hvy Mobile Shield Generator</a></td>
+        <td><a href="UAL0308">Refuge: Tech 3 Mobile Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="UAL0309"><img src="icons/units/UAL0309_icon.png" width="21px" /></a></td>
         <td><code>ual0309</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0309">Tech 3 T3 Engineer</a></td>
+        <td><a href="UAL0309">Tech 3 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="UAL0310"><img src="icons/units/UAL0310_icon.png" width="21px" /></a></td>
@@ -934,7 +934,7 @@ Units with the <code>AEON</code> category.
         <td><a href="UAS0305"><img src="icons/units/UAS0305_icon.png" width="21px" /></a></td>
         <td><code>uas0305</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0305">Tech 3 Mobile Sonar Platform</a></td>
+        <td><a href="UAS0305">Tech 3 Sonar Platform</a></td>
     </tr>
     <tr>
         <td><a href="WAB0201"><img src="icons/units/WAB0201_icon.png" width="21px" /></a></td>
@@ -958,7 +958,7 @@ Units with the <code>AEON</code> category.
         <td><a href="XAA0306"><img src="icons/units/XAA0306_icon.png" width="21px" /></a></td>
         <td><code>xaa0306</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAA0306">Solace: Tech 3 Advanced Torpedo Bomber</a></td>
+        <td><a href="XAA0306">Solace: Tech 3 Torpedo Bomber</a></td>
     </tr>
     <tr>
         <td><a href="XAB3301"><img src="icons/units/XAB3301_icon.png" width="21px" /></a></td>
@@ -976,7 +976,7 @@ Units with the <code>AEON</code> category.
         <td><a href="XAS0306"><img src="icons/units/XAS0306_icon.png" width="21px" /></a></td>
         <td><code>xas0306</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAS0306">Torrent Class: Tech 3 Missile Cruiser</a></td>
+        <td><a href="XAS0306">Torrent Class: Tech 3 Missile Ship</a></td>
     </tr>
     <tr>
         <td><a href="BAL0401"><img src="icons/units/BAL0401_icon.png" width="21px" /></a></td>
@@ -1024,7 +1024,7 @@ Units with the <code>AEON</code> category.
         <td><a href="SAA0306"><img src="icons/units/SAA0306_icon.png" width="21px" /></a></td>
         <td><code>saa0306</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAA0306">Solaris: Experimental Air Transport</a></td>
+        <td><a href="SAA0306">Solaris: Heavy Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="SAB0401"><img src="icons/units/SAB0401_icon.png" width="21px" /></a></td>

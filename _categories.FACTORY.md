@@ -28,73 +28,73 @@ Units with the <code>FACTORY</code> category.
         <td><a href="UAB0101"><img src="icons/units/UAB0101_icon.png" width="21px" /></a></td>
         <td><code>uab0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0101">Tech 1 Basic Land Factory</a></td>
+        <td><a href="UAB0101">Tech 1 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0102"><img src="icons/units/UAB0102_icon.png" width="21px" /></a></td>
         <td><code>uab0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0102">Tech 1 Basic Air Factory</a></td>
+        <td><a href="UAB0102">Tech 1 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0103"><img src="icons/units/UAB0103_icon.png" width="21px" /></a></td>
         <td><code>uab0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0103">Tech 1 Basic Naval Factory</a></td>
+        <td><a href="UAB0103">Tech 1 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0101"><img src="icons/units/UEB0101_icon.png" width="21px" /></a></td>
         <td><code>ueb0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0101">Tech 1 Basic Land Factory</a></td>
+        <td><a href="UEB0101">Tech 1 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0102"><img src="icons/units/UEB0102_icon.png" width="21px" /></a></td>
         <td><code>ueb0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0102">Tech 1 Basic Air Factory</a></td>
+        <td><a href="UEB0102">Tech 1 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0103"><img src="icons/units/UEB0103_icon.png" width="21px" /></a></td>
         <td><code>ueb0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0103">Tech 1 Basic Naval Factory</a></td>
+        <td><a href="UEB0103">Tech 1 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="URB0101"><img src="icons/units/URB0101_icon.png" width="21px" /></a></td>
         <td><code>urb0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0101">Tech 1 Basic Land Factory</a></td>
+        <td><a href="URB0101">Tech 1 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="URB0102"><img src="icons/units/URB0102_icon.png" width="21px" /></a></td>
         <td><code>urb0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0102">Tech 1 Basic Air Factory</a></td>
+        <td><a href="URB0102">Tech 1 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="URB0103"><img src="icons/units/URB0103_icon.png" width="21px" /></a></td>
         <td><code>urb0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0103">Tech 1 Basic Naval Factory</a></td>
+        <td><a href="URB0103">Tech 1 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0101"><img src="icons/units/XSB0101_icon.png" width="21px" /></a></td>
         <td><code>xsb0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0101">Tech 1 Basic Land Factory</a></td>
+        <td><a href="XSB0101">Tech 1 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0102"><img src="icons/units/XSB0102_icon.png" width="21px" /></a></td>
         <td><code>xsb0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0102">Ia-iya: Tech 1 Basic Air Factory</a></td>
+        <td><a href="XSB0102">Ia-iya: Tech 1 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0103"><img src="icons/units/XSB0103_icon.png" width="21px" /></a></td>
         <td><code>xsb0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0103">Tech 1 Basic Naval Factory</a></td>
+        <td><a href="XSB0103">Tech 1 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="SAB9201"><img src="icons/units/SAB9201_icon.png" width="21px" /></a></td>
@@ -124,73 +124,73 @@ Units with the <code>FACTORY</code> category.
         <td><a href="UAB0201"><img src="icons/units/UAB0201_icon.png" width="21px" /></a></td>
         <td><code>uab0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0201">Tech 2 Improved Land Factory</a></td>
+        <td><a href="UAB0201">Tech 2 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0202"><img src="icons/units/UAB0202_icon.png" width="21px" /></a></td>
         <td><code>uab0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0202">Tech 2 Improved Air Factory</a></td>
+        <td><a href="UAB0202">Tech 2 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0203"><img src="icons/units/UAB0203_icon.png" width="21px" /></a></td>
         <td><code>uab0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0203">Tech 2 Improved Naval Factory</a></td>
+        <td><a href="UAB0203">Tech 2 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0201"><img src="icons/units/UEB0201_icon.png" width="21px" /></a></td>
         <td><code>ueb0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0201">Tech 2 Improved Land Factory</a></td>
+        <td><a href="UEB0201">Tech 2 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0202"><img src="icons/units/UEB0202_icon.png" width="21px" /></a></td>
         <td><code>ueb0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0202">Tech 2 Improved Air Factory</a></td>
+        <td><a href="UEB0202">Tech 2 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0203"><img src="icons/units/UEB0203_icon.png" width="21px" /></a></td>
         <td><code>ueb0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0203">Tech 2 Improved Naval Factory</a></td>
+        <td><a href="UEB0203">Tech 2 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="URB0201"><img src="icons/units/URB0201_icon.png" width="21px" /></a></td>
         <td><code>urb0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0201">Tech 2 Improved Land Factory</a></td>
+        <td><a href="URB0201">Tech 2 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="URB0202"><img src="icons/units/URB0202_icon.png" width="21px" /></a></td>
         <td><code>urb0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0202">Tech 2 Improved Air Factory</a></td>
+        <td><a href="URB0202">Tech 2 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="URB0203"><img src="icons/units/URB0203_icon.png" width="21px" /></a></td>
         <td><code>urb0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0203">Tech 2 Improved Naval Factory</a></td>
+        <td><a href="URB0203">Tech 2 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0201"><img src="icons/units/XSB0201_icon.png" width="21px" /></a></td>
         <td><code>xsb0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0201">Tech 2 Improved Land Factory</a></td>
+        <td><a href="XSB0201">Tech 2 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0202"><img src="icons/units/XSB0202_icon.png" width="21px" /></a></td>
         <td><code>xsb0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0202">Tech 2 Improved Air Factory</a></td>
+        <td><a href="XSB0202">Tech 2 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0203"><img src="icons/units/XSB0203_icon.png" width="21px" /></a></td>
         <td><code>xsb0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0203">Uosiya: Tech 2 Improved Naval Factory</a></td>
+        <td><a href="XSB0203">Uosiya: Tech 2 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="SAB9301"><img src="icons/units/SAB9301_icon.png" width="21px" /></a></td>
@@ -202,7 +202,7 @@ Units with the <code>FACTORY</code> category.
         <td><a href="SEB3303"><img src="icons/units/SEB3303_icon.png" width="21px" /></a></td>
         <td><code>seb3303</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEB3303">Recon Sat Center: Tech 3 Satellite Launch Complex</a></td>
+        <td><a href="SEB3303">Novax Center: Tech 3 Satellite Launch Complex</a></td>
     </tr>
     <tr>
         <td><a href="SEB5310"><img src="icons/units/SEB5310_icon.png" width="21px" /></a></td>
@@ -238,19 +238,19 @@ Units with the <code>FACTORY</code> category.
         <td><a href="UAB0301"><img src="icons/units/UAB0301_icon.png" width="21px" /></a></td>
         <td><code>uab0301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0301">Tech 3 Advanced Land Factory</a></td>
+        <td><a href="UAB0301">Tech 3 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0302"><img src="icons/units/UAB0302_icon.png" width="21px" /></a></td>
         <td><code>uab0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0302">Tech 3 Advanced Air Factory</a></td>
+        <td><a href="UAB0302">Tech 3 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0303"><img src="icons/units/UAB0303_icon.png" width="21px" /></a></td>
         <td><code>uab0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0303">Tech 3 Advanced Naval Factory</a></td>
+        <td><a href="UAB0303">Tech 3 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAB0304"><img src="icons/units/UAB0304_icon.png" width="21px" /></a></td>
@@ -268,19 +268,19 @@ Units with the <code>FACTORY</code> category.
         <td><a href="UEB0301"><img src="icons/units/UEB0301_icon.png" width="21px" /></a></td>
         <td><code>ueb0301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0301">Tech 3 Advanced Land Factory</a></td>
+        <td><a href="UEB0301">Tech 3 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0302"><img src="icons/units/UEB0302_icon.png" width="21px" /></a></td>
         <td><code>ueb0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0302">Tech 3 Advanced Air Factory</a></td>
+        <td><a href="UEB0302">Tech 3 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0303"><img src="icons/units/UEB0303_icon.png" width="21px" /></a></td>
         <td><code>ueb0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0303">Tech 3 Advanced Naval Factory</a></td>
+        <td><a href="UEB0303">Tech 3 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0304"><img src="icons/units/UEB0304_icon.png" width="21px" /></a></td>
@@ -292,19 +292,19 @@ Units with the <code>FACTORY</code> category.
         <td><a href="URB0301"><img src="icons/units/URB0301_icon.png" width="21px" /></a></td>
         <td><code>urb0301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0301">Tech 3 Advanced Land Factory</a></td>
+        <td><a href="URB0301">Tech 3 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="URB0302"><img src="icons/units/URB0302_icon.png" width="21px" /></a></td>
         <td><code>urb0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0302">Tech 3 Advanced Air Factory</a></td>
+        <td><a href="URB0302">Tech 3 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="URB0303"><img src="icons/units/URB0303_icon.png" width="21px" /></a></td>
         <td><code>urb0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0303">Tech 3 Advanced Naval Factory</a></td>
+        <td><a href="URB0303">Tech 3 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="URB0304"><img src="icons/units/URB0304_icon.png" width="21px" /></a></td>
@@ -322,19 +322,19 @@ Units with the <code>FACTORY</code> category.
         <td><a href="XSB0301"><img src="icons/units/XSB0301_icon.png" width="21px" /></a></td>
         <td><code>xsb0301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0301">Tech 3 Advanced Land Factory</a></td>
+        <td><a href="XSB0301">Tech 3 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0302"><img src="icons/units/XSB0302_icon.png" width="21px" /></a></td>
         <td><code>xsb0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0302">Tech 3 Advanced Air Factory</a></td>
+        <td><a href="XSB0302">Tech 3 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0303"><img src="icons/units/XSB0303_icon.png" width="21px" /></a></td>
         <td><code>xsb0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0303">Uosiya: Tech 3 Advanced Naval Factory</a></td>
+        <td><a href="XSB0303">Uosiya: Tech 3 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSB0304"><img src="icons/units/XSB0304_icon.png" width="21px" /></a></td>

@@ -109,7 +109,7 @@ The build description for this unit is:
 
 ### Construction
 
-* <img src="icons/time.png" title="Time" /> 02:35 ‒ <img src="icons/energy.png" title="Energy" /> 203/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="XSB0301">Tech 3 Advanced Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 02:35 ‒ <img src="icons/energy.png" title="Energy" /> 203/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="XSB0301">Tech 3 Land Factory</a>
 * <img src="icons/time.png" title="Time" /> 01:36 ‒ <img src="icons/energy.png" title="Energy" /> 325/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="XSB0304">Tech 3 Quantum Gateway</a>
 * <img src="icons/time.png" title="Time" /> 05:10 ‒ <img src="icons/energy.png" title="Energy" /> 102/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
 * <img src="icons/time.png" title="Time" /> 17:13 ‒ <img src="icons/energy.png" title="Energy" /> 30/s ‒ <img src="icons/mass.png" title="Mass" /> 3/s — Built by <a href="SSA0001">Drone</a>

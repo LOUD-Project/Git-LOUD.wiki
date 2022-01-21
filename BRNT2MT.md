@@ -98,8 +98,8 @@ It is classified as a tech 2 rapid light assault tank unit.
 
 ### Construction
 
-* <img src="icons/time.png" title="Time" /> 00:14 ‒ <img src="icons/energy.png" title="Energy" /> 70/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="UEB0201">Tech 2 Improved Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:10 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="UEB0301">Tech 3 Advanced Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:14 ‒ <img src="icons/energy.png" title="Energy" /> 70/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="UEB0201">Tech 2 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:10 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="UEB0301">Tech 3 Land Factory</a>
 * <img src="icons/time.png" title="Time" /> 00:06 ‒ <img src="icons/energy.png" title="Energy" /> 160/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="UEB0304">Tech 3 Quantum Gateway</a>
 * <img src="icons/time.png" title="Time" /> 00:05 ‒ <img src="icons/energy.png" title="Energy" /> 180/s ‒ <img src="icons/mass.png" title="Mass" /> 36/s — Built by <a href="SEB2404">Experimental Drop-Pod Artillery</a>
 * <img src="icons/time.png" title="Time" /> 00:20 ‒ <img src="icons/energy.png" title="Energy" /> 50/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>

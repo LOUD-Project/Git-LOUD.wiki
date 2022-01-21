@@ -88,14 +88,14 @@ It is classified as a tech 1 at defense unit.
 
 ### Construction
 
-* <img src="icons/time.png" title="Time" /> 01:40 ‒ <img src="icons/energy.png" title="Energy" /> 45/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="UEL0105">Tech 1 T1 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 01:40 ‒ <img src="icons/energy.png" title="Energy" /> 45/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="UEL0105">Tech 1 Engineer</a>
 * <img src="icons/time.png" title="Time" /> 01:40 ‒ <img src="icons/energy.png" title="Energy" /> 45/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="SEL0119">Tech 1 Field Engineer</a>
-* <img src="icons/time.png" title="Time" /> 01:40 ‒ <img src="icons/energy.png" title="Energy" /> 45/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="UEA0001">Tech 1 Engineer Drone</a>
-* <img src="icons/time.png" title="Time" /> 00:20 ‒ <img src="icons/energy.png" title="Energy" /> 225/s ‒ <img src="icons/mass.png" title="Mass" /> 25/s — Built by <a href="UEA0003">Tech 1 Engineer Drone</a>
-* <img src="icons/time.png" title="Time" /> 00:50 ‒ <img src="icons/energy.png" title="Energy" /> 90/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="UEL0208">Tech 2 T2 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 01:40 ‒ <img src="icons/energy.png" title="Energy" /> 45/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="UEA0001">Tech 1 Engineering Drone</a>
+* <img src="icons/time.png" title="Time" /> 00:20 ‒ <img src="icons/energy.png" title="Energy" /> 225/s ‒ <img src="icons/mass.png" title="Mass" /> 25/s — Built by <a href="UEA0003">Tech 1 Engineering Drone</a>
+* <img src="icons/time.png" title="Time" /> 00:50 ‒ <img src="icons/energy.png" title="Energy" /> 90/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="UEL0208">Tech 2 Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:35 ‒ <img src="icons/energy.png" title="Energy" /> 126/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="XEL0209">Tech 2 Field Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:08 ‒ <img src="icons/energy.png" title="Energy" /> 540/s ‒ <img src="icons/mass.png" title="Mass" /> 60/s — Built by <a href="UEL0301">Tech 3 Support Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 00:33 ‒ <img src="icons/energy.png" title="Energy" /> 135/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="UEL0309">Tech 3 T3 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 00:33 ‒ <img src="icons/energy.png" title="Energy" /> 135/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="UEL0309">Tech 3 Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:27 ‒ <img src="icons/energy.png" title="Energy" /> 162/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="SEL0319">Tech 3 Field Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:10 ‒ <img src="icons/energy.png" title="Energy" /> 450/s ‒ <img src="icons/mass.png" title="Mass" /> 50/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:33 ‒ <img src="icons/energy.png" title="Energy" /> 135/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="SSA0001">Drone</a>

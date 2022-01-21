@@ -107,7 +107,7 @@ The build description for this unit is:
 
 ### Construction
 
-* <img src="icons/time.png" title="Time" /> 09:22 ‒ <img src="icons/energy.png" title="Energy" /> 126/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="URB0303">Tech 3 Advanced Naval Factory</a>
+* <img src="icons/time.png" title="Time" /> 09:22 ‒ <img src="icons/energy.png" title="Energy" /> 126/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="URB0303">Tech 3 Naval Factory</a>
 * <img src="icons/time.png" title="Time" /> 18:45 ‒ <img src="icons/energy.png" title="Energy" /> 63/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
 * <img src="icons/time.png" title="Time" /> 1:02:30 ‒ <img src="icons/energy.png" title="Energy" /> 19/s ‒ <img src="icons/mass.png" title="Mass" /> 3/s — Built by <a href="SSA0001">Drone</a>
 

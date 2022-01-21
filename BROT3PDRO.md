@@ -93,7 +93,7 @@ This unit counts as `SIZE4` for adjacency effects from other structures. This th
 ### Construction
 
 * <img src="icons/time.png" title="Time" /> 00:45 ‒ <img src="icons/energy.png" title="Energy" /> 844/s ‒ <img src="icons/mass.png" title="Mass" /> 69/s — Built by <a href="UAL0301">Tech 3 Support Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 211/s ‒ <img src="icons/mass.png" title="Mass" /> 17/s — Built by <a href="UAL0309">Tech 3 T3 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 211/s ‒ <img src="icons/mass.png" title="Mass" /> 17/s — Built by <a href="UAL0309">Tech 3 Engineer</a>
 * <img src="icons/time.png" title="Time" /> 02:30 ‒ <img src="icons/energy.png" title="Energy" /> 253/s ‒ <img src="icons/mass.png" title="Mass" /> 21/s — Built by <a href="SAL0319">Tech 3 Defense Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:54 ‒ <img src="icons/energy.png" title="Energy" /> 704/s ‒ <img src="icons/mass.png" title="Mass" /> 57/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
 * <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 211/s ‒ <img src="icons/mass.png" title="Mass" /> 17/s — Built by <a href="SSA0001">Drone</a>

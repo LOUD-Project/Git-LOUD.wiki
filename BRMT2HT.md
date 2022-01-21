@@ -94,8 +94,8 @@ The build description for this unit is:
 
 ### Construction
 
-* <img src="icons/time.png" title="Time" /> 00:21 ‒ <img src="icons/energy.png" title="Energy" /> 69/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="URB0201">Tech 2 Improved Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:15 ‒ <img src="icons/energy.png" title="Energy" /> 98/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="URB0301">Tech 3 Advanced Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:21 ‒ <img src="icons/energy.png" title="Energy" /> 69/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="URB0201">Tech 2 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:15 ‒ <img src="icons/energy.png" title="Energy" /> 98/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="URB0301">Tech 3 Land Factory</a>
 * <img src="icons/time.png" title="Time" /> 00:09 ‒ <img src="icons/energy.png" title="Energy" /> 157/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="URB0304">Tech 3 Quantum Gateway</a>
 * <img src="icons/time.png" title="Time" /> 00:30 ‒ <img src="icons/energy.png" title="Energy" /> 49/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
 * <img src="icons/time.png" title="Time" /> 01:41 ‒ <img src="icons/energy.png" title="Energy" /> 15/s ‒ <img src="icons/mass.png" title="Mass" /> 3/s — Built by <a href="SSA0001">Drone</a>

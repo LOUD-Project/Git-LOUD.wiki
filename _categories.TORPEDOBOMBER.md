@@ -70,6 +70,6 @@ Units with the <code>TORPEDOBOMBER</code> category.
         <td><a href="XAA0306"><img src="icons/units/XAA0306_icon.png" width="21px" /></a></td>
         <td><code>xaa0306</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAA0306">Solace: Tech 3 Advanced Torpedo Bomber</a></td>
+        <td><a href="XAA0306">Solace: Tech 3 Torpedo Bomber</a></td>
     </tr>
 </table>

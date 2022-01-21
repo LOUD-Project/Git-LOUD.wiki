@@ -96,12 +96,12 @@ The build description for this unit is:
 
 ### Construction
 
-* <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 55/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="URL0105">Tech 1 T1 Engineer</a>
-* <img src="icons/time.png" title="Time" /> 01:00 ‒ <img src="icons/energy.png" title="Energy" /> 110/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="URL0208">Tech 2 T2 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 55/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="URL0105">Tech 1 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 01:00 ‒ <img src="icons/energy.png" title="Energy" /> 110/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="URL0208">Tech 2 Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:50 ‒ <img src="icons/energy.png" title="Energy" /> 132/s ‒ <img src="icons/mass.png" title="Mass" /> 12/s — Built by <a href="SRL0209">Tech 2 Field Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:40 ‒ <img src="icons/energy.png" title="Energy" /> 165/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="SRS0219">Tech 2 Field Engineering Ship</a>
 * <img src="icons/time.png" title="Time" /> 00:10 ‒ <img src="icons/energy.png" title="Energy" /> 660/s ‒ <img src="icons/mass.png" title="Mass" /> 60/s — Built by <a href="URL0301">Tech 3 Support Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 00:40 ‒ <img src="icons/energy.png" title="Energy" /> 165/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="URL0309">Tech 3 T3 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 00:40 ‒ <img src="icons/energy.png" title="Energy" /> 165/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="URL0309">Tech 3 Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:33 ‒ <img src="icons/energy.png" title="Energy" /> 198/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="SRL0319">Tech 3 Field Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:27 ‒ <img src="icons/energy.png" title="Energy" /> 242/s ‒ <img src="icons/mass.png" title="Mass" /> 22/s — Built by <a href="SRS0319">Tech 3 Field Engineering Ship</a>
 * <img src="icons/time.png" title="Time" /> 00:12 ‒ <img src="icons/energy.png" title="Energy" /> 550/s ‒ <img src="icons/mass.png" title="Mass" /> 50/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>

@@ -111,11 +111,11 @@ This unit counts as `SIZE4` for adjacency effects from other structures. This th
 
 ### Construction
 
-* <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 92/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="URL0208">Tech 2 T2 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 92/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="URL0208">Tech 2 Engineer</a>
 * <img src="icons/time.png" title="Time" /> 02:30 ‒ <img src="icons/energy.png" title="Energy" /> 110/s ‒ <img src="icons/mass.png" title="Mass" /> 12/s — Built by <a href="SRL0209">Tech 2 Field Engineer</a>
 * <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 138/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="SRS0219">Tech 2 Field Engineering Ship</a>
 * <img src="icons/time.png" title="Time" /> 00:30 ‒ <img src="icons/energy.png" title="Energy" /> 550/s ‒ <img src="icons/mass.png" title="Mass" /> 60/s — Built by <a href="URL0301">Tech 3 Support Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 138/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="URL0309">Tech 3 T3 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 138/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="URL0309">Tech 3 Engineer</a>
 * <img src="icons/time.png" title="Time" /> 01:40 ‒ <img src="icons/energy.png" title="Energy" /> 165/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="SRL0319">Tech 3 Field Engineer</a>
 * <img src="icons/time.png" title="Time" /> 01:21 ‒ <img src="icons/energy.png" title="Energy" /> 202/s ‒ <img src="icons/mass.png" title="Mass" /> 22/s — Built by <a href="SRS0319">Tech 3 Field Engineering Ship</a>
 * <img src="icons/time.png" title="Time" /> 00:36 ‒ <img src="icons/energy.png" title="Energy" /> 458/s ‒ <img src="icons/mass.png" title="Mass" /> 50/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>

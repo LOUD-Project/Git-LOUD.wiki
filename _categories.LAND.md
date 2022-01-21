@@ -70,13 +70,13 @@ Units with the <code>LAND</code> category.
         <td><a href="UAB0101"><img src="icons/units/UAB0101_icon.png" width="21px" /></a></td>
         <td><code>uab0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0101">Tech 1 Basic Land Factory</a></td>
+        <td><a href="UAB0101">Tech 1 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAL0101"><img src="icons/units/UAL0101_icon.png" width="21px" /></a></td>
         <td><code>ual0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0101">Spirit: Tech 1 Hover Scout</a></td>
+        <td><a href="UAL0101">Spirit: Tech 1 Land Scout</a></td>
     </tr>
     <tr>
         <td><a href="UAL0103"><img src="icons/units/UAL0103_icon.png" width="21px" /></a></td>
@@ -112,13 +112,13 @@ Units with the <code>LAND</code> category.
         <td><a href="UAL0201"><img src="icons/units/UAL0201_icon.png" width="21px" /></a></td>
         <td><code>ual0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0201">Aurora: Tech 1 Light HoverTank</a></td>
+        <td><a href="UAL0201">Aurora: Tech 1 Light Tank</a></td>
     </tr>
     <tr>
         <td><a href="UEB0101"><img src="icons/units/UEB0101_icon.png" width="21px" /></a></td>
         <td><code>ueb0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0101">Tech 1 Basic Land Factory</a></td>
+        <td><a href="UEB0101">Tech 1 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEL0101"><img src="icons/units/UEL0101_icon.png" width="21px" /></a></td>
@@ -136,13 +136,13 @@ Units with the <code>LAND</code> category.
         <td><a href="UEL0104"><img src="icons/units/UEL0104_icon.png" width="21px" /></a></td>
         <td><code>uel0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0104">Archer: Tech 1 Mobile AA Gun</a></td>
+        <td><a href="UEL0104">Archer: Tech 1 Mobile Anti-Air Gun</a></td>
     </tr>
     <tr>
         <td><a href="UEL0105"><img src="icons/units/UEL0105_icon.png" width="21px" /></a></td>
         <td><code>uel0105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0105">Tech 1 T1 Engineer</a></td>
+        <td><a href="UEL0105">Tech 1 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="UEL0106"><img src="icons/units/UEL0106_icon.png" width="21px" /></a></td>
@@ -166,13 +166,13 @@ Units with the <code>LAND</code> category.
         <td><a href="UEL0201"><img src="icons/units/UEL0201_icon.png" width="21px" /></a></td>
         <td><code>uel0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0201">Striker: Tech 1 Medium Tank</a></td>
+        <td><a href="UEL0201">MA12 Striker: Tech 1 Medium Tank</a></td>
     </tr>
     <tr>
         <td><a href="URB0101"><img src="icons/units/URB0101_icon.png" width="21px" /></a></td>
         <td><code>urb0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0101">Tech 1 Basic Land Factory</a></td>
+        <td><a href="URB0101">Tech 1 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="URL0101"><img src="icons/units/URL0101_icon.png" width="21px" /></a></td>
@@ -190,13 +190,13 @@ Units with the <code>LAND</code> category.
         <td><a href="URL0104"><img src="icons/units/URL0104_icon.png" width="21px" /></a></td>
         <td><code>url0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0104">Sky Slammer: Tech 1 AA Vehicle</a></td>
+        <td><a href="URL0104">Sky Slammer: Tech 1 Mobile Anti-Air Gun</a></td>
     </tr>
     <tr>
         <td><a href="URL0105"><img src="icons/units/URL0105_icon.png" width="21px" /></a></td>
         <td><code>url0105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0105">Tech 1 T1 Engineer</a></td>
+        <td><a href="URL0105">Tech 1 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="URL0106"><img src="icons/units/URL0106_icon.png" width="21px" /></a></td>
@@ -214,7 +214,7 @@ Units with the <code>LAND</code> category.
         <td><a href="XSB0101"><img src="icons/units/XSB0101_icon.png" width="21px" /></a></td>
         <td><code>xsb0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0101">Tech 1 Basic Land Factory</a></td>
+        <td><a href="XSB0101">Tech 1 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSL0101"><img src="icons/units/XSL0101_icon.png" width="21px" /></a></td>
@@ -226,19 +226,19 @@ Units with the <code>LAND</code> category.
         <td><a href="XSL0103"><img src="icons/units/XSL0103_icon.png" width="21px" /></a></td>
         <td><code>xsl0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0103">Zthuee: Tech 1 Light Artillery Hovertank</a></td>
+        <td><a href="XSL0103">Zthuee: Tech 1 Mobile Light Artillery</a></td>
     </tr>
     <tr>
         <td><a href="XSL0104"><img src="icons/units/XSL0104_icon.png" width="21px" /></a></td>
         <td><code>xsl0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0104">Ia-istle: Tech 1 Mobile AA Gun</a></td>
+        <td><a href="XSL0104">Ia-istle: Tech 1 Mobile Anti-Air Gun</a></td>
     </tr>
     <tr>
         <td><a href="XSL0105"><img src="icons/units/XSL0105_icon.png" width="21px" /></a></td>
         <td><code>xsl0105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0105">Tech 1 T1 Engineer</a></td>
+        <td><a href="XSL0105">Tech 1 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="XSL0201"><img src="icons/units/XSL0201_icon.png" width="21px" /></a></td>
@@ -382,7 +382,7 @@ Units with the <code>LAND</code> category.
         <td><a href="UAB0201"><img src="icons/units/UAB0201_icon.png" width="21px" /></a></td>
         <td><code>uab0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0201">Tech 2 Improved Land Factory</a></td>
+        <td><a href="UAB0201">Tech 2 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAL0111"><img src="icons/units/UAL0111_icon.png" width="21px" /></a></td>
@@ -406,7 +406,7 @@ Units with the <code>LAND</code> category.
         <td><a href="UAL0205"><img src="icons/units/UAL0205_icon.png" width="21px" /></a></td>
         <td><code>ual0205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0205">Ascendant: Tech 2 AA Flak Hovertank</a></td>
+        <td><a href="UAL0205">Ascendant: Tech 2 Mobile AA Flak Artillery</a></td>
     </tr>
     <tr>
         <td><a href="UAL0208"><img src="icons/units/UAL0208_icon.png" width="21px" /></a></td>
@@ -424,7 +424,7 @@ Units with the <code>LAND</code> category.
         <td><a href="UEB0201"><img src="icons/units/UEB0201_icon.png" width="21px" /></a></td>
         <td><code>ueb0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0201">Tech 2 Improved Land Factory</a></td>
+        <td><a href="UEB0201">Tech 2 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEL0111"><img src="icons/units/UEL0111_icon.png" width="21px" /></a></td>
@@ -442,19 +442,19 @@ Units with the <code>LAND</code> category.
         <td><a href="UEL0203"><img src="icons/units/UEL0203_icon.png" width="21px" /></a></td>
         <td><code>uel0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0203">Riptide: Tech 2 Hovertank</a></td>
+        <td><a href="UEL0203">Riptide: Tech 2 Amphibious Tank</a></td>
     </tr>
     <tr>
         <td><a href="UEL0205"><img src="icons/units/UEL0205_icon.png" width="21px" /></a></td>
         <td><code>uel0205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0205">Sky Boxer: Tech 2 Mobile Flak Tank</a></td>
+        <td><a href="UEL0205">Sky Boxer: Tech 2 Mobile AA Flak Artillery</a></td>
     </tr>
     <tr>
         <td><a href="UEL0208"><img src="icons/units/UEL0208_icon.png" width="21px" /></a></td>
         <td><code>uel0208</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0208">Tech 2 T2 Engineer</a></td>
+        <td><a href="UEL0208">Tech 2 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="UEL0307"><img src="icons/units/UEL0307_icon.png" width="21px" /></a></td>
@@ -466,7 +466,7 @@ Units with the <code>LAND</code> category.
         <td><a href="URB0201"><img src="icons/units/URB0201_icon.png" width="21px" /></a></td>
         <td><code>urb0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0201">Tech 2 Improved Land Factory</a></td>
+        <td><a href="URB0201">Tech 2 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="URL0111"><img src="icons/units/URL0111_icon.png" width="21px" /></a></td>
@@ -490,13 +490,13 @@ Units with the <code>LAND</code> category.
         <td><a href="URL0205"><img src="icons/units/URL0205_icon.png" width="21px" /></a></td>
         <td><code>url0205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0205">Banger: Tech 2 Mobile Flak</a></td>
+        <td><a href="URL0205">Banger: Tech 2 Mobile AA Flak Artillery</a></td>
     </tr>
     <tr>
         <td><a href="URL0208"><img src="icons/units/URL0208_icon.png" width="21px" /></a></td>
         <td><code>url0208</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0208">Tech 2 T2 Engineer</a></td>
+        <td><a href="URL0208">Tech 2 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="URL0306"><img src="icons/units/URL0306_icon.png" width="21px" /></a></td>
@@ -532,7 +532,7 @@ Units with the <code>LAND</code> category.
         <td><a href="XAL0203"><img src="icons/units/XAL0203_icon.png" width="21px" /></a></td>
         <td><code>xal0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAL0203">Blaze: Tech 2 Assault HoverTank</a></td>
+        <td><a href="XAL0203">Blaze: Tech 2 Assault Tank</a></td>
     </tr>
     <tr>
         <td><a href="XEL0209"><img src="icons/units/XEL0209_icon.png" width="21px" /></a></td>
@@ -556,7 +556,7 @@ Units with the <code>LAND</code> category.
         <td><a href="XSB0201"><img src="icons/units/XSB0201_icon.png" width="21px" /></a></td>
         <td><code>xsb0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0201">Tech 2 Improved Land Factory</a></td>
+        <td><a href="XSB0201">Tech 2 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSL0111"><img src="icons/units/XSL0111_icon.png" width="21px" /></a></td>
@@ -580,13 +580,13 @@ Units with the <code>LAND</code> category.
         <td><a href="XSL0205"><img src="icons/units/XSL0205_icon.png" width="21px" /></a></td>
         <td><code>xsl0205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0205">Iashavoh: Tech 2 AA Hovertank</a></td>
+        <td><a href="XSL0205">Iashavoh: Tech 2 Mobile Anti-Air Cannon</a></td>
     </tr>
     <tr>
         <td><a href="XSL0208"><img src="icons/units/XSL0208_icon.png" width="21px" /></a></td>
         <td><code>xsl0208</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0208">Tech 2 T2 Engineer</a></td>
+        <td><a href="XSL0208">Tech 2 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="BAL0310"><img src="icons/units/BAL0310_icon.png" width="21px" /></a></td>
@@ -808,7 +808,7 @@ Units with the <code>LAND</code> category.
         <td><a href="SEB3303"><img src="icons/units/SEB3303_icon.png" width="21px" /></a></td>
         <td><code>seb3303</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEB3303">Recon Sat Center: Tech 3 Satellite Launch Complex</a></td>
+        <td><a href="SEB3303">Novax Center: Tech 3 Satellite Launch Complex</a></td>
     </tr>
     <tr>
         <td><a href="SEB5310"><img src="icons/units/SEB5310_icon.png" width="21px" /></a></td>
@@ -916,7 +916,7 @@ Units with the <code>LAND</code> category.
         <td><a href="UAB0301"><img src="icons/units/UAB0301_icon.png" width="21px" /></a></td>
         <td><code>uab0301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0301">Tech 3 Advanced Land Factory</a></td>
+        <td><a href="UAB0301">Tech 3 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAL0301"><img src="icons/units/UAL0301_icon.png" width="21px" /></a></td>
@@ -928,7 +928,7 @@ Units with the <code>LAND</code> category.
         <td><a href="UAL0303"><img src="icons/units/UAL0303_icon.png" width="21px" /></a></td>
         <td><code>ual0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0303">Harbinger: Tech 3 Heavy Assault Bot</a></td>
+        <td><a href="UAL0303">Harbinger Mark IV: Tech 3 Heavy Assault Bot</a></td>
     </tr>
     <tr>
         <td><a href="UAL0304"><img src="icons/units/UAL0304_icon.png" width="21px" /></a></td>
@@ -940,13 +940,13 @@ Units with the <code>LAND</code> category.
         <td><a href="UAL0308"><img src="icons/units/UAL0308_icon.png" width="21px" /></a></td>
         <td><code>ual0308</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0308">Refuge: Tech 3 Hvy Mobile Shield Generator</a></td>
+        <td><a href="UAL0308">Refuge: Tech 3 Mobile Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="UAL0309"><img src="icons/units/UAL0309_icon.png" width="21px" /></a></td>
         <td><code>ual0309</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0309">Tech 3 T3 Engineer</a></td>
+        <td><a href="UAL0309">Tech 3 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="UAL0310"><img src="icons/units/UAL0310_icon.png" width="21px" /></a></td>
@@ -958,7 +958,7 @@ Units with the <code>LAND</code> category.
         <td><a href="UEB0301"><img src="icons/units/UEB0301_icon.png" width="21px" /></a></td>
         <td><code>ueb0301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0301">Tech 3 Advanced Land Factory</a></td>
+        <td><a href="UEB0301">Tech 3 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEL0301"><img src="icons/units/UEL0301_icon.png" width="21px" /></a></td>
@@ -970,7 +970,7 @@ Units with the <code>LAND</code> category.
         <td><a href="UEL0303"><img src="icons/units/UEL0303_icon.png" width="21px" /></a></td>
         <td><code>uel0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0303">Titan: Tech 3 Rapid Assault Bot</a></td>
+        <td><a href="UEL0303">Titan: Tech 3 Heavy Assault Bot</a></td>
     </tr>
     <tr>
         <td><a href="UEL0304"><img src="icons/units/UEL0304_icon.png" width="21px" /></a></td>
@@ -982,19 +982,19 @@ Units with the <code>LAND</code> category.
         <td><a href="UEL0308"><img src="icons/units/UEL0308_icon.png" width="21px" /></a></td>
         <td><code>uel0308</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0308">Veloshield: Tech 3 Amphibious Mobile Shield</a></td>
+        <td><a href="UEL0308">Veloshield: Tech 3 Mobile Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="UEL0309"><img src="icons/units/UEL0309_icon.png" width="21px" /></a></td>
         <td><code>uel0309</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0309">Tech 3 T3 Engineer</a></td>
+        <td><a href="UEL0309">Tech 3 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="URB0301"><img src="icons/units/URB0301_icon.png" width="21px" /></a></td>
         <td><code>urb0301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0301">Tech 3 Advanced Land Factory</a></td>
+        <td><a href="URB0301">Tech 3 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="URL0301"><img src="icons/units/URL0301_icon.png" width="21px" /></a></td>
@@ -1024,13 +1024,13 @@ Units with the <code>LAND</code> category.
         <td><a href="URL0307"><img src="icons/units/URL0307_icon.png" width="21px" /></a></td>
         <td><code>url0307</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0307">Deviator: Tech 3 Adv Mobile Stealth Field System</a></td>
+        <td><a href="URL0307">Deviator: Tech 3 Mobile Stealth Field System</a></td>
     </tr>
     <tr>
         <td><a href="URL0309"><img src="icons/units/URL0309_icon.png" width="21px" /></a></td>
         <td><code>url0309</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0309">Tech 3 T3 Engineer</a></td>
+        <td><a href="URL0309">Tech 3 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="WEL0302"><img src="icons/units/WEL0302_icon.png" width="21px" /></a></td>
@@ -1138,13 +1138,13 @@ Units with the <code>LAND</code> category.
         <td><a href="XRL0305"><img src="icons/units/XRL0305_icon.png" width="21px" /></a></td>
         <td><code>xrl0305</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XRL0305">Brick: Tech 3 Armored Assault Bot</a></td>
+        <td><a href="XRL0305">The Brick: Tech 3 Armored Assault Bot</a></td>
     </tr>
     <tr>
         <td><a href="XSB0301"><img src="icons/units/XSB0301_icon.png" width="21px" /></a></td>
         <td><code>xsb0301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0301">Tech 3 Advanced Land Factory</a></td>
+        <td><a href="XSB0301">Tech 3 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSL0301"><img src="icons/units/XSL0301_icon.png" width="21px" /></a></td>
@@ -1174,13 +1174,13 @@ Units with the <code>LAND</code> category.
         <td><a href="XSL0307"><img src="icons/units/XSL0307_icon.png" width="21px" /></a></td>
         <td><code>xsl0307</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0307">Athanah: Tech 3 Hover Shield Generator</a></td>
+        <td><a href="XSL0307">Athanah: Tech 3 Mobile Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="XSL0309"><img src="icons/units/XSL0309_icon.png" width="21px" /></a></td>
         <td><code>xsl0309</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0309">Tech 3 T3 Engineer</a></td>
+        <td><a href="XSL0309">Tech 3 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="BAL0401"><img src="icons/units/BAL0401_icon.png" width="21px" /></a></td>

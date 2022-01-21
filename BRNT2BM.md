@@ -103,8 +103,8 @@ It is classified as a tech 2 amphibious gatling mech unit.
 
 ### Construction
 
-* <img src="icons/time.png" title="Time" /> 00:56 ‒ <img src="icons/energy.png" title="Energy" /> 62/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="UEB0201">Tech 2 Improved Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:39 ‒ <img src="icons/energy.png" title="Energy" /> 89/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="UEB0301">Tech 3 Advanced Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:56 ‒ <img src="icons/energy.png" title="Energy" /> 62/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="UEB0201">Tech 2 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:39 ‒ <img src="icons/energy.png" title="Energy" /> 89/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="UEB0301">Tech 3 Land Factory</a>
 * <img src="icons/time.png" title="Time" /> 00:24 ‒ <img src="icons/energy.png" title="Energy" /> 143/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="UEB0304">Tech 3 Quantum Gateway</a>
 * <img src="icons/time.png" title="Time" /> 00:21 ‒ <img src="icons/energy.png" title="Energy" /> 161/s ‒ <img src="icons/mass.png" title="Mass" /> 36/s — Built by <a href="SEB2404">Experimental Drop-Pod Artillery</a>
 * <img src="icons/time.png" title="Time" /> 01:18 ‒ <img src="icons/energy.png" title="Energy" /> 45/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>

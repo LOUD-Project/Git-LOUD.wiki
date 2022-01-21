@@ -58,13 +58,13 @@ Units with the <code>UEF</code> category.
         <td><a href="UEA0001"><img src="icons/units/UEA0001_icon.png" width="21px" /></a></td>
         <td><code>uea0001</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0001">C-D1 "Rover": Tech 1 Engineer Drone</a></td>
+        <td><a href="UEA0001">C-D1 "Rover": Tech 1 Engineering Drone</a></td>
     </tr>
     <tr>
         <td><a href="UEA0003"><img src="icons/units/UEA0003_icon.png" width="21px" /></a></td>
         <td><code>uea0003</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0003">C-D2 "Rover": Tech 1 Engineer Drone</a></td>
+        <td><a href="UEA0003">C-D2 "Rover": Tech 1 Engineering Drone</a></td>
     </tr>
     <tr>
         <td><a href="UEA0101"><img src="icons/units/UEA0101_icon.png" width="21px" /></a></td>
@@ -88,85 +88,85 @@ Units with the <code>UEF</code> category.
         <td><a href="UEA0107"><img src="icons/units/UEA0107_icon.png" width="21px" /></a></td>
         <td><code>uea0107</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0107">Courier: Tech 1 Light Air Transport</a></td>
+        <td><a href="UEA0107">C-6 Courier: Tech 1 Light Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="UEB0101"><img src="icons/units/UEB0101_icon.png" width="21px" /></a></td>
         <td><code>ueb0101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0101">Tech 1 Basic Land Factory</a></td>
+        <td><a href="UEB0101">Tech 1 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0102"><img src="icons/units/UEB0102_icon.png" width="21px" /></a></td>
         <td><code>ueb0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0102">Tech 1 Basic Air Factory</a></td>
+        <td><a href="UEB0102">Tech 1 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0103"><img src="icons/units/UEB0103_icon.png" width="21px" /></a></td>
         <td><code>ueb0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0103">Tech 1 Basic Naval Factory</a></td>
+        <td><a href="UEB0103">Tech 1 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB1101"><img src="icons/units/UEB1101_icon.png" width="21px" /></a></td>
         <td><code>ueb1101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB1101">Tech 1 Basic Power Generator</a></td>
+        <td><a href="UEB1101">Tech 1 Power Generator</a></td>
     </tr>
     <tr>
         <td><a href="UEB1102"><img src="icons/units/UEB1102_icon.png" width="21px" /></a></td>
         <td><code>ueb1102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB1102">Tech 1 Basic Hydrocarbon Power Plant</a></td>
+        <td><a href="UEB1102">Tech 1 Hydrocarbon Power Plant</a></td>
     </tr>
     <tr>
         <td><a href="UEB1103"><img src="icons/units/UEB1103_icon.png" width="21px" /></a></td>
         <td><code>ueb1103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB1103">Tech 1 Basic Mass Extractor</a></td>
+        <td><a href="UEB1103">Tech 1 Mass Extractor</a></td>
     </tr>
     <tr>
         <td><a href="UEB1105"><img src="icons/units/UEB1105_icon.png" width="21px" /></a></td>
         <td><code>ueb1105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB1105">Tech 1 Basic Energy Storage</a></td>
+        <td><a href="UEB1105">Tech 1 Energy Storage</a></td>
     </tr>
     <tr>
         <td><a href="UEB1106"><img src="icons/units/UEB1106_icon.png" width="21px" /></a></td>
         <td><code>ueb1106</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB1106">Tech 1 Basic Mass Storage</a></td>
+        <td><a href="UEB1106">Tech 1 Mass Storage</a></td>
     </tr>
     <tr>
         <td><a href="UEB2101"><img src="icons/units/UEB2101_icon.png" width="21px" /></a></td>
         <td><code>ueb2101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2101">Plasma Cannon: Tech 1 Basic Point Defense</a></td>
+        <td><a href="UEB2101">DM1 Plasma Cannon: Tech 1 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="UEB2104"><img src="icons/units/UEB2104_icon.png" width="21px" /></a></td>
         <td><code>ueb2104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2104">Railgun: Tech 1 Basic AA Defense</a></td>
+        <td><a href="UEB2104">DA1 Railgun: Tech 1 Anti-Air Turret</a></td>
     </tr>
     <tr>
         <td><a href="UEB2109"><img src="icons/units/UEB2109_icon.png" width="21px" /></a></td>
         <td><code>ueb2109</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2109">DN1: Tech 1 Basic Torpedo Launcher</a></td>
+        <td><a href="UEB2109">DN1: Tech 1 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="UEB3101"><img src="icons/units/UEB3101_icon.png" width="21px" /></a></td>
         <td><code>ueb3101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB3101">Tech 1 Basic Radar System</a></td>
+        <td><a href="UEB3101">Tech 1 Radar System</a></td>
     </tr>
     <tr>
         <td><a href="UEB3102"><img src="icons/units/UEB3102_icon.png" width="21px" /></a></td>
         <td><code>ueb3102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB3102">Tech 1 Basic Sonar System</a></td>
+        <td><a href="UEB3102">Tech 1 Sonar System</a></td>
     </tr>
     <tr>
         <td><a href="UEB5101"><img src="icons/units/UEB5101_icon.png" width="21px" /></a></td>
@@ -190,13 +190,13 @@ Units with the <code>UEF</code> category.
         <td><a href="UEL0104"><img src="icons/units/UEL0104_icon.png" width="21px" /></a></td>
         <td><code>uel0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0104">Archer: Tech 1 Mobile AA Gun</a></td>
+        <td><a href="UEL0104">Archer: Tech 1 Mobile Anti-Air Gun</a></td>
     </tr>
     <tr>
         <td><a href="UEL0105"><img src="icons/units/UEL0105_icon.png" width="21px" /></a></td>
         <td><code>uel0105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0105">Tech 1 T1 Engineer</a></td>
+        <td><a href="UEL0105">Tech 1 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="UEL0106"><img src="icons/units/UEL0106_icon.png" width="21px" /></a></td>
@@ -220,7 +220,7 @@ Units with the <code>UEF</code> category.
         <td><a href="UEL0201"><img src="icons/units/UEL0201_icon.png" width="21px" /></a></td>
         <td><code>uel0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0201">Striker: Tech 1 Medium Tank</a></td>
+        <td><a href="UEL0201">MA12 Striker: Tech 1 Medium Tank</a></td>
     </tr>
     <tr>
         <td><a href="UES0103"><img src="icons/units/UES0103_icon.png" width="21px" /></a></td>
@@ -232,13 +232,13 @@ Units with the <code>UEF</code> category.
         <td><a href="UES0203"><img src="icons/units/UES0203_icon.png" width="21px" /></a></td>
         <td><code>ues0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0203">Tigershark: Tech 1 Submarine</a></td>
+        <td><a href="UES0203">Tigershark: Tech 1 Attack Submarine</a></td>
     </tr>
     <tr>
         <td><a href="XEA3204"><img src="icons/units/XEA3204_icon.png" width="21px" /></a></td>
         <td><code>xea3204</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XEA3204">C-D2 "Rover-2": Tech 1 T2 Engineer Drone</a></td>
+        <td><a href="XEA3204">C-D2 "Rover-2": Tech 1 Engineering Drone</a></td>
     </tr>
     <tr>
         <td><a href="BEB1202"><img src="icons/units/BEB1202_icon.png" width="21px" /></a></td>
@@ -358,7 +358,7 @@ Units with the <code>UEF</code> category.
         <td><a href="UEA0104"><img src="icons/units/UEA0104_icon.png" width="21px" /></a></td>
         <td><code>uea0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0104">Star Lifter: Tech 2 Combat Air Transport</a></td>
+        <td><a href="UEA0104">C14 Star Lifter: Tech 2 Air Transport</a></td>
     </tr>
     <tr>
         <td><a href="UEA0203"><img src="icons/units/UEA0203_icon.png" width="21px" /></a></td>
@@ -376,19 +376,19 @@ Units with the <code>UEF</code> category.
         <td><a href="UEB0201"><img src="icons/units/UEB0201_icon.png" width="21px" /></a></td>
         <td><code>ueb0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0201">Tech 2 Improved Land Factory</a></td>
+        <td><a href="UEB0201">Tech 2 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0202"><img src="icons/units/UEB0202_icon.png" width="21px" /></a></td>
         <td><code>ueb0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0202">Tech 2 Improved Air Factory</a></td>
+        <td><a href="UEB0202">Tech 2 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0203"><img src="icons/units/UEB0203_icon.png" width="21px" /></a></td>
         <td><code>ueb0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0203">Tech 2 Improved Naval Factory</a></td>
+        <td><a href="UEB0203">Tech 2 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB1104"><img src="icons/units/UEB1104_icon.png" width="21px" /></a></td>
@@ -406,13 +406,13 @@ Units with the <code>UEF</code> category.
         <td><a href="UEB1201"><img src="icons/units/UEB1201_icon.png" width="21px" /></a></td>
         <td><code>ueb1201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB1201">Tech 2 Improved Power Generator</a></td>
+        <td><a href="UEB1201">Tech 2 Power Generator</a></td>
     </tr>
     <tr>
         <td><a href="UEB1202"><img src="icons/units/UEB1202_icon.png" width="21px" /></a></td>
         <td><code>ueb1202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB1202">Tech 2 Improved Mass Extractor</a></td>
+        <td><a href="UEB1202">Tech 2 Mass Extractor</a></td>
     </tr>
     <tr>
         <td><a href="UEB1203"><img src="icons/units/UEB1203_icon.png" width="21px" /></a></td>
@@ -424,13 +424,13 @@ Units with the <code>UEF</code> category.
         <td><a href="UEB2105"><img src="icons/units/UEB2105_icon.png" width="21px" /></a></td>
         <td><code>ueb2105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2105">Tech 2 Improved Energy Storage</a></td>
+        <td><a href="UEB2105">Tech 2 Energy Storage</a></td>
     </tr>
     <tr>
         <td><a href="UEB2106"><img src="icons/units/UEB2106_icon.png" width="21px" /></a></td>
         <td><code>ueb2106</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2106">Tech 2 Improved Mass Storage</a></td>
+        <td><a href="UEB2106">Tech 2 Mass Storage</a></td>
     </tr>
     <tr>
         <td><a href="UEB2108"><img src="icons/units/UEB2108_icon.png" width="21px" /></a></td>
@@ -442,37 +442,37 @@ Units with the <code>UEF</code> category.
         <td><a href="UEB2204"><img src="icons/units/UEB2204_icon.png" width="21px" /></a></td>
         <td><code>ueb2204</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2204">Air Cleaner: Tech 2 AA Flak Artillery</a></td>
+        <td><a href="UEB2204">Air Cleaner: Tech 2 Anti-Air Flak Artillery</a></td>
     </tr>
     <tr>
         <td><a href="UEB2205"><img src="icons/units/UEB2205_icon.png" width="21px" /></a></td>
         <td><code>ueb2205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2205">Tsunami: Tech 2 Improved Torpedo Launcher</a></td>
+        <td><a href="UEB2205">Tsunami: Tech 2 Torpedo Launcher</a></td>
     </tr>
     <tr>
         <td><a href="UEB2301"><img src="icons/units/UEB2301_icon.png" width="21px" /></a></td>
         <td><code>ueb2301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2301">Triad: Tech 2 Improved Point Defense</a></td>
+        <td><a href="UEB2301">Triad: Tech 2 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="UEB2303"><img src="icons/units/UEB2303_icon.png" width="21px" /></a></td>
         <td><code>ueb2303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2303">Klink Hammer: Tech 2 Field Artillery</a></td>
+        <td><a href="UEB2303">Klink Hammer: Tech 2 Artillery Installation</a></td>
     </tr>
     <tr>
         <td><a href="UEB3201"><img src="icons/units/UEB3201_icon.png" width="21px" /></a></td>
         <td><code>ueb3201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB3201">SA2 - 2000: Tech 2 Improved Radar System</a></td>
+        <td><a href="UEB3201">SA2 - 2000: Tech 2 Radar System</a></td>
     </tr>
     <tr>
         <td><a href="UEB3202"><img src="icons/units/UEB3202_icon.png" width="21px" /></a></td>
         <td><code>ueb3202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB3202">Tech 2 Improved Sonar System</a></td>
+        <td><a href="UEB3202">Tech 2 Sonar System</a></td>
     </tr>
     <tr>
         <td><a href="UEB4201"><img src="icons/units/UEB4201_icon.png" width="21px" /></a></td>
@@ -484,7 +484,7 @@ Units with the <code>UEF</code> category.
         <td><a href="UEB4202"><img src="icons/units/UEB4202_icon.png" width="21px" /></a></td>
         <td><code>ueb4202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB4202">SD - Pulse: Tech 2 Standard Shield Generator</a></td>
+        <td><a href="UEB4202">SD - Pulse: Tech 2 Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="UEB4203"><img src="icons/units/UEB4203_icon.png" width="21px" /></a></td>
@@ -514,19 +514,19 @@ Units with the <code>UEF</code> category.
         <td><a href="UEL0203"><img src="icons/units/UEL0203_icon.png" width="21px" /></a></td>
         <td><code>uel0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0203">Riptide: Tech 2 Hovertank</a></td>
+        <td><a href="UEL0203">Riptide: Tech 2 Amphibious Tank</a></td>
     </tr>
     <tr>
         <td><a href="UEL0205"><img src="icons/units/UEL0205_icon.png" width="21px" /></a></td>
         <td><code>uel0205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0205">Sky Boxer: Tech 2 Mobile Flak Tank</a></td>
+        <td><a href="UEL0205">Sky Boxer: Tech 2 Mobile AA Flak Artillery</a></td>
     </tr>
     <tr>
         <td><a href="UEL0208"><img src="icons/units/UEL0208_icon.png" width="21px" /></a></td>
         <td><code>uel0208</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0208">Tech 2 T2 Engineer</a></td>
+        <td><a href="UEL0208">Tech 2 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="UEL0307"><img src="icons/units/UEL0307_icon.png" width="21px" /></a></td>
@@ -550,7 +550,7 @@ Units with the <code>UEF</code> category.
         <td><a href="UES0202"><img src="icons/units/UES0202_icon.png" width="21px" /></a></td>
         <td><code>ues0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0202">Governor Class: Tech 2 Light Cruiser</a></td>
+        <td><a href="UES0202">Governor Class: Tech 2 Cruiser</a></td>
     </tr>
     <tr>
         <td><a href="UES0206"><img src="icons/units/UES0206_icon.png" width="21px" /></a></td>
@@ -568,7 +568,7 @@ Units with the <code>UEF</code> category.
         <td><a href="XEB0104"><img src="icons/units/XEB0104_icon.png" width="21px" /></a></td>
         <td><code>xeb0104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XEB0104">Kennel: Tech 2 Engineering Station</a></td>
+        <td><a href="XEB0104">The Kennel: Tech 2 Engineering Station</a></td>
     </tr>
     <tr>
         <td><a href="XEL0209"><img src="icons/units/XEL0209_icon.png" width="21px" /></a></td>
@@ -724,7 +724,7 @@ Units with the <code>UEF</code> category.
         <td><a href="SEB3303"><img src="icons/units/SEB3303_icon.png" width="21px" /></a></td>
         <td><code>seb3303</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEB3303">Recon Sat Center: Tech 3 Satellite Launch Complex</a></td>
+        <td><a href="SEB3303">Novax Center: Tech 3 Satellite Launch Complex</a></td>
     </tr>
     <tr>
         <td><a href="SEB4303"><img src="icons/units/SEB4303_icon.png" width="21px" /></a></td>
@@ -790,7 +790,7 @@ Units with the <code>UEF</code> category.
         <td><a href="UEA0302"><img src="icons/units/UEA0302_icon.png" width="21px" /></a></td>
         <td><code>uea0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEA0302">Blackbird: Tech 3 Spy Plane</a></td>
+        <td><a href="UEA0302">SR90 Blackbird: Tech 3 Spy Plane</a></td>
     </tr>
     <tr>
         <td><a href="UEA0303"><img src="icons/units/UEA0303_icon.png" width="21px" /></a></td>
@@ -814,19 +814,19 @@ Units with the <code>UEF</code> category.
         <td><a href="UEB0301"><img src="icons/units/UEB0301_icon.png" width="21px" /></a></td>
         <td><code>ueb0301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0301">Tech 3 Advanced Land Factory</a></td>
+        <td><a href="UEB0301">Tech 3 Land Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0302"><img src="icons/units/UEB0302_icon.png" width="21px" /></a></td>
         <td><code>ueb0302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0302">Tech 3 Advanced Air Factory</a></td>
+        <td><a href="UEB0302">Tech 3 Air Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0303"><img src="icons/units/UEB0303_icon.png" width="21px" /></a></td>
         <td><code>ueb0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0303">Tech 3 Advanced Naval Factory</a></td>
+        <td><a href="UEB0303">Tech 3 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UEB0304"><img src="icons/units/UEB0304_icon.png" width="21px" /></a></td>
@@ -838,19 +838,19 @@ Units with the <code>UEF</code> category.
         <td><a href="UEB1301"><img src="icons/units/UEB1301_icon.png" width="21px" /></a></td>
         <td><code>ueb1301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB1301">Tech 3 Advanced Power Generator</a></td>
+        <td><a href="UEB1301">Tech 3 Power Generator</a></td>
     </tr>
     <tr>
         <td><a href="UEB1302"><img src="icons/units/UEB1302_icon.png" width="21px" /></a></td>
         <td><code>ueb1302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB1302">Tech 3 Advanced Mass Extractor</a></td>
+        <td><a href="UEB1302">Tech 3 Mass Extractor</a></td>
     </tr>
     <tr>
         <td><a href="UEB1303"><img src="icons/units/UEB1303_icon.png" width="21px" /></a></td>
         <td><code>ueb1303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB1303">Tech 3 Advanced Mass Fabricator</a></td>
+        <td><a href="UEB1303">Tech 3 Mass Fabricator</a></td>
     </tr>
     <tr>
         <td><a href="UEB1304"><img src="icons/units/UEB1304_icon.png" width="21px" /></a></td>
@@ -880,7 +880,7 @@ Units with the <code>UEF</code> category.
         <td><a href="UEB2304"><img src="icons/units/UEB2304_icon.png" width="21px" /></a></td>
         <td><code>ueb2304</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2304">Flayer: Tech 3 AA SAM Launcher</a></td>
+        <td><a href="UEB2304">Flayer: Tech 3 Anti-Air SAM Launcher</a></td>
     </tr>
     <tr>
         <td><a href="UEB2305"><img src="icons/units/UEB2305_icon.png" width="21px" /></a></td>
@@ -904,13 +904,13 @@ Units with the <code>UEF</code> category.
         <td><a href="UEB3105"><img src="icons/units/UEB3105_icon.png" width="21px" /></a></td>
         <td><code>ueb3105</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB3105">Tech 3 Advanced Energy Storage</a></td>
+        <td><a href="UEB3105">Tech 3 Energy Storage</a></td>
     </tr>
     <tr>
         <td><a href="UEB3106"><img src="icons/units/UEB3106_icon.png" width="21px" /></a></td>
         <td><code>ueb3106</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB3106">Tech 3 Advanced Mass Storage</a></td>
+        <td><a href="UEB3106">Tech 3 Mass Storage</a></td>
     </tr>
     <tr>
         <td><a href="UEB3304"><img src="icons/units/UEB3304_icon.png" width="21px" /></a></td>
@@ -952,7 +952,7 @@ Units with the <code>UEF</code> category.
         <td><a href="UEL0303"><img src="icons/units/UEL0303_icon.png" width="21px" /></a></td>
         <td><code>uel0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0303">Titan: Tech 3 Rapid Assault Bot</a></td>
+        <td><a href="UEL0303">Titan: Tech 3 Heavy Assault Bot</a></td>
     </tr>
     <tr>
         <td><a href="UEL0304"><img src="icons/units/UEL0304_icon.png" width="21px" /></a></td>
@@ -964,13 +964,13 @@ Units with the <code>UEF</code> category.
         <td><a href="UEL0308"><img src="icons/units/UEL0308_icon.png" width="21px" /></a></td>
         <td><code>uel0308</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0308">Veloshield: Tech 3 Amphibious Mobile Shield</a></td>
+        <td><a href="UEL0308">Veloshield: Tech 3 Mobile Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="UEL0309"><img src="icons/units/UEL0309_icon.png" width="21px" /></a></td>
         <td><code>uel0309</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0309">Tech 3 T3 Engineer</a></td>
+        <td><a href="UEL0309">Tech 3 Engineer</a></td>
     </tr>
     <tr>
         <td><a href="UES0302"><img src="icons/units/UES0302_icon.png" width="21px" /></a></td>
@@ -988,7 +988,7 @@ Units with the <code>UEF</code> category.
         <td><a href="UES0305"><img src="icons/units/UES0305_icon.png" width="21px" /></a></td>
         <td><code>ues0305</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0305">Tech 3 Mobile Sonar Platform</a></td>
+        <td><a href="UES0305">Tech 3 Sonar Platform</a></td>
     </tr>
     <tr>
         <td><a href="WEB4301"><img src="icons/units/WEB4301_icon.png" width="21px" /></a></td>
@@ -1036,7 +1036,7 @@ Units with the <code>UEF</code> category.
         <td><a href="XEA0002"><img src="icons/units/XEA0002_icon.png" width="21px" /></a></td>
         <td><code>xea0002</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XEA0002">Tech 3 Intelligence Satellite</a></td>
+        <td><a href="XEA0002">Tech 3 Defense Satellite</a></td>
     </tr>
     <tr>
         <td><a href="XEA0306"><img src="icons/units/XEA0306_icon.png" width="21px" /></a></td>
@@ -1048,7 +1048,7 @@ Units with the <code>UEF</code> category.
         <td><a href="XEB0204"><img src="icons/units/XEB0204_icon.png" width="21px" /></a></td>
         <td><code>xeb0204</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XEB0204">Kennel: Tech 3 Upgraded Engineering Station</a></td>
+        <td><a href="XEB0204">The Kennel: Tech 3 Engineering Station</a></td>
     </tr>
     <tr>
         <td><a href="XEB2306"><img src="icons/units/XEB2306_icon.png" width="21px" /></a></td>

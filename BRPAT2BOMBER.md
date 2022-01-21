@@ -111,8 +111,8 @@ The build description for this unit is:
 
 ### Construction
 
-* <img src="icons/time.png" title="Time" /> 00:47 ‒ <img src="icons/energy.png" title="Energy" /> 327/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="XSB0202">Tech 2 Improved Air Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:33 ‒ <img src="icons/energy.png" title="Energy" /> 467/s ‒ <img src="icons/mass.png" title="Mass" /> 11/s — Built by <a href="XSB0302">Tech 3 Advanced Air Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:47 ‒ <img src="icons/energy.png" title="Energy" /> 327/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="XSB0202">Tech 2 Air Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:33 ‒ <img src="icons/energy.png" title="Energy" /> 467/s ‒ <img src="icons/mass.png" title="Mass" /> 11/s — Built by <a href="XSB0302">Tech 3 Air Factory</a>
 * <img src="icons/time.png" title="Time" /> 01:06 ‒ <img src="icons/energy.png" title="Energy" /> 233/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
 * <img src="icons/time.png" title="Time" /> 03:41 ‒ <img src="icons/energy.png" title="Energy" /> 70/s ‒ <img src="icons/mass.png" title="Mass" /> 2/s — Built by <a href="SSA0001">Drone</a>
 

@@ -99,7 +99,7 @@ The build description for this unit is:
 
 ### Construction
 
-* <img src="icons/time.png" title="Time" /> 00:32 ‒ <img src="icons/energy.png" title="Energy" /> 250/s ‒ <img src="icons/mass.png" title="Mass" /> 25/s — Built by <a href="UEB0301">Tech 3 Advanced Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:32 ‒ <img src="icons/energy.png" title="Energy" /> 250/s ‒ <img src="icons/mass.png" title="Mass" /> 25/s — Built by <a href="UEB0301">Tech 3 Land Factory</a>
 * <img src="icons/time.png" title="Time" /> 00:20 ‒ <img src="icons/energy.png" title="Energy" /> 400/s ‒ <img src="icons/mass.png" title="Mass" /> 40/s — Built by <a href="UEB0304">Tech 3 Quantum Gateway</a>
 * <img src="icons/time.png" title="Time" /> 00:17 ‒ <img src="icons/energy.png" title="Energy" /> 450/s ‒ <img src="icons/mass.png" title="Mass" /> 45/s — Built by <a href="SEB2404">Experimental Drop-Pod Artillery</a>
 * <img src="icons/time.png" title="Time" /> 01:04 ‒ <img src="icons/energy.png" title="Energy" /> 125/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>

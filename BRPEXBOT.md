@@ -96,7 +96,7 @@ The build description for this unit is:
 ### Abilities
 
 * Massive
-* <LOC ability_amphibious>Amphibious
+* Amphibious
 * Radar & Sonar Stealth
 * Radar
 

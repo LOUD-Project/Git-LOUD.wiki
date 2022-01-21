@@ -4,13 +4,13 @@ Units with the <code>NAVAL</code> category.
         <td><a href="UAB0103"><img src="icons/units/UAB0103_icon.png" width="21px" /></a></td>
         <td><code>uab0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0103">Tech 1 Basic Naval Factory</a></td>
+        <td><a href="UAB0103">Tech 1 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAS0102"><img src="icons/units/UAS0102_icon.png" width="21px" /></a></td>
         <td><code>uas0102</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0102">Shard: Tech 1 AA Support Boat</a></td>
+        <td><a href="UAS0102">Shard: Tech 1 Attack Boat</a></td>
     </tr>
     <tr>
         <td><a href="UAS0103"><img src="icons/units/UAS0103_icon.png" width="21px" /></a></td>
@@ -22,13 +22,13 @@ Units with the <code>NAVAL</code> category.
         <td><a href="UAS0203"><img src="icons/units/UAS0203_icon.png" width="21px" /></a></td>
         <td><code>uas0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0203">Sylph: Tech 1 Submarine</a></td>
+        <td><a href="UAS0203">Sylph: Tech 1 Attack Submarine</a></td>
     </tr>
     <tr>
         <td><a href="UEB0103"><img src="icons/units/UEB0103_icon.png" width="21px" /></a></td>
         <td><code>ueb0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0103">Tech 1 Basic Naval Factory</a></td>
+        <td><a href="UEB0103">Tech 1 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UES0103"><img src="icons/units/UES0103_icon.png" width="21px" /></a></td>
@@ -40,13 +40,13 @@ Units with the <code>NAVAL</code> category.
         <td><a href="UES0203"><img src="icons/units/UES0203_icon.png" width="21px" /></a></td>
         <td><code>ues0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0203">Tigershark: Tech 1 Submarine</a></td>
+        <td><a href="UES0203">Tigershark: Tech 1 Attack Submarine</a></td>
     </tr>
     <tr>
         <td><a href="URB0103"><img src="icons/units/URB0103_icon.png" width="21px" /></a></td>
         <td><code>urb0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0103">Tech 1 Basic Naval Factory</a></td>
+        <td><a href="URB0103">Tech 1 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="URS0103"><img src="icons/units/URS0103_icon.png" width="21px" /></a></td>
@@ -58,13 +58,13 @@ Units with the <code>NAVAL</code> category.
         <td><a href="URS0203"><img src="icons/units/URS0203_icon.png" width="21px" /></a></td>
         <td><code>urs0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URS0203">Sliver: Tech 1 Submarine</a></td>
+        <td><a href="URS0203">Sliver: Tech 1 Attack Submarine</a></td>
     </tr>
     <tr>
         <td><a href="XSB0103"><img src="icons/units/XSB0103_icon.png" width="21px" /></a></td>
         <td><code>xsb0103</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0103">Tech 1 Basic Naval Factory</a></td>
+        <td><a href="XSB0103">Tech 1 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSS0103"><img src="icons/units/XSS0103_icon.png" width="21px" /></a></td>
@@ -106,7 +106,7 @@ Units with the <code>NAVAL</code> category.
         <td><a href="UAB0203"><img src="icons/units/UAB0203_icon.png" width="21px" /></a></td>
         <td><code>uab0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0203">Tech 2 Improved Naval Factory</a></td>
+        <td><a href="UAB0203">Tech 2 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAS0201"><img src="icons/units/UAS0201_icon.png" width="21px" /></a></td>
@@ -118,13 +118,13 @@ Units with the <code>NAVAL</code> category.
         <td><a href="UAS0202"><img src="icons/units/UAS0202_icon.png" width="21px" /></a></td>
         <td><code>uas0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0202">Infinity Class: Tech 2 AA Cruiser</a></td>
+        <td><a href="UAS0202">Infinity Class: Tech 2 Cruiser</a></td>
     </tr>
     <tr>
         <td><a href="UEB0203"><img src="icons/units/UEB0203_icon.png" width="21px" /></a></td>
         <td><code>ueb0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0203">Tech 2 Improved Naval Factory</a></td>
+        <td><a href="UEB0203">Tech 2 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UES0201"><img src="icons/units/UES0201_icon.png" width="21px" /></a></td>
@@ -136,13 +136,13 @@ Units with the <code>NAVAL</code> category.
         <td><a href="UES0202"><img src="icons/units/UES0202_icon.png" width="21px" /></a></td>
         <td><code>ues0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0202">Governor Class: Tech 2 Light Cruiser</a></td>
+        <td><a href="UES0202">Governor Class: Tech 2 Cruiser</a></td>
     </tr>
     <tr>
         <td><a href="URB0203"><img src="icons/units/URB0203_icon.png" width="21px" /></a></td>
         <td><code>urb0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0203">Tech 2 Improved Naval Factory</a></td>
+        <td><a href="URB0203">Tech 2 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="URS0201"><img src="icons/units/URS0201_icon.png" width="21px" /></a></td>
@@ -184,13 +184,13 @@ Units with the <code>NAVAL</code> category.
         <td><a href="XRS0205"><img src="icons/units/XRS0205_icon.png" width="21px" /></a></td>
         <td><code>xrs0205</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XRS0205">Mermaid: Tech 2 Counter-Intelligence Boat</a></td>
+        <td><a href="XRS0205">CI:18 Mermaid: Tech 2 Counter-Intelligence Boat</a></td>
     </tr>
     <tr>
         <td><a href="XSB0203"><img src="icons/units/XSB0203_icon.png" width="21px" /></a></td>
         <td><code>xsb0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0203">Uosiya: Tech 2 Improved Naval Factory</a></td>
+        <td><a href="XSB0203">Uosiya: Tech 2 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSS0201"><img src="icons/units/XSS0201_icon.png" width="21px" /></a></td>
@@ -202,7 +202,7 @@ Units with the <code>NAVAL</code> category.
         <td><a href="XSS0202"><img src="icons/units/XSS0202_icon.png" width="21px" /></a></td>
         <td><code>xss0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSS0202">Ithalua: Tech 2 Light Cruiser</a></td>
+        <td><a href="XSS0202">Ithalua: Tech 2 Cruiser</a></td>
     </tr>
     <tr>
         <td><a href="BRMST3BOM"><img src="icons/units/BRMST3BOM_icon.png" width="21px" /></a></td>
@@ -244,7 +244,7 @@ Units with the <code>NAVAL</code> category.
         <td><a href="UAB0303"><img src="icons/units/UAB0303_icon.png" width="21px" /></a></td>
         <td><code>uab0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB0303">Tech 3 Advanced Naval Factory</a></td>
+        <td><a href="UAB0303">Tech 3 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UAS0302"><img src="icons/units/UAS0302_icon.png" width="21px" /></a></td>
@@ -268,7 +268,7 @@ Units with the <code>NAVAL</code> category.
         <td><a href="UEB0303"><img src="icons/units/UEB0303_icon.png" width="21px" /></a></td>
         <td><code>ueb0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB0303">Tech 3 Advanced Naval Factory</a></td>
+        <td><a href="UEB0303">Tech 3 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="UES0302"><img src="icons/units/UES0302_icon.png" width="21px" /></a></td>
@@ -286,7 +286,7 @@ Units with the <code>NAVAL</code> category.
         <td><a href="URB0303"><img src="icons/units/URB0303_icon.png" width="21px" /></a></td>
         <td><code>urb0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB0303">Tech 3 Advanced Naval Factory</a></td>
+        <td><a href="URB0303">Tech 3 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="URS0302"><img src="icons/units/URS0302_icon.png" width="21px" /></a></td>
@@ -322,7 +322,7 @@ Units with the <code>NAVAL</code> category.
         <td><a href="XAS0306"><img src="icons/units/XAS0306_icon.png" width="21px" /></a></td>
         <td><code>xas0306</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAS0306">Torrent Class: Tech 3 Missile Cruiser</a></td>
+        <td><a href="XAS0306">Torrent Class: Tech 3 Missile Ship</a></td>
     </tr>
     <tr>
         <td><a href="XES0307"><img src="icons/units/XES0307_icon.png" width="21px" /></a></td>
@@ -334,7 +334,7 @@ Units with the <code>NAVAL</code> category.
         <td><a href="XSB0303"><img src="icons/units/XSB0303_icon.png" width="21px" /></a></td>
         <td><code>xsb0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB0303">Uosiya: Tech 3 Advanced Naval Factory</a></td>
+        <td><a href="XSB0303">Uosiya: Tech 3 Naval Factory</a></td>
     </tr>
     <tr>
         <td><a href="XSS0302"><img src="icons/units/XSS0302_icon.png" width="21px" /></a></td>

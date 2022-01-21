@@ -86,7 +86,7 @@ It is classified as a experimental shield drone unit with no defined tech level.
 
 ### Abilities
 
-* <LOC ability_shielddome>Shield Dome
+* Shield Dome
 
 ### Order capabilities
 The following orders can be issued to the unit:

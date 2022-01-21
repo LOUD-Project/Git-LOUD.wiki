@@ -124,13 +124,13 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="UAL0201"><img src="icons/units/UAL0201_icon.png" width="21px" /></a></td>
         <td><code>ual0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0201">Aurora: Tech 1 Light HoverTank</a></td>
+        <td><a href="UAL0201">Aurora: Tech 1 Light Tank</a></td>
     </tr>
     <tr>
         <td><a href="UEB2101"><img src="icons/units/UEB2101_icon.png" width="21px" /></a></td>
         <td><code>ueb2101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2101">Plasma Cannon: Tech 1 Basic Point Defense</a></td>
+        <td><a href="UEB2101">DM1 Plasma Cannon: Tech 1 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="UEL0101"><img src="icons/units/UEL0101_icon.png" width="21px" /></a></td>
@@ -160,7 +160,7 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="UEL0201"><img src="icons/units/UEL0201_icon.png" width="21px" /></a></td>
         <td><code>uel0201</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0201">Striker: Tech 1 Medium Tank</a></td>
+        <td><a href="UEL0201">MA12 Striker: Tech 1 Medium Tank</a></td>
     </tr>
     <tr>
         <td><a href="UES0103"><img src="icons/units/UES0103_icon.png" width="21px" /></a></td>
@@ -172,7 +172,7 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="URB2101"><img src="icons/units/URB2101_icon.png" width="21px" /></a></td>
         <td><code>urb2101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB2101">Auto Gun: Tech 1 Basic Point Defense</a></td>
+        <td><a href="URB2101">Auto Gun: Tech 1 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="URL0106"><img src="icons/units/URL0106_icon.png" width="21px" /></a></td>
@@ -196,7 +196,7 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="XSB2101"><img src="icons/units/XSB2101_icon.png" width="21px" /></a></td>
         <td><code>xsb2101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2101">Uttaus: Tech 1 Basic Point Defense</a></td>
+        <td><a href="XSB2101">Uttaus: Tech 1 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="XSL0201"><img src="icons/units/XSL0201_icon.png" width="21px" /></a></td>
@@ -328,7 +328,7 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="UAB2301"><img src="icons/units/UAB2301_icon.png" width="21px" /></a></td>
         <td><code>uab2301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB2301">Oblivion: Tech 2 Improved Point Defense</a></td>
+        <td><a href="UAB2301">Oblivion: Tech 2 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="UAL0202"><img src="icons/units/UAL0202_icon.png" width="21px" /></a></td>
@@ -346,7 +346,7 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="UEB2301"><img src="icons/units/UEB2301_icon.png" width="21px" /></a></td>
         <td><code>ueb2301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB2301">Triad: Tech 2 Improved Point Defense</a></td>
+        <td><a href="UEB2301">Triad: Tech 2 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="UEL0202"><img src="icons/units/UEL0202_icon.png" width="21px" /></a></td>
@@ -358,7 +358,7 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="UEL0203"><img src="icons/units/UEL0203_icon.png" width="21px" /></a></td>
         <td><code>uel0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0203">Riptide: Tech 2 Hovertank</a></td>
+        <td><a href="UEL0203">Riptide: Tech 2 Amphibious Tank</a></td>
     </tr>
     <tr>
         <td><a href="UES0201"><img src="icons/units/UES0201_icon.png" width="21px" /></a></td>
@@ -370,7 +370,7 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="URB2301"><img src="icons/units/URB2301_icon.png" width="21px" /></a></td>
         <td><code>urb2301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URB2301">Cerberus: Tech 2 Improved Point Defense</a></td>
+        <td><a href="URB2301">Cerberus: Tech 2 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="URL0202"><img src="icons/units/URL0202_icon.png" width="21px" /></a></td>
@@ -412,7 +412,7 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="XAL0203"><img src="icons/units/XAL0203_icon.png" width="21px" /></a></td>
         <td><code>xal0203</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XAL0203">Blaze: Tech 2 Assault HoverTank</a></td>
+        <td><a href="XAL0203">Blaze: Tech 2 Assault Tank</a></td>
     </tr>
     <tr>
         <td><a href="XRL0302"><img src="icons/units/XRL0302_icon.png" width="21px" /></a></td>
@@ -424,7 +424,7 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="XSB2301"><img src="icons/units/XSB2301_icon.png" width="21px" /></a></td>
         <td><code>xsb2301</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB2301">Uttaushala: Tech 2 Improved Point Defense</a></td>
+        <td><a href="XSB2301">Uttaushala: Tech 2 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="XSL0202"><img src="icons/units/XSL0202_icon.png" width="21px" /></a></td>
@@ -604,7 +604,7 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="SAB2306"><img src="icons/units/SAB2306_icon.png" width="21px" /></a></td>
         <td><code>sab2306</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAB2306">Orbos: Tech 3 Heavy Point Defence</a></td>
+        <td><a href="SAB2306">Orbos: Tech 3 Heavy Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="SAL0311"><img src="icons/units/SAL0311_icon.png" width="21px" /></a></td>
@@ -658,7 +658,7 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="UAL0303"><img src="icons/units/UAL0303_icon.png" width="21px" /></a></td>
         <td><code>ual0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0303">Harbinger: Tech 3 Heavy Assault Bot</a></td>
+        <td><a href="UAL0303">Harbinger Mark IV: Tech 3 Heavy Assault Bot</a></td>
     </tr>
     <tr>
         <td><a href="UAS0302"><img src="icons/units/UAS0302_icon.png" width="21px" /></a></td>
@@ -676,7 +676,7 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="UEL0303"><img src="icons/units/UEL0303_icon.png" width="21px" /></a></td>
         <td><code>uel0303</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0303">Titan: Tech 3 Rapid Assault Bot</a></td>
+        <td><a href="UEL0303">Titan: Tech 3 Heavy Assault Bot</a></td>
     </tr>
     <tr>
         <td><a href="UES0302"><img src="icons/units/UES0302_icon.png" width="21px" /></a></td>
@@ -790,7 +790,7 @@ Units with the <code>DIRECTFIRE</code> category.
         <td><a href="XRL0305"><img src="icons/units/XRL0305_icon.png" width="21px" /></a></td>
         <td><code>xrl0305</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XRL0305">Brick: Tech 3 Armored Assault Bot</a></td>
+        <td><a href="XRL0305">The Brick: Tech 3 Armored Assault Bot</a></td>
     </tr>
     <tr>
         <td><a href="XSL0303"><img src="icons/units/XSL0303_icon.png" width="21px" /></a></td>
