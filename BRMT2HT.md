@@ -11,7 +11,7 @@
     <tbody>
         <tr>
             <td align="right"><strong>Source:</strong></td>
-            <td><a href="Total Mayhem for LOUD">Total Mayhem for LOUD</a></td>
+            <td><a href="Total Mayhem for LOUD">Total Mayhem for<br />LOUD</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
