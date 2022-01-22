@@ -20,11 +20,11 @@
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
         <tr>
             <td align="right"><strong>UEF:</strong></td>
-            <td>107</td>
+            <td>106</td>
         </tr>
         <tr>
             <td align="right"><strong>Aeon:</strong></td>
-            <td>102</td>
+            <td>103</td>
         </tr>
         <tr>
             <td align="right"><strong>Cybran:</strong></td>
@@ -159,7 +159,6 @@
 <a href="UES0401" title="Atlantis"><img src="icons/units/UES0401_icon.png" /></a>
 
 ### Other
-<a href="BAA0001" title="BAA0001"><img src="icons/units/BAA0001_icon.png" /></a>
 <a href="UEL0001" title="UEL0001"><img src="icons/units/UEL0001_icon.png" /></a>
 
 ## Aeon
@@ -274,6 +273,7 @@
 <a href="XAB2307" title="Salvation"><img src="icons/units/XAB2307_icon.png" /></a>
 
 ### Other
+<a href="BAA0001" title="BAA0001"><img src="icons/units/BAA0001_icon.png" /></a>
 <a href="UAL0001" title="UAL0001"><img src="icons/units/UAL0001_icon.png" /></a>
 
 ## Cybran

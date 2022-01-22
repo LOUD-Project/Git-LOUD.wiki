@@ -28,11 +28,15 @@
         </tr>
         <tr>
             <td align="right"><strong>Aeon:</strong></td>
-            <td>7</td>
+            <td>6</td>
         </tr>
         <tr>
             <td align="right"><strong>Cybran:</strong></td>
             <td>2</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Seraphim:</strong></td>
+            <td>1</td>
         </tr>
         <tr>
             <td align="right"><strong>Total:</strong></td>
@@ -69,7 +73,6 @@ Version 4.0 contains the following units:
 ### Tech 2
 <a href="UAA0206" title="Abolisher"><img src="icons/units/UAA0206_icon.png" /></a>
 <a href="UAL0204" title="Predator"><img src="icons/units/UAL0204_icon.png" /></a>
-<a href="XSA0201" title="Shyeld"><img src="icons/units/XSA0201_icon.png" /></a>
 
 ### Tech 3
 <a href="UAB2306" title="Anachronon"><img src="icons/units/UAB2306_icon.png" /></a>
@@ -83,3 +86,8 @@ Version 4.0 contains the following units:
 ### Tech 3
 <a href="URB2306" title="Beholder"><img src="icons/units/URB2306_icon.png" /></a>
 <a href="URL0305" title="Crawfish"><img src="icons/units/URL0305_icon.png" /></a>
+
+## Seraphim
+
+### Tech 2
+<a href="XSA0201" title="Shyeld"><img src="icons/units/XSA0201_icon.png" /></a>

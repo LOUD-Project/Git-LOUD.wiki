@@ -149,7 +149,6 @@
 * <a href="UEB2109" title="DN1">Tech 1 Torpedo Launcher</a>
 * <a href="UEB5101" title="Calcicrete">Tech 1 Wall Section</a>
 * <a href="UEL0001" title="UEL0001">Armored Command Unit</a>
-* <a href="BAA0001" title="BAA0001">Tempest Defense Drone</a>
 </p>
 </details>
 <details>
@@ -258,6 +257,7 @@
 * <a href="UAB2109" title="Tide">Tech 1 Torpedo Launcher</a>
 * <a href="UAB5101" title="UAB5101">Tech 1 Wall Section</a>
 * <a href="UAL0001" title="UAL0001">Armored Command Unit</a>
+* <a href="BAA0001" title="BAA0001">Tempest Defense Drone</a>
 </p>
 </details>
 <details>
@@ -509,7 +509,6 @@
 * <a href="UAB2306" title="Anachronon">Tech 3 Heavy Point Defense</a>
 * <a href="UAL0310" title="Vindicator">Tech 3 Mobile Defense Unit</a>
 * <a href="UAA0206" title="Abolisher">Tech 2 Beam Gunship</a>
-* <a href="XSA0201" title="Shyeld">Tech 2 Shield Drone</a>
 * <a href="UAL0204" title="Predator">Tech 2 Sniper Bot</a>
 * <a href="UAL0108" title="Artos">Tech 1 Light Assault Walker</a>
 </p>
@@ -520,6 +519,13 @@
 
 * <a href="URL0305" title="Crawfish">Tech 3 Amphibious Attack Bot</a>
 * <a href="URB2306" title="Beholder">Tech 3 Heavy Microwave Tower</a>
+</p>
+</details>
+<details>
+<summary>Seraphim</summary>
+<p>
+
+* <a href="XSA0201" title="Shyeld">Tech 2 Shield Drone</a>
 </p>
 </details>
 
@@ -555,7 +561,6 @@
 * <a href="BEB1202" title="HCPP - X2000">Tech 2 Improved Hydrocarbon Plant</a>
 * <a href="BEB2303" title="Hellstorm Emplacement">Tech 2 Rapid Light Howitzer</a>
 * <a href="BEB0001" title="BEB0001">Citadel II Airpad</a>
-* <a href="BSA0004" title="BSA0004">Heavy Attack Drone</a>
 </p>
 </details>
 <details>
@@ -644,6 +649,7 @@
 * <a href="BSB1202" title="Uya-atoh">Tech 2 Improved Hydrocarbon Plant</a>
 * <a href="BSB4205" title="Au-iya">Tech 2 Restoration Field Generator</a>
 * <a href="BSL0106" title="Ilhaas">Tech 1 Protector Bot</a>
+* <a href="BSA0004" title="BSA0004">Heavy Attack Drone</a>
 </p>
 </details>
 

@@ -24,7 +24,7 @@
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
         <tr>
             <td align="right"><strong>UEF:</strong></td>
-            <td>17</td>
+            <td>16</td>
         </tr>
         <tr>
             <td align="right"><strong>Aeon:</strong></td>
@@ -36,7 +36,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Seraphim:</strong></td>
-            <td>30</td>
+            <td>31</td>
         </tr>
         <tr>
             <td align="right"><strong>Total:</strong></td>
@@ -74,7 +74,6 @@ Version 6.0 contains the following units:
 
 ### Other
 <a href="BEB0001" title="BEB0001"><img src="icons/units/BEB0001_icon.png" /></a>
-<a href="BSA0004" title="BSA0004"><img src="icons/units/BSA0004_icon.png" /></a>
 
 ## Aeon
 
@@ -173,3 +172,6 @@ Version 6.0 contains the following units:
 <a href="BSL0404" title="Othuy"><img src="icons/units/BSL0404_icon.png" /></a>
 <a href="BSL0406" title="Seth Ilhaas"><img src="icons/units/BSL0406_icon.png" /></a>
 <a href="BSS0401" title="Hovatha-Hauthu"><img src="icons/units/BSS0401_icon.png" /></a>
+
+### Other
+<a href="BSA0004" title="BSA0004"><img src="icons/units/BSA0004_icon.png" /></a>
