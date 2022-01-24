@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -45,9 +46,14 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***BrewLAN: Bletchley Park*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Separates Omni ability from Tech 3 radar buildings into new units, and adds a mobile amphibious directional omni sensor to the UEF.</blockquote>
 Version 2 contains the following units:
+</brewwikileadtext>
+<brewwikimodunits>
 
 ## UEF
 
@@ -71,3 +77,4 @@ Version 2 contains the following units:
 
 ### Tech 3
 <a href="SSB3302" title="Aezesel"><img src="icons/units/SSB3302_icon.png" /></a>
+</brewwikimodunits>

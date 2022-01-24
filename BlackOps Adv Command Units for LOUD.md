@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -45,9 +46,14 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***BlackOps Adv Command Units for LOUD*** is a mod by Exavier Macbeth. Its mod menu description is:
 <blockquote>Redesigns ACU Upgrades for More Options. Increases ACUs power to experimental levels as upgraded.</blockquote>
 Version 1 contains the following units:
+</brewwikileadtext>
+<brewwikimodunits>
 
 ## UEF
 
@@ -69,3 +75,4 @@ Version 1 contains the following units:
 
 ### Other
 <a href="ESL0001" title="ESL0001"><img src="icons/units/ESL0001_icon.png" /></a>
+</brewwikimodunits>

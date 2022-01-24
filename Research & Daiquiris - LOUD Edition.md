@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -45,9 +46,14 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***Research & Daiquiris - LOUD Edition*** is a mod by Balthazar. Its mod menu description is:
 <blockquote>Separates the hardware and software for tech levels, and adds research for unlocking tech tevels and units.</blockquote>
 Version 0.5 contains the following units:
+</brewwikileadtext>
+<brewwikimodunits>
 
 ## UEF
 
@@ -100,3 +106,4 @@ Version 0.5 contains the following units:
 
 ### Tech 3
 <a href="SSB9301" title="Iyathluub"><img src="icons/units/SSB9301_icon.png" /></a>
+</brewwikimodunits>

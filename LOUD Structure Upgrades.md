@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -45,9 +46,14 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***LOUD Structure Upgrades*** is a mod by Sprouto. Its mod menu description is:
 <blockquote>Adds production and defensive enhancements to factories and upgrades to other structures.</blockquote>
 Version 2.0 contains the following units:
+</brewwikileadtext>
+<brewwikimodunits>
 
 ## UEF
 
@@ -68,3 +74,4 @@ Version 2.0 contains the following units:
 
 ### Tech 3
 <a href="XSB4304" title="Ultha Sele-ioz"><img src="icons/units/XSB4304_icon.png" /></a>
+</brewwikimodunits>

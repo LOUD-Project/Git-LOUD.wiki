@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -45,9 +46,14 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***BlackOps Unleashed Units for LOUD*** is a mod by Lt_hawkeye. Its mod menu description is:
 <blockquote>BlackOps Unleashed Unitpack for LOUD</blockquote>
 Version 6.0 contains the following units:
+</brewwikileadtext>
+<brewwikimodunits>
 
 ## UEF
 
@@ -175,3 +181,4 @@ Version 6.0 contains the following units:
 
 ### Other
 <a href="BSA0004" title="BSA0004"><img src="icons/units/BSA0004_icon.png" /></a>
+</brewwikimodunits>

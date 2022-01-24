@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -45,9 +46,14 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***4th Dimension Units for LOUD*** is a mod by Resin_Smoker. Its mod menu description is:
 <blockquote>Selected 4th Dimension units for The LOUD Project</blockquote>
 Version 4.0 contains the following units:
+</brewwikileadtext>
+<brewwikimodunits>
 
 ## UEF
 
@@ -91,3 +97,4 @@ Version 4.0 contains the following units:
 
 ### Tech 2
 <a href="XSA0201" title="Shyeld"><img src="icons/units/XSA0201_icon.png" /></a>
+</brewwikimodunits>

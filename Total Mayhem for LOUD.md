@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -45,9 +46,14 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***Total Mayhem for LOUD*** is a mod by Burnie. Its mod menu description is:
 <blockquote>Adds many TM units adapted for use with the LOUD Project.  All are LOUD balanced and fully AI usable.  Prepare for mayhem!</blockquote>
 Version 6.0 contains the following units:
+</brewwikileadtext>
+<brewwikimodunits>
 
 ## UEF
 
@@ -155,3 +161,4 @@ Version 6.0 contains the following units:
 <a href="BRPEXPD" title="Heth-Athala"><img src="icons/units/BRPEXPD_icon.png" /></a>
 <a href="BRPEXSHBM" title="Thaez-Atha"><img src="icons/units/BRPEXSHBM_icon.png" /></a>
 <a href="BRPEXTANK" title="Yath-Us"><img src="icons/units/BRPEXTANK_icon.png" /></a>
+</brewwikimodunits>

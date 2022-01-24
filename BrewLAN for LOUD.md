@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -45,9 +46,14 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***BrewLAN for LOUD*** is a mod by Sean Wheeldon. Its mod menu description is:
 <blockquote>BrewLAN for LOUD</blockquote>
 Version 0.87 contains the following units:
+</brewwikileadtext>
+<brewwikimodunits>
 
 ## UEF
 
@@ -227,3 +233,4 @@ Version 0.87 contains the following units:
 <a href="SSB4401_Large" title="Iaathanah"><img src="icons/units/SSB4401_Large_icon.png" /></a>
 <a href="SSB4401_Small" title="Iaathanahee"><img src="icons/units/SSB4401_Small_icon.png" /></a>
 <a href="SSL0001" title="SSL0001"><img src="icons/units/SSL0001_icon.png" /></a>
+</brewwikimodunits>

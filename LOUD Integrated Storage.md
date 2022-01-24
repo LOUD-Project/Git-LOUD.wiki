@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -45,9 +46,14 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***LOUD Integrated Storage*** is a mod by H Katzmarek -- Sprouto. Its mod menu description is:
 <blockquote>Integrates storage & adjacency upgrades into resource units as upgrades. Eliminates standard storage buildings (mass & energy), reducing unit count & increasing game performance.</blockquote>
 Version 2.4 contains the following units:
+</brewwikileadtext>
+<brewwikimodunits>
 
 ## UEF
 
@@ -100,3 +106,4 @@ Version 2.4 contains the following units:
 <a href="XSB1305" title="XSB1305"><img src="icons/units/XSB1305_icon.png" /></a>
 <a href="XSB1306" title="XSB1306"><img src="icons/units/XSB1306_icon.png" /></a>
 <a href="XSB4303" title="XSB4303"><img src="icons/units/XSB4303_icon.png" /></a>
+</brewwikimodunits>

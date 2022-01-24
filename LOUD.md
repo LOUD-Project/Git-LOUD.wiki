@@ -1,3 +1,4 @@
+<brewwikimodinfobox>
 <table align="right">
     <thead>
         <tr>
@@ -41,7 +42,12 @@
     </tbody>
 </table>
 
+</brewwikimodinfobox>
+<brewwikileadtext>
+
 ***LOUD*** is by Sprouto and the LOUD team. It contains the following units:
+</brewwikileadtext>
+<brewwikimodunits>
 
 ## UEF
 
@@ -503,3 +509,4 @@
 
 ### Other
 <a href="XSL0001" title="XSL0001"><img src="icons/units/XSL0001_icon.png" /></a>
+</brewwikimodunits>
