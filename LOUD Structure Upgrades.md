@@ -51,9 +51,9 @@
 
 ***LOUD Structure Upgrades*** is a mod by Sprouto. Its mod menu description is:
 <blockquote>Adds production and defensive enhancements to factories and upgrades to other structures.</blockquote>
-Version 2.0 contains the following units:
 </brewwikileadtext>
 <brewwikimodunits>
+Version 2.0 contains the following units:
 
 ## UEF
 

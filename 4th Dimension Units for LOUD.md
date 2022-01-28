@@ -51,9 +51,9 @@
 
 ***4th Dimension Units for LOUD*** is a mod by Resin_Smoker. Its mod menu description is:
 <blockquote>Selected 4th Dimension units for The LOUD Project</blockquote>
-Version 4.0 contains the following units:
 </brewwikileadtext>
 <brewwikimodunits>
+Version 4.0 contains the following units:
 
 ## UEF
 

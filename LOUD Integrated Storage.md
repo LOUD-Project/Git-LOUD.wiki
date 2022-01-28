@@ -51,9 +51,9 @@
 
 ***LOUD Integrated Storage*** is a mod by H Katzmarek -- Sprouto. Its mod menu description is:
 <blockquote>Integrates storage & adjacency upgrades into resource units as upgrades. Eliminates standard storage buildings (mass & energy), reducing unit count & increasing game performance.</blockquote>
-Version 2.4 contains the following units:
 </brewwikileadtext>
 <brewwikimodunits>
+Version 2.4 contains the following units:
 
 ## UEF
 

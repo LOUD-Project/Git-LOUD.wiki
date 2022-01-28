@@ -82,6 +82,10 @@
             <td>Land</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Wreckage:</strong></td>
+            <td><img src="icons/health.png" title="Health" /> 1350<br /><img src="icons/mass.png" title="Mass" /> 1378.62</td>
+        </tr>
     </tbody>
 </table>
 

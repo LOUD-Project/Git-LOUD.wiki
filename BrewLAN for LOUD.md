@@ -51,9 +51,9 @@
 
 ***BrewLAN for LOUD*** is a mod by Sean Wheeldon. Its mod menu description is:
 <blockquote>BrewLAN for LOUD</blockquote>
-Version 0.87 contains the following units:
 </brewwikileadtext>
 <brewwikimodunits>
+Version 0.87 contains the following units:
 
 ## UEF
 

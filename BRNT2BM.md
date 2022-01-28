@@ -78,6 +78,10 @@
             <td align="right"><strong>Weapons:</strong></td>
             <td>2 (<a href="#weapons">Details</a>)</td>
         </tr>
+        <tr>
+            <td align="right"><strong>Wreckage:</strong></td>
+            <td><img src="icons/health.png" title="Health" /> 1800<br /><img src="icons/mass.png" title="Mass" /> 635.85<br /><img src="icons/energy.png" title="Energy" /> 945</td>
+        </tr>
     </tbody>
 </table>
 

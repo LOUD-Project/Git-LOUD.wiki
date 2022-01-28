@@ -78,6 +78,10 @@
             <td>5</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Wreckage:</strong></td>
+            <td><img src="icons/health.png" title="Health" /> 1080<br /><img src="icons/mass.png" title="Mass" /> 0</td>
+        </tr>
     </tbody>
 </table>
 

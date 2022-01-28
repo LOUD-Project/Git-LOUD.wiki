@@ -43,8 +43,6 @@ So - are you ready to get LOUD?
 <th align="center"><a href="BlackOps Adv Command Units for LOUD">BlackOps Adv Command Units for LOUD</a></th>
 <th align="center"><a href="BrewLAN for LOUD">BrewLAN for LOUD</a></th>
 <th align="center"><a href="BrewLAN Bletchley Park">BrewLAN: Bletchley Park</a></th></tr>
-</table>
-<table align="center">
 <tr>
 <th align="center"><a href="Research & Daiquiris - LOUD Edition"><img src="images/mods/research-&-daiquiris---loud-edition.png" title="Research & Daiquiris - LOUD Edition" /></a></th>
 <th align="center"><a href="LOUD Unit Additions"><img src="images/mods/loud-unit-additions.png" title="LOUD Unit Additions" /></a></th>

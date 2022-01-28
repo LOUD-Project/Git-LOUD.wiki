@@ -94,6 +94,10 @@
             <td align="right"><strong>Weapons:</strong></td>
             <td>1 (<a href="#weapons">Details</a>)</td>
         </tr>
+        <tr>
+            <td align="right"><strong>Wreckage:</strong></td>
+            <td><img src="icons/health.png" title="Health" /> 24000<br /><img src="icons/mass.png" title="Mass" /> 13050<br /><img src="icons/energy.png" title="Energy" /> 37500</td>
+        </tr>
     </tbody>
 </table>
 

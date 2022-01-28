@@ -51,9 +51,9 @@
 
 ***Wyvern Battle Pack for LOUD*** is a mod by Brandon Potter. Its mod menu description is:
 <blockquote>Selected Wyvern Battle Pack units for The LOUD Project</blockquote>
-Version 1.0 contains the following units:
 </brewwikileadtext>
 <brewwikimodunits>
+Version 1.0 contains the following units:
 
 ## UEF
 

@@ -51,9 +51,9 @@
 
 ***BlackOps Unleashed Units for LOUD*** is a mod by Lt_hawkeye. Its mod menu description is:
 <blockquote>BlackOps Unleashed Unitpack for LOUD</blockquote>
-Version 6.0 contains the following units:
 </brewwikileadtext>
 <brewwikimodunits>
+Version 6.0 contains the following units:
 
 ## UEF
 

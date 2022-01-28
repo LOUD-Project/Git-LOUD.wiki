@@ -51,9 +51,9 @@
 
 ***Total Mayhem for LOUD*** is a mod by Burnie. Its mod menu description is:
 <blockquote>Adds many TM units adapted for use with the LOUD Project.  All are LOUD balanced and fully AI usable.  Prepare for mayhem!</blockquote>
-Version 6.0 contains the following units:
 </brewwikileadtext>
 <brewwikimodunits>
+Version 6.0 contains the following units:
 
 ## UEF
 

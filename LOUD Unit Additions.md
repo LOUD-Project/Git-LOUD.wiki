@@ -51,9 +51,9 @@
 
 ***LOUD Unit Additions*** is a mod by H Katzmarek -- Sprouto. Its mod menu description is:
 <blockquote>Integrates additional experimentals, shields, defenses & utility buildings. All are fully LOUD balanced and AI functional.</blockquote>
-Version 5.4 contains the following units:
 </brewwikileadtext>
 <brewwikimodunits>
+Version 5.4 contains the following units:
 
 ## UEF
 

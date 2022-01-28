@@ -45,9 +45,9 @@
 </brewwikimodinfobox>
 <brewwikileadtext>
 
-***LOUD*** is by Sprouto and the LOUD team. It contains the following units:
-</brewwikileadtext>
+***LOUD*** is by Sprouto and the LOUD team. </brewwikileadtext>
 <brewwikimodunits>
+It contains the following units:
 
 ## UEF
 
