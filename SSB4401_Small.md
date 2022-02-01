@@ -80,7 +80,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 585<br /><img src="icons/mass.png" title="Mass" /> 0</td>
+            <td><img src="icons/health.png" title="Health" /> 585</td>
         </tr>
     </tbody>
 </table>

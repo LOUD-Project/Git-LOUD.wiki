@@ -55,46 +55,64 @@
 <brewwikimodunits>
 Version 4.0 contains the following units:
 
-## UEF
+### UEF
+<table>
+    <tr>
+        <td><img src="icons/T1.png" title="T1" /></td>
+        <td><a href="UEL0107"><img src="icons/units/UEL0107_icon.png" title="Tech 1 Mortar Hovercraft" width="64px" /></a></td>
+        <td><a href="UEL0108"><img src="icons/units/UEL0108_icon.png" title="Tech 1 Assault Tank" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T2.png" title="T2" /></td>
+        <td><a href="UES0206"><img src="icons/units/UES0206_icon.png" title="Tech 2 UEF Naval Mine" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="UEB2306"><img src="icons/units/UEB2306_icon.png" title="Tech 3 Heavy Point Defense" width="64px" /></a></td>
+        <td><a href="XEL0308"><img src="icons/units/XEL0308_icon.png" title="Tech 3 Amphibious SAM Launcher" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="UEL0402"><img src="icons/units/UEL0402_icon.png" title="Experimental Light Assault Mech" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 1
-<a href="UEL0107" title="Caiman"><img src="icons/units/UEL0107_icon.png" /></a>
-<a href="UEL0108" title="Crusher"><img src="icons/units/UEL0108_icon.png" /></a>
+### Aeon
+<table>
+    <tr>
+        <td><img src="icons/T1.png" title="T1" /></td>
+        <td><a href="UAL0108"><img src="icons/units/UAL0108_icon.png" title="Tech 1 Light Assault Walker" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T2.png" title="T2" /></td>
+        <td><a href="UAL0204"><img src="icons/units/UAL0204_icon.png" title="Tech 2 Sniper Bot" width="64px" /></a></td>
+        <td><a href="UAA0206"><img src="icons/units/UAA0206_icon.png" title="Tech 2 Beam Gunship" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="UAB2306"><img src="icons/units/UAB2306_icon.png" title="Tech 3 Heavy Point Defense" width="64px" /></a></td>
+        <td><a href="UAL0310"><img src="icons/units/UAL0310_icon.png" title="Tech 3 Mobile Defense Unit" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="UAL0402"><img src="icons/units/UAL0402_icon.png" title="Experimental Medium Assault Bot" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 2
-<a href="UES0206" title="Barnacle"><img src="icons/units/UES0206_icon.png" /></a>
+### Cybran
+<table>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="URB2306"><img src="icons/units/URB2306_icon.png" title="Tech 3 Heavy Microwave Tower" width="64px" /></a></td>
+        <td><a href="URL0305"><img src="icons/units/URL0305_icon.png" title="Tech 3 Amphibious Attack Bot" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 3
-<a href="UEB2306" title="Brimstone"><img src="icons/units/UEB2306_icon.png" /></a>
-<a href="XEL0308" title="Hermes"><img src="icons/units/XEL0308_icon.png" /></a>
-
-### Experimental
-<a href="UEL0402" title="Rampage"><img src="icons/units/UEL0402_icon.png" /></a>
-
-## Aeon
-
-### Tech 1
-<a href="UAL0108" title="Artos"><img src="icons/units/UAL0108_icon.png" /></a>
-
-### Tech 2
-<a href="UAA0206" title="Abolisher"><img src="icons/units/UAA0206_icon.png" /></a>
-<a href="UAL0204" title="Predator"><img src="icons/units/UAL0204_icon.png" /></a>
-
-### Tech 3
-<a href="UAB2306" title="Anachronon"><img src="icons/units/UAB2306_icon.png" /></a>
-<a href="UAL0310" title="Vindicator"><img src="icons/units/UAL0310_icon.png" /></a>
-
-### Experimental
-<a href="UAL0402" title="Overlord"><img src="icons/units/UAL0402_icon.png" /></a>
-
-## Cybran
-
-### Tech 3
-<a href="URB2306" title="Beholder"><img src="icons/units/URB2306_icon.png" /></a>
-<a href="URL0305" title="Crawfish"><img src="icons/units/URL0305_icon.png" /></a>
-
-## Seraphim
-
-### Tech 2
-<a href="XSA0201" title="Shyeld"><img src="icons/units/XSA0201_icon.png" /></a>
+### Seraphim
+<table>
+    <tr>
+        <td><img src="icons/T2.png" title="T2" /></td>
+        <td><a href="XSA0201"><img src="icons/units/XSA0201_icon.png" title="Tech 2 Shield Drone" width="64px" /></a></td>
+    </tr>
+</table>
 </brewwikimodunits>

@@ -55,58 +55,77 @@
 <brewwikimodunits>
 Version 1.0 contains the following units:
 
-## UEF
+### UEF
+<table>
+    <tr>
+        <td><img src="icons/T2.png" title="T2" /></td>
+        <td><a href="WEL0207"><img src="icons/units/WEL0207_icon.png" title="Tech 2 Mobile Tac-Missile Defense" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="WEB4301"><img src="icons/units/WEB4301_icon.png" title="Tech 3 Beam-based Tac Missile Defense" width="64px" /></a></td>
+        <td><a href="WEL0302"><img src="icons/units/WEL0302_icon.png" title="Tech 3 Heavy Gatling Bot" width="64px" /></a></td>
+        <td><a href="WES0303"><img src="icons/units/WES0303_icon.png" title="Tech 3 Heavy Support Cruiser" width="64px" /></a></td>
+        <td><a href="WEL0309"><img src="icons/units/WEL0309_icon.png" title="Tech 3 Heavy AA Tank" width="64px" /></a></td>
+        <td><a href="WEL03041"><img src="icons/units/WEL03041_icon.png" title="Tech 3 Amphibious Heavy Artillery" width="64px" /></a></td>
+        <td><a href="WEL0305"><img src="icons/units/WEL0305_icon.png" title="Tech 3 Armored Siege Support Bot" width="64px" /></a></td>
+        <td><a href="WEL0304"><img src="icons/units/WEL0304_icon.png" title="Tech 3 Amphibious Assault Tank" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="WEB0404"><img src="icons/units/WEB0404_icon.png" title="Naval Defense Firestation" width="64px" /></a></td>
+        <td><a href="WEL4404"><img src="icons/units/WEL4404_icon.png" title="Experimental Medium Assault Mech" width="64px" /></a></td>
+        <td><a href="WEL0401"><img src="icons/units/WEL0401_icon.png" title="Experimental Assault Artillery Platform" width="64px" /></a></td>
+        <td><a href="WEL0416"><img src="icons/units/WEL0416_icon.png" title="Experimental Regenerative Ultra Heavy Assault Mech" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 2
-<a href="WEL0207" title="Sharp Shooter"><img src="icons/units/WEL0207_icon.png" /></a>
+### Aeon
+<table>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="WAS0332"><img src="icons/units/WAS0332_icon.png" title="Tech 3 AA Support Cruiser" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="WAL4404"><img src="icons/units/WAL4404_icon.png" title="Experimental Light Assault Bot" width="64px" /></a></td>
+        <td><a href="WAL0401"><img src="icons/units/WAL0401_icon.png" title="Experimental Heavy Assault Bot" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 3
-<a href="WEB4301" title="Protector"><img src="icons/units/WEB4301_icon.png" /></a>
-<a href="WEL0302" title="Wrecker"><img src="icons/units/WEL0302_icon.png" /></a>
-<a href="WEL0304" title="Rommel"><img src="icons/units/WEL0304_icon.png" /></a>
-<a href="WEL03041" title="Walrus"><img src="icons/units/WEL03041_icon.png" /></a>
-<a href="WEL0305" title="Pegasus"><img src="icons/units/WEL0305_icon.png" /></a>
-<a href="WEL0309" title="Banisher"><img src="icons/units/WEL0309_icon.png" /></a>
-<a href="WES0303" title="Poseidon Class"><img src="icons/units/WES0303_icon.png" /></a>
+### Cybran
+<table>
+    <tr>
+        <td><img src="icons/T2.png" title="T2" /></td>
+        <td><a href="WRL0207"><img src="icons/units/WRL0207_icon.png" title="Tech 2 Mobile Shield Generator" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="WRL0305"><img src="icons/units/WRL0305_icon.png" title="Tech 3 Sniper Bot" width="64px" /></a></td>
+        <td><a href="WRL0301"><img src="icons/units/WRL0301_icon.png" title="Tech 3 Heavy Amphibious Stealth Tank" width="64px" /></a></td>
+        <td><a href="WRL0309"><img src="icons/units/WRL0309_icon.png" title="Tech 3 Mobile Anti-Air Tank" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="WRL1466"><img src="icons/units/WRL1466_icon.png" title="Experimental Ultra Heavy Assault Roachbot" width="64px" /></a></td>
+        <td><a href="WRA0401"><img src="icons/units/WRA0401_icon.png" title="Experimental Ultra Heavy Siege-Assault Gunship" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Experimental
-<a href="WEB0404" title="Turtle"><img src="icons/units/WEB0404_icon.png" /></a>
-<a href="WEL0401" title="Wyvern"><img src="icons/units/WEL0401_icon.png" /></a>
-<a href="WEL0416" title="Dragonite"><img src="icons/units/WEL0416_icon.png" /></a>
-<a href="WEL4404" title="Star Adder"><img src="icons/units/WEL4404_icon.png" /></a>
-
-## Aeon
-
-### Tech 3
-<a href="WAS0332" title="Shadow of Intent"><img src="icons/units/WAS0332_icon.png" /></a>
-
-### Experimental
-<a href="WAL0401" title="Universal Colossus"><img src="icons/units/WAL0401_icon.png" /></a>
-<a href="WAL4404" title="Maruda"><img src="icons/units/WAL4404_icon.png" /></a>
-
-## Cybran
-
-### Tech 2
-<a href="WRL0207" title="Cocoon"><img src="icons/units/WRL0207_icon.png" /></a>
-
-### Tech 3
-<a href="WRL0301" title="SeaLion"><img src="icons/units/WRL0301_icon.png" /></a>
-<a href="WRL0305" title="Echidna"><img src="icons/units/WRL0305_icon.png" /></a>
-<a href="WRL0309" title="Python"><img src="icons/units/WRL0309_icon.png" /></a>
-
-### Experimental
-<a href="WRA0401" title="Soul Ripper II"><img src="icons/units/WRA0401_icon.png" /></a>
-<a href="WRL1466" title="Storm Strider"><img src="icons/units/WRL1466_icon.png" /></a>
-
-## Seraphim
-
-### Tech 2
-<a href="WSL0202" title="Onyzum"><img src="icons/units/WSL0202_icon.png" /></a>
-<a href="WSL0205" title="Beshlas"><img src="icons/units/WSL0205_icon.png" /></a>
-
-### Tech 3
-<a href="WSL0308" title="Otheeka"><img src="icons/units/WSL0308_icon.png" /></a>
-
-### Experimental
-<a href="WSL0404" title="Yath-Yen"><img src="icons/units/WSL0404_icon.png" /></a>
+### Seraphim
+<table>
+    <tr>
+        <td><img src="icons/T2.png" title="T2" /></td>
+        <td><a href="WSL0202"><img src="icons/units/WSL0202_icon.png" title="Tech 2 Heavy Tank" width="64px" /></a></td>
+        <td><a href="WSL0205"><img src="icons/units/WSL0205_icon.png" title="Tech 2 Shielded Protector Bot" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="WSL0308"><img src="icons/units/WSL0308_icon.png" title="Tech 3 Rapid Assault Tank" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="WSL0404"><img src="icons/units/WSL0404_icon.png" title="Experimental Light Mobile Artillery" width="64px" /></a></td>
+    </tr>
+</table>
 </brewwikimodunits>

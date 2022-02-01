@@ -28,7 +28,7 @@ Tech 3 Crab Egg (Bouncer)
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 10 (+0/s)</td>
+            <td><img src="icons/health.png" title="Health" /> 10</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -77,10 +77,10 @@ This unit has no categories to define common builders, however the build descrip
 
 ### Construction
 
-* <img src="icons/time.png" title="Time" /> 01:04 ‒ <img src="icons/energy.png" title="Energy" /> 125/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:17 ‒ <img src="icons/energy.png" title="Energy" /> 450/s ‒ <img src="icons/mass.png" title="Mass" /> 45/s — Built by <a href="XRL0403">Experimental Heavy Assault Megabot</a>
-* <img src="icons/time.png" title="Time" /> 03:33 ‒ <img src="icons/energy.png" title="Energy" /> 38/s ‒ <img src="icons/mass.png" title="Mass" /> 4/s — Built by <a href="SSA0001">Drone</a>
 * <img src="icons/time.png" title="Time" /> 00:12 ‒ <img src="icons/energy.png" title="Energy" /> 625/s ‒ <img src="icons/mass.png" title="Mass" /> 63/s — Built by <a href="BRMT3AVA">Experimental Ultra Heavy Assault Beetlebot</a>
+* <img src="icons/time.png" title="Time" /> 01:04 ‒ <img src="icons/energy.png" title="Energy" /> 125/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
+* <img src="icons/time.png" title="Time" /> 03:33 ‒ <img src="icons/energy.png" title="Energy" /> 38/s ‒ <img src="icons/mass.png" title="Mass" /> 4/s — Built by <a href="SSA0001">Drone</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:

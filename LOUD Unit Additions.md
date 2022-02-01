@@ -55,59 +55,75 @@
 <brewwikimodunits>
 Version 5.4 contains the following units:
 
-## UEF
+### UEF
+<table>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="LEB2320"><img src="icons/units/LEB2320_icon.png" title="Tech 3 Barrage Artillery" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="UEB8765"><img src="icons/units/UEB8765_icon.png" title="Resource Storage Facility" width="64px" /></a></td>
+        <td><a href="VEB2302"><img src="icons/units/VEB2302_icon.png" title="T4 SAM Launcher" width="64px" /></a></td>
+        <td><a href="UEBSSG01"><img src="icons/units/UEBSSG01_icon.png" title="Experimental Squareshield" width="64px" /></a></td>
+        <td><a href="UEB0305"><img src="icons/units/UEB0305_icon.png" title="Quantum Teleporter" width="64px" /></a></td>
+        <td><a href="UEBSSG02"><img src="icons/units/UEBSSG02_icon.png" title="Experimental Squareshield & Storage" width="64px" /></a></td>
+        <td><a href="LEA0401"><img src="icons/units/LEA0401_icon.png" title="Experimental Medium Fighter/Bomber" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 3
-<a href="LEB2320" title="Jackhammer"><img src="icons/units/LEB2320_icon.png" /></a>
+### Aeon
+<table>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="WAB0201"><img src="icons/units/WAB0201_icon.png" title="Tech 3 Engineering Station" width="64px" /></a></td>
+        <td><a href="LAB2320"><img src="icons/units/LAB2320_icon.png" title="Tech 3 Barrage Artillery" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="UAB8765"><img src="icons/units/UAB8765_icon.png" title="Resource Storage Facility" width="64px" /></a></td>
+        <td><a href="VAB2302"><img src="icons/units/VAB2302_icon.png" title="T4 SAM Launcher" width="64px" /></a></td>
+        <td><a href="UABSSG01"><img src="icons/units/UABSSG01_icon.png" title="Experimental Squareshield" width="64px" /></a></td>
+        <td><a href="UAB0305"><img src="icons/units/UAB0305_icon.png" title="Quantum Teleporter" width="64px" /></a></td>
+        <td><a href="UABSSG02"><img src="icons/units/UABSSG02_icon.png" title="Experimental Squareshield & Storage" width="64px" /></a></td>
+        <td><a href="WEL0405"><img src="icons/units/WEL0405_icon.png" title="Experimental Ultra Heavy Assault Bot" width="64px" /></a></td>
+        <td><a href="UALX401"><img src="icons/units/UALX401_icon.png" title="Experimental Guardian" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Experimental
-<a href="LEA0401" title="Lucidity"><img src="icons/units/LEA0401_icon.png" /></a>
-<a href="UEB0305" title="UEB0305"><img src="icons/units/UEB0305_icon.png" /></a>
-<a href="UEB8765" title="UEB8765"><img src="icons/units/UEB8765_icon.png" /></a>
-<a href="UEBSSG01" title="SSD Hope"><img src="icons/units/UEBSSG01_icon.png" /></a>
-<a href="UEBSSG02" title="SSD Hope"><img src="icons/units/UEBSSG02_icon.png" /></a>
-<a href="VEB2302" title="Flayer II"><img src="icons/units/VEB2302_icon.png" /></a>
+### Cybran
+<table>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="LRB2320"><img src="icons/units/LRB2320_icon.png" title="Tech 3 Barrage Artillery" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="URB8765"><img src="icons/units/URB8765_icon.png" title="Resource Storage Facility" width="64px" /></a></td>
+        <td><a href="VRB2302"><img src="icons/units/VRB2302_icon.png" title="T4 AA Gun" width="64px" /></a></td>
+        <td><a href="URBSSG01"><img src="icons/units/URBSSG01_icon.png" title="Experimental Squareshield" width="64px" /></a></td>
+        <td><a href="URB0305"><img src="icons/units/URB0305_icon.png" title="Quantum Teleporter" width="64px" /></a></td>
+        <td><a href="URBSSG02"><img src="icons/units/URBSSG02_icon.png" title="Experimental Squareshield & Storage" width="64px" /></a></td>
+        <td><a href="WRL0404"><img src="icons/units/WRL0404_icon.png" title="Experimental Ultra Heavy Battle Roachbot" width="64px" /></a></td>
+    </tr>
+</table>
 
-## Aeon
-
-### Tech 3
-<a href="LAB2320" title="Zion"><img src="icons/units/LAB2320_icon.png" /></a>
-<a href="WAB0201" title="Saviour"><img src="icons/units/WAB0201_icon.png" /></a>
-
-### Experimental
-<a href="UAB0305" title="UAB0305"><img src="icons/units/UAB0305_icon.png" /></a>
-<a href="UAB8765" title="UAB8765"><img src="icons/units/UAB8765_icon.png" /></a>
-<a href="UABSSG01" title="Luminesc"><img src="icons/units/UABSSG01_icon.png" /></a>
-<a href="UABSSG02" title="Luminesc"><img src="icons/units/UABSSG02_icon.png" /></a>
-<a href="UALX401" title="Angel"><img src="icons/units/UALX401_icon.png" /></a>
-<a href="VAB2302" title="Apparitioner"><img src="icons/units/VAB2302_icon.png" /></a>
-<a href="WEL0405" title="King Kraptor"><img src="icons/units/WEL0405_icon.png" /></a>
-
-## Cybran
-
-### Tech 3
-<a href="LRB2320" title="Trigger"><img src="icons/units/LRB2320_icon.png" /></a>
-
-### Experimental
-<a href="URB0305" title="URB0305"><img src="icons/units/URB0305_icon.png" /></a>
-<a href="URB8765" title="URB8765"><img src="icons/units/URB8765_icon.png" /></a>
-<a href="URBSSG01" title="ED-X"><img src="icons/units/URBSSG01_icon.png" /></a>
-<a href="URBSSG02" title="ED-X"><img src="icons/units/URBSSG02_icon.png" /></a>
-<a href="VRB2302" title="Sky Bloom"><img src="icons/units/VRB2302_icon.png" /></a>
-<a href="WRL0404" title="Megaroach"><img src="icons/units/WRL0404_icon.png" /></a>
-
-## Seraphim
-
-### Tech 3
-<a href="LSB2320" title="Incubus"><img src="icons/units/LSB2320_icon.png" /></a>
-<a href="WSB0104" title="Dehgarwof"><img src="icons/units/WSB0104_icon.png" /></a>
-
-### Experimental
-<a href="VSB2302" title="Tuvatham"><img src="icons/units/VSB2302_icon.png" /></a>
-<a href="WSL0405" title="Echibum"><img src="icons/units/WSL0405_icon.png" /></a>
-<a href="XSB0305" title="XSB0305"><img src="icons/units/XSB0305_icon.png" /></a>
-<a href="XSB8765" title="Hala-Vishual"><img src="icons/units/XSB8765_icon.png" /></a>
-<a href="XSBSSG01" title="Thanatos"><img src="icons/units/XSBSSG01_icon.png" /></a>
-<a href="XSBSSG02" title="Thanatos"><img src="icons/units/XSBSSG02_icon.png" /></a>
-<a href="XSS0403" title="Vergra"><img src="icons/units/XSS0403_icon.png" /></a>
+### Seraphim
+<table>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="WSB0104"><img src="icons/units/WSB0104_icon.png" title="Tech 3 Engineering Station" width="64px" /></a></td>
+        <td><a href="LSB2320"><img src="icons/units/LSB2320_icon.png" title="Tech 3 Barrage Artillery" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T4.png" title="T4" /></td>
+        <td><a href="XSB8765"><img src="icons/units/XSB8765_icon.png" title="Resource Storage Facility" width="64px" /></a></td>
+        <td><a href="VSB2302"><img src="icons/units/VSB2302_icon.png" title="T4 SAM Launcher" width="64px" /></a></td>
+        <td><a href="XSBSSG01"><img src="icons/units/XSBSSG01_icon.png" title="Experimental Squareshield" width="64px" /></a></td>
+        <td><a href="XSB0305"><img src="icons/units/XSB0305_icon.png" title="Quantum Teleporter" width="64px" /></a></td>
+        <td><a href="XSBSSG02"><img src="icons/units/XSBSSG02_icon.png" title="Experimental Squareshield & Storage" width="64px" /></a></td>
+        <td><a href="WSL0405"><img src="icons/units/WSL0405_icon.png" title="Experimental Ultra Heavy Hover Tank" width="64px" /></a></td>
+        <td><a href="XSS0403"><img src="icons/units/XSS0403_icon.png" title="Experimental Medium AA Cruiser" width="64px" /></a></td>
+    </tr>
+</table>
 </brewwikimodunits>

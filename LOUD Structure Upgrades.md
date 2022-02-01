@@ -55,23 +55,35 @@
 <brewwikimodunits>
 Version 2.0 contains the following units:
 
-## UEF
+### UEF
+<table>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="UEB4304"><img src="icons/units/UEB4304_icon.png" title="Tech 3 Adv Stealth Field Generator" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 3
-<a href="UEB4304" title="Obfuscator"><img src="icons/units/UEB4304_icon.png" /></a>
+### Aeon
+<table>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="UAB4304"><img src="icons/units/UAB4304_icon.png" title="Tech 3 Adv Stealth Field Generator" width="64px" /></a></td>
+    </tr>
+</table>
 
-## Aeon
+### Cybran
+<table>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="URB4304"><img src="icons/units/URB4304_icon.png" title="Tech 3 Adv Radar & Sonar Stealth Field Generator" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 3
-<a href="UAB4304" title="Shador"><img src="icons/units/UAB4304_icon.png" /></a>
-
-## Cybran
-
-### Tech 3
-<a href="URB4304" title="BlackOut"><img src="icons/units/URB4304_icon.png" /></a>
-
-## Seraphim
-
-### Tech 3
-<a href="XSB4304" title="Ultha Sele-ioz"><img src="icons/units/XSB4304_icon.png" /></a>
+### Seraphim
+<table>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="XSB4304"><img src="icons/units/XSB4304_icon.png" title="Tech 3 Adv Stealth Field Generator" width="64px" /></a></td>
+    </tr>
+</table>
 </brewwikimodunits>

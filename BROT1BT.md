@@ -108,9 +108,9 @@ The build description for this unit is:
 * <img src="icons/time.png" title="Time" /> 00:01 ‒ <img src="icons/energy.png" title="Energy" /> 580/s ‒ <img src="icons/mass.png" title="Mass" /> 55/s — Built by <a href="UAB0201">Tech 2 Land Factory</a>
 * <img src="icons/time.png" title="Time" /> 00:00 ‒ <img src="icons/energy.png" title="Energy" /> 829/s ‒ <img src="icons/mass.png" title="Mass" /> 79/s — Built by <a href="UAB0301">Tech 3 Land Factory</a>
 * <img src="icons/time.png" title="Time" /> 00:00 ‒ <img src="icons/energy.png" title="Energy" /> 1327/s ‒ <img src="icons/mass.png" title="Mass" /> 127/s — Built by <a href="UAB0304">Tech 3 Quantum Gateway</a>
+* <img src="icons/time.png" title="Time" /> 00:00 ‒ <img src="icons/energy.png" title="Energy" /> 1493/s ‒ <img src="icons/mass.png" title="Mass" /> 143/s — Built by <a href="UAS0401">Experimental Heavy Battleship/Submarine</a>
 * <img src="icons/time.png" title="Time" /> 00:01 ‒ <img src="icons/energy.png" title="Energy" /> 415/s ‒ <img src="icons/mass.png" title="Mass" /> 40/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:05 ‒ <img src="icons/energy.png" title="Energy" /> 124/s ‒ <img src="icons/mass.png" title="Mass" /> 12/s — Built by <a href="SSA0001">Drone</a>
-* <img src="icons/time.png" title="Time" /> 00:00 ‒ <img src="icons/energy.png" title="Energy" /> 1493/s ‒ <img src="icons/mass.png" title="Mass" /> 143/s — Built by <a href="UAS0401">Experimental Heavy Battleship/Submarine</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:

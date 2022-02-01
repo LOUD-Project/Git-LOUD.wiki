@@ -105,8 +105,8 @@ It is classified as a tech 3 rapid light assault tank unit.
 * <img src="icons/time.png" title="Time" /> 00:25 ‒ <img src="icons/energy.png" title="Energy" /> 200/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="UEB0301">Tech 3 Land Factory</a>
 * <img src="icons/time.png" title="Time" /> 00:15 ‒ <img src="icons/energy.png" title="Energy" /> 320/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="UEB0304">Tech 3 Quantum Gateway</a>
 * <img src="icons/time.png" title="Time" /> 00:13 ‒ <img src="icons/energy.png" title="Energy" /> 360/s ‒ <img src="icons/mass.png" title="Mass" /> 36/s — Built by <a href="SEB2404">Experimental Drop-Pod Artillery</a>
-* <img src="icons/time.png" title="Time" /> 00:50 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
 * <img src="icons/time.png" title="Time" /> 00:15 ‒ <img src="icons/energy.png" title="Energy" /> 320/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="UEL0401">Experimental Heavy Mobile Artillery Platform</a>
+* <img src="icons/time.png" title="Time" /> 00:50 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
 * <img src="icons/time.png" title="Time" /> 02:46 ‒ <img src="icons/energy.png" title="Energy" /> 30/s ‒ <img src="icons/mass.png" title="Mass" /> 3/s — Built by <a href="SSA0001">Drone</a>
 
 ### Order capabilities

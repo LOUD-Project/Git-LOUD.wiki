@@ -55,24 +55,36 @@
 <brewwikimodunits>
 Version 1 contains the following units:
 
-## UEF
+### UEF
+<table>
+    <tr>
+        <td></td>
+        <td><a href="EEL0001"><img src="icons/units/EEL0001_icon.png" title="Armored Command Unit" width="64px" /></a></td>
+        <td><a href="EEA0002"><img src="icons/units/EEA0002_icon.png" title="Spy Satellite" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Other
-<a href="EEA0002" title="EEA0002"><img src="icons/units/EEA0002_icon.png" /></a>
-<a href="EEL0001" title="EEL0001"><img src="icons/units/EEL0001_icon.png" /></a>
+### Aeon
+<table>
+    <tr>
+        <td></td>
+        <td><a href="EAL0001"><img src="icons/units/EAL0001_icon.png" title="Armored Command Unit" width="64px" /></a></td>
+    </tr>
+</table>
 
-## Aeon
+### Cybran
+<table>
+    <tr>
+        <td></td>
+        <td><a href="ERL0001"><img src="icons/units/ERL0001_icon.png" title="Armored Command Unit" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Other
-<a href="EAL0001" title="EAL0001"><img src="icons/units/EAL0001_icon.png" /></a>
-
-## Cybran
-
-### Other
-<a href="ERL0001" title="ERL0001"><img src="icons/units/ERL0001_icon.png" /></a>
-
-## Seraphim
-
-### Other
-<a href="ESL0001" title="ESL0001"><img src="icons/units/ESL0001_icon.png" /></a>
+### Seraphim
+<table>
+    <tr>
+        <td></td>
+        <td><a href="ESL0001"><img src="icons/units/ESL0001_icon.png" title="Armored Command Unit" width="64px" /></a></td>
+    </tr>
+</table>
 </brewwikimodunits>

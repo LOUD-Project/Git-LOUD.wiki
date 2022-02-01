@@ -157,20 +157,20 @@ It has the build categories:
 <table>
     <tr>
         <td><img src="icons/T2.png" title="T2" /></td>
-        <td><a href="BRL0010"><img src="icons/units/BRL0010_icon.png" width="64px" /></a></td>
-        <td><a href="XRL0004"><img src="icons/units/XRL0004_icon.png" width="64px" /></a></td>
-        <td><a href="BRL0007"><img src="icons/units/BRL0007_icon.png" width="64px" /></a></td>
-        <td><a href="BRL0008"><img src="icons/units/BRL0008_icon.png" width="64px" /></a></td>
-        <td><a href="BRL0009"><img src="icons/units/BRL0009_icon.png" width="64px" /></a></td>
+        <td><a href="BRL0010"><img src="icons/units/BRL0010_icon.png" title="Tech 2 Crab Egg (Wagner)" width="64px" /></a></td>
+        <td><a href="XRL0004"><img src="icons/units/XRL0004_icon.png" title="Tech 2 Crab Egg (Flak)" width="64px" /></a></td>
+        <td><a href="BRL0007"><img src="icons/units/BRL0007_icon.png" title="Tech 2 Crab Egg (Scorpion)" width="64px" /></a></td>
+        <td><a href="BRL0008"><img src="icons/units/BRL0008_icon.png" title="Tech 2 Crab Egg (Deceiver)" width="64px" /></a></td>
+        <td><a href="BRL0009"><img src="icons/units/BRL0009_icon.png" title="Tech 2 Crab Egg (Firebeetle)" width="64px" /></a></td>
     </tr>
     <tr>
         <td><img src="icons/T3.png" title="T3" /></td>
-        <td><a href="XRL0002"><img src="icons/units/XRL0002_icon.png" width="64px" /></a></td>
-        <td><a href="BRL0006"><img src="icons/units/BRL0006_icon.png" width="64px" /></a></td>
-        <td><a href="XRL0003"><img src="icons/units/XRL0003_icon.png" width="64px" /></a></td>
-        <td><a href="BRLK005"><img src="icons/units/BRLK005_icon.png" width="64px" /></a></td>
-        <td><a href="XRL0005"><img src="icons/units/XRL0005_icon.png" width="64px" /></a></td>
-        <td><a href="BRL0011"><img src="icons/units/BRL0011_icon.png" width="64px" /></a></td>
+        <td><a href="XRL0002"><img src="icons/units/XRL0002_icon.png" title="Tech 3 Crab Egg (Engineer)" width="64px" /></a></td>
+        <td><a href="BRL0006"><img src="icons/units/BRL0006_icon.png" title="Tech 3 Crab Egg (Loyalist)" width="64px" /></a></td>
+        <td><a href="XRL0003"><img src="icons/units/XRL0003_icon.png" title="Tech 3 Crab Egg (Brick)" width="64px" /></a></td>
+        <td><a href="BRLK005"><img src="icons/units/BRLK005_icon.png" title="Tech 3 Crab Egg (Bouncer)" width="64px" /></a></td>
+        <td><a href="XRL0005"><img src="icons/units/XRL0005_icon.png" title="Tech 3 Crab Egg (Artillery)" width="64px" /></a></td>
+        <td><a href="BRL0011"><img src="icons/units/BRL0011_icon.png" title="Tech 3 Crab Egg (Hailfire)" width="64px" /></a></td>
     </tr>
 </table>
 

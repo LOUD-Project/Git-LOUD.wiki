@@ -55,55 +55,75 @@
 <brewwikimodunits>
 Version 0.5 contains the following units:
 
-## UEF
+### UEF
+<table>
+    <tr>
+        <td><img src="icons/T1.png" title="T1" /></td>
+        <td><a href="SEB9101"><img src="icons/units/SEB9101_icon.png" title="Tech 1 Research Center" width="64px" /></a></td>
+        <td><a href="SEB1101"><img src="icons/units/SEB1101_icon.png" title="Tech 1 Wind Generator" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T2.png" title="T2" /></td>
+        <td><a href="SEB9201"><img src="icons/units/SEB9201_icon.png" title="Tech 2 Research Center" width="64px" /></a></td>
+        <td><a href="SEB1201"><img src="icons/units/SEB1201_icon.png" title="Tech 2 Power Generator" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="SEB9301"><img src="icons/units/SEB9301_icon.png" title="Tech 3 Research Center" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 1
-<a href="SEB1101" title="Turbine"><img src="icons/units/SEB1101_icon.png" /></a>
-<a href="SEB9101" title="Tyson Campus"><img src="icons/units/SEB9101_icon.png" /></a>
+### Aeon
+<table>
+    <tr>
+        <td><img src="icons/T1.png" title="T1" /></td>
+        <td><a href="SAB9101"><img src="icons/units/SAB9101_icon.png" title="Tech 1 Research Center" width="64px" /></a></td>
+        <td><a href="SAB1101"><img src="icons/units/SAB1101_icon.png" title="Tech 1 Wind Generator" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T2.png" title="T2" /></td>
+        <td><a href="SAB9201"><img src="icons/units/SAB9201_icon.png" title="Tech 2 Research Center" width="64px" /></a></td>
+        <td><a href="SAB1201"><img src="icons/units/SAB1201_icon.png" title="Tech 2 Power Generator" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="SAB9301"><img src="icons/units/SAB9301_icon.png" title="Tech 3 Research Center" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 2
-<a href="SEB1201" title="EG–100 Fusion Reactor"><img src="icons/units/SEB1201_icon.png" /></a>
-<a href="SEB9201" title="Sagan Campus"><img src="icons/units/SEB9201_icon.png" /></a>
+### Cybran
+<table>
+    <tr>
+        <td><img src="icons/T1.png" title="T1" /></td>
+        <td><a href="SRB9101"><img src="icons/units/SRB9101_icon.png" title="Tech 1 Research Center" width="64px" /></a></td>
+        <td><a href="SRB1101"><img src="icons/units/SRB1101_icon.png" title="Tech 1 Wind Generator" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T2.png" title="T2" /></td>
+        <td><a href="SRB9201"><img src="icons/units/SRB9201_icon.png" title="Tech 2 Research Center" width="64px" /></a></td>
+        <td><a href="SRB1201"><img src="icons/units/SRB1201_icon.png" title="Tech 2 Power Generator" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="SRB9301"><img src="icons/units/SRB9301_icon.png" title="Tech 3 Research Center" width="64px" /></a></td>
+    </tr>
+</table>
 
-### Tech 3
-<a href="SEB9301" title="Hawking Campus"><img src="icons/units/SEB9301_icon.png" /></a>
-
-## Aeon
-
-### Tech 1
-<a href="SAB1101" title="Lamp"><img src="icons/units/SAB1101_icon.png" /></a>
-<a href="SAB9101" title="Insight"><img src="icons/units/SAB9101_icon.png" /></a>
-
-### Tech 2
-<a href="SAB1201" title="SAB1201"><img src="icons/units/SAB1201_icon.png" /></a>
-<a href="SAB9201" title="Guidance"><img src="icons/units/SAB9201_icon.png" /></a>
-
-### Tech 3
-<a href="SAB9301" title="Enlightenment"><img src="icons/units/SAB9301_icon.png" /></a>
-
-## Cybran
-
-### Tech 1
-<a href="SRB1101" title="W.A.T"><img src="icons/units/SRB1101_icon.png" /></a>
-<a href="SRB9101" title="Einstein Facility"><img src="icons/units/SRB9101_icon.png" /></a>
-
-### Tech 2
-<a href="SRB1201" title="SRB1201"><img src="icons/units/SRB1201_icon.png" /></a>
-<a href="SRB9201" title="Schrodinger Facility"><img src="icons/units/SRB9201_icon.png" /></a>
-
-### Tech 3
-<a href="SRB9301" title="Heisenberg Facility"><img src="icons/units/SRB9301_icon.png" /></a>
-
-## Seraphim
-
-### Tech 1
-<a href="SSB1101" title="Uyalai"><img src="icons/units/SSB1101_icon.png" /></a>
-<a href="SSB9101" title="Iyathlabistle"><img src="icons/units/SSB9101_icon.png" /></a>
-
-### Tech 2
-<a href="SSB1201" title="Uya-iya"><img src="icons/units/SSB1201_icon.png" /></a>
-<a href="SSB9201" title="Iyathlab"><img src="icons/units/SSB9201_icon.png" /></a>
-
-### Tech 3
-<a href="SSB9301" title="Iyathluub"><img src="icons/units/SSB9301_icon.png" /></a>
+### Seraphim
+<table>
+    <tr>
+        <td><img src="icons/T1.png" title="T1" /></td>
+        <td><a href="SSB9101"><img src="icons/units/SSB9101_icon.png" title="Tech 1 Research Center" width="64px" /></a></td>
+        <td><a href="SSB1101"><img src="icons/units/SSB1101_icon.png" title="Tech 1 Wind Generator" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T2.png" title="T2" /></td>
+        <td><a href="SSB9201"><img src="icons/units/SSB9201_icon.png" title="Tech 2 Research Center" width="64px" /></a></td>
+        <td><a href="SSB1201"><img src="icons/units/SSB1201_icon.png" title="Tech 2 Power Generator" width="64px" /></a></td>
+    </tr>
+    <tr>
+        <td><img src="icons/T3.png" title="T3" /></td>
+        <td><a href="SSB9301"><img src="icons/units/SSB9301_icon.png" title="Tech 3 Research Center" width="64px" /></a></td>
+    </tr>
+</table>
 </brewwikimodunits>
