@@ -69,7 +69,7 @@ Tech 3 Crab Egg (Bouncer)
     </tbody>
 </table>
 
-This unamed unit is a Cybran structure unit included in *BlackOps Unleashed Units for LOUD*.
+This unnamed unit is a Cybran structure unit included in *BlackOps Unleashed Units for LOUD*.
 It is classified as a tech 3 crab egg (bouncer) unit.
 This unit has no categories to define common builders, however the build description for it is:
 
