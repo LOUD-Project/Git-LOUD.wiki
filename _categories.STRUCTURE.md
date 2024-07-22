@@ -1,4 +1,4 @@
-Units with the <code>STRUCTURE</code> category.
+437 units have the <code>STRUCTURE</code> category.
 <table>
     <tr>
         <td><a href="BRMT1EXPD"><img src="icons/units/BRMT1EXPD_icon.png" width="21px" /></a></td>
@@ -46,7 +46,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="BRPT1PD"><img src="icons/units/BRPT1PD_icon.png" width="21px" /></a></td>
         <td><code>brpt1pd</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPT1PD">Hethula-Uttaus: Tech 1 Heavy Point Defense</a></td>
+        <td><a href="BRPT1PD">Hethula-Uttaus: Tech 1 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="SAB1101"><img src="icons/units/SAB1101_icon.png" width="21px" /></a></td>
@@ -322,7 +322,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="UEB3101"><img src="icons/units/UEB3101_icon.png" width="21px" /></a></td>
         <td><code>ueb3101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB3101">Tech 1 Radar System</a></td>
+        <td><a href="UEB3101">SA2 - 2000: Tech 1 Radar System</a></td>
     </tr>
     <tr>
         <td><a href="UEB3102"><img src="icons/units/UEB3102_icon.png" width="21px" /></a></td>
@@ -334,7 +334,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="UEB5101"><img src="icons/units/UEB5101_icon.png" width="21px" /></a></td>
         <td><code>ueb5101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB5101">Calcicrete: Tech 1 Wall Section</a></td>
+        <td><a href="UEB5101">Tech 1 Wall Section</a></td>
     </tr>
     <tr>
         <td><a href="URB0101"><img src="icons/units/URB0101_icon.png" width="21px" /></a></td>
@@ -502,7 +502,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="XSB5101"><img src="icons/units/XSB5101_icon.png" width="21px" /></a></td>
         <td><code>xsb5101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB5101">Haas: Tech 1 Wall Section</a></td>
+        <td><a href="XSB5101">Tech 1 Wall Section</a></td>
     </tr>
     <tr>
         <td><a href="BAB1202"><img src="icons/units/BAB1202_icon.png" width="21px" /></a></td>
@@ -652,7 +652,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="SAB5210"><img src="icons/units/SAB5210_icon.png" width="21px" /></a></td>
         <td><code>sab5210</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAB5210">Tech 2 Medium Wall Segment</a></td>
+        <td><a href="SAB5210">Tech 2 Quad Medium Wall Segment</a></td>
     </tr>
     <tr>
         <td><a href="SAB9201"><img src="icons/units/SAB9201_icon.png" width="21px" /></a></td>
@@ -682,7 +682,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="SEB5210"><img src="icons/units/SEB5210_icon.png" width="21px" /></a></td>
         <td><code>seb5210</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEB5210">General Destruction Impasse: Tech 2 Medium Wall Segment</a></td>
+        <td><a href="SEB5210">Tech 2 Quad Medium Wall Segment</a></td>
     </tr>
     <tr>
         <td><a href="SEB9201"><img src="icons/units/SEB9201_icon.png" width="21px" /></a></td>
@@ -706,7 +706,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="SRB5210"><img src="icons/units/SRB5210_icon.png" width="21px" /></a></td>
         <td><code>srb5210</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SRB5210">Bulkhead: Tech 2 Medium Wall Segment</a></td>
+        <td><a href="SRB5210">Tech 2 Quad Medium Wall Segment</a></td>
     </tr>
     <tr>
         <td><a href="SRB9201"><img src="icons/units/SRB9201_icon.png" width="21px" /></a></td>
@@ -730,7 +730,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="SSB5210"><img src="icons/units/SSB5210_icon.png" width="21px" /></a></td>
         <td><code>ssb5210</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSB5210">Haas-haas: Tech 2 Medium Wall Segment</a></td>
+        <td><a href="SSB5210">Tech 2 Quad Medium Wall Segment</a></td>
     </tr>
     <tr>
         <td><a href="SSB9201"><img src="icons/units/SSB9201_icon.png" width="21px" /></a></td>
@@ -1000,7 +1000,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="UEM0006"><img src="icons/units/UEM0006_icon.png" width="21px" /></a></td>
         <td><code>uem0006</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEM0006">Calcicrete 2.0: Tech 2 Wall Section</a></td>
+        <td><a href="UEM0006">Tech 2 Wall Section</a></td>
     </tr>
     <tr>
         <td><a href="UES0206"><img src="icons/units/UES0206_icon.png" width="21px" /></a></td>
@@ -1312,7 +1312,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="XSM0001"><img src="icons/units/XSM0001_icon.png" width="21px" /></a></td>
         <td><code>xsm0001</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSM0001">Sele-haas: Tech 2 Wall Section</a></td>
+        <td><a href="XSM0001">Tech 2 Wall Section</a></td>
     </tr>
     <tr>
         <td><a href="BAB1106"><img src="icons/units/BAB1106_icon.png" width="21px" /></a></td>
@@ -1549,6 +1549,12 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="SAB3301">Heimdallr: Tech 3 Omni Sensor Array</a></td>
     </tr>
     <tr>
+        <td><a href="SAB4401"><img src="icons/units/SAB4401_icon.png" width="21px" /></a></td>
+        <td><code>sab4401</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SAB4401">Pillar of Prominence: Tech 3 Heavy Shield Generator</a></td>
+    </tr>
+    <tr>
         <td><a href="SAB5301"><img src="icons/units/SAB5301_icon.png" width="21px" /></a></td>
         <td><code>sab5301</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
@@ -1600,7 +1606,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="SEB4303"><img src="icons/units/SEB4303_icon.png" width="21px" /></a></td>
         <td><code>seb4303</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEB4303">Recoil: Tech 3 Artillery Defense Grid</a></td>
+        <td><a href="SEB4303">Recoil: Tech 3 Artillery Defense Shield</a></td>
     </tr>
     <tr>
         <td><a href="SEB5310"><img src="icons/units/SEB5310_icon.png" width="21px" /></a></td>
@@ -1655,6 +1661,12 @@ Units with the <code>STRUCTURE</code> category.
         <td><code>srb3301</code></td>
         <td><a href="BrewLAN Bletchley Park"><img src="icons/mods/brewlan-bletchley-park.png" width="21px" /></a></td>
         <td><a href="SRB3301">Qain: Tech 3 Omni Sensor Array</a></td>
+    </tr>
+    <tr>
+        <td><a href="SRB4401"><img src="icons/units/SRB4401_icon.png" width="21px" /></a></td>
+        <td><code>srb4401</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SRB4401">Iron Curtain: Tech 3 Heavy Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="SRB5310"><img src="icons/units/SRB5310_icon.png" width="21px" /></a></td>
@@ -1822,7 +1834,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="UAB3104"><img src="icons/units/UAB3104_icon.png" width="21px" /></a></td>
         <td><code>uab3104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB3104">Oculus: Tech 3 Omni Sensor Array</a></td>
+        <td><a href="UAB3104">Tech 3 Omni Sensor Array</a></td>
     </tr>
     <tr>
         <td><a href="UAB3105"><img src="icons/units/UAB3105_icon.png" width="21px" /></a></td>
@@ -1954,7 +1966,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="UEB3104"><img src="icons/units/UEB3104_icon.png" width="21px" /></a></td>
         <td><code>ueb3104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB3104">Tech 3 Omni Sensor Array</a></td>
+        <td><a href="UEB3104">SA2 - 2000: Tech 3 Omni Sensor Array</a></td>
     </tr>
     <tr>
         <td><a href="UEB3105"><img src="icons/units/UEB3105_icon.png" width="21px" /></a></td>
@@ -2365,12 +2377,6 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="SAB0401">Independence Engine: Experimental Air Factory</a></td>
     </tr>
     <tr>
-        <td><a href="SAB4401"><img src="icons/units/SAB4401_icon.png" width="21px" /></a></td>
-        <td><code>sab4401</code></td>
-        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAB4401">Pillar of Prominence: Experimental Shield Generator</a></td>
-    </tr>
-    <tr>
         <td><a href="SEB0401"><img src="icons/units/SEB0401_icon.png" width="21px" /></a></td>
         <td><code>seb0401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
@@ -2410,7 +2416,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="SEB4401"><img src="icons/units/SEB4401_icon.png" width="21px" /></a></td>
         <td><code>seb4401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEB4401">BFS - Nullifier: Experimental Shield Generator</a></td>
+        <td><a href="SEB4401">BFS - Nullifier: Heavy Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="SRB0401"><img src="icons/units/SRB0401_icon.png" width="21px" /></a></td>
@@ -2429,12 +2435,6 @@ Units with the <code>STRUCTURE</code> category.
         <td><code>srb2402</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
         <td><a href="SRB2402">Neolith: Experimental Point Defence</a></td>
-    </tr>
-    <tr>
-        <td><a href="SRB4401"><img src="icons/units/SRB4401_icon.png" width="21px" /></a></td>
-        <td><code>srb4401</code></td>
-        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SRB4401">Iron Curtain: Experimental Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="SRB4402"><img src="icons/units/SRB4402_icon.png" width="21px" /></a></td>
@@ -2464,7 +2464,7 @@ Units with the <code>STRUCTURE</code> category.
         <td><a href="SSB4401"><img src="icons/units/SSB4401_icon.png" width="21px" /></a></td>
         <td><code>ssb4401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSB4401">Iaathan: Experimental Shield Generator</a></td>
+        <td><a href="SSB4401">Iaathan: Heavy Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="SSB5401"><img src="icons/units/SSB5401_icon.png" width="21px" /></a></td>

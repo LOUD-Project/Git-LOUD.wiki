@@ -50,9 +50,25 @@
 <brewwikileadtext>
 
 ***Research & Daiquiris - LOUD Edition*** is a mod by Balthazar. Its mod menu description is:
-<blockquote>Separates the hardware and software for tech levels, and adds research for unlocking tech tevels and units.</blockquote>
+<blockquote>!!! Not LOUD AI compatible. Only for PvP games. !!!
+Separates the hardware and software for tech levels, and adds research for unlocking tech levels and units.</blockquote>
+
+<brewwikitoc>
+
+<details>
+<summary>Contents</summary>
+
+1. – <a href="#units">Units</a>
+    * – <a href="#uef">UEF</a>
+    * – <a href="#aeon">Aeon</a>
+    * – <a href="#cybran">Cybran</a>
+    * – <a href="#seraphim">Seraphim</a>
+</details>
+</brewwikitoc>
 </brewwikileadtext>
 <brewwikimodunits>
+
+## Units
 Version 0.5 contains the following units:
 
 ### UEF
@@ -127,3 +143,6 @@ Version 0.5 contains the following units:
     </tr>
 </table>
 </brewwikimodunits>
+
+<brewwikimergeunits>
+</brewwikimergeunits>

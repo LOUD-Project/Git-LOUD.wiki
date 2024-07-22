@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Version:</strong></td>
-            <td>4.0</td>
+            <td>6.3</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
@@ -51,9 +51,24 @@
 
 ***4th Dimension Units for LOUD*** is a mod by Resin_Smoker. Its mod menu description is:
 <blockquote>Selected 4th Dimension units for The LOUD Project</blockquote>
+
+<brewwikitoc>
+
+<details>
+<summary>Contents</summary>
+
+1. – <a href="#units">Units</a>
+    * – <a href="#uef">UEF</a>
+    * – <a href="#aeon">Aeon</a>
+    * – <a href="#cybran">Cybran</a>
+    * – <a href="#seraphim">Seraphim</a>
+</details>
+</brewwikitoc>
 </brewwikileadtext>
 <brewwikimodunits>
-Version 4.0 contains the following units:
+
+## Units
+Version 6.3 contains the following units:
 
 ### UEF
 <table>
@@ -73,7 +88,7 @@ Version 4.0 contains the following units:
     </tr>
     <tr>
         <td><img src="icons/T4.png" title="T4" /></td>
-        <td><a href="UEL0402"><img src="icons/units/UEL0402_icon.png" title="Experimental Light Assault Mech" width="64px" /></a></td>
+        <td><a href="UEL0402"><img src="icons/units/UEL0402_icon.png" title="Experimental Light Assault Mech (Assault)" width="64px" /></a></td>
     </tr>
 </table>
 
@@ -95,7 +110,7 @@ Version 4.0 contains the following units:
     </tr>
     <tr>
         <td><img src="icons/T4.png" title="T4" /></td>
-        <td><a href="UAL0402"><img src="icons/units/UAL0402_icon.png" title="Experimental Medium Assault Bot" width="64px" /></a></td>
+        <td><a href="UAL0402"><img src="icons/units/UAL0402_icon.png" title="Experimental Medium Assault Bot (Assault)" width="64px" /></a></td>
     </tr>
 </table>
 
@@ -116,3 +131,6 @@ Version 4.0 contains the following units:
     </tr>
 </table>
 </brewwikimodunits>
+
+<brewwikimergeunits>
+</brewwikimergeunits>

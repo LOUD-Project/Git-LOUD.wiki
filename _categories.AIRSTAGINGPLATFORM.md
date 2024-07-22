@@ -1,4 +1,4 @@
-Units with the <code>AIRSTAGINGPLATFORM</code> category.
+17 units have the <code>AIRSTAGINGPLATFORM</code> category.
 <table>
     <tr>
         <td><a href="SAB5104"><img src="icons/units/SAB5104_icon.png" width="21px" /></a></td>
@@ -82,19 +82,19 @@ Units with the <code>AIRSTAGINGPLATFORM</code> category.
         <td><a href="UAA0310"><img src="icons/units/UAA0310_icon.png" width="21px" /></a></td>
         <td><code>uaa0310</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAA0310">CZAR: Experimental Aircraft Carrier</a></td>
+        <td><a href="UAA0310">CZAR: Experimental Aircraft Carrier (Direct Strike)</a></td>
     </tr>
     <tr>
         <td><a href="UEL0401"><img src="icons/units/UEL0401_icon.png" width="21px" /></a></td>
         <td><code>uel0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0401">Fatboy: Experimental Heavy Mobile Artillery Platform</a></td>
+        <td><a href="UEL0401">Fatboy: Experimental Heavy Mobile Artillery Platform (Support)</a></td>
     </tr>
     <tr>
         <td><a href="UES0401"><img src="icons/units/UES0401_icon.png" width="21px" /></a></td>
         <td><code>ues0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0401">Atlantis: Experimental Aircraft Carrier</a></td>
+        <td><a href="UES0401">Atlantis: Experimental Aircraft Carrier (Support)</a></td>
     </tr>
     <tr>
         <td><a href="BEB0001"><img src="icons/units/BEB0001_icon.png" width="21px" /></a></td>

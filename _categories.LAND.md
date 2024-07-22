@@ -1,4 +1,4 @@
-Units with the <code>LAND</code> category.
+253 units have the <code>LAND</code> category.
 <table>
     <tr>
         <td><a href="BAL0110"><img src="icons/units/BAL0110_icon.png" width="21px" /></a></td>
@@ -52,7 +52,7 @@ Units with the <code>LAND</code> category.
         <td><a href="BRPT1HT"><img src="icons/units/BRPT1HT_icon.png" width="21px" /></a></td>
         <td><code>brpt1ht</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPT1HT">Yenshavoh: Tech 1 Medium Hovertank</a></td>
+        <td><a href="BRPT1HT">Yenshavoh: Tech 1 Light Hovertank</a></td>
     </tr>
     <tr>
         <td><a href="BSL0106"><img src="icons/units/BSL0106_icon.png" width="21px" /></a></td>
@@ -667,12 +667,6 @@ Units with the <code>LAND</code> category.
         <td><a href="BRMT3LZT">Trilobyte: Tech 3 Amphib. AA/Support Tank</a></td>
     </tr>
     <tr>
-        <td><a href="BRMT3ML"><img src="icons/units/BRMT3ML_icon.png" width="21px" /></a></td>
-        <td><code>brmt3ml</code></td>
-        <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRMT3ML">Pavestone: Tech 3 Mobile Rocket Battery</a></td>
-    </tr>
-    <tr>
         <td><a href="BRNT3ABB"><img src="icons/units/BRNT3ABB_icon.png" width="21px" /></a></td>
         <td><code>brnt3abb</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
@@ -839,6 +833,12 @@ Units with the <code>LAND</code> category.
         <td><code>sel0324</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
         <td><a href="SEL0324">NG3 Longbow: Tech 3 Mobile Anti-Air Defense</a></td>
+    </tr>
+    <tr>
+        <td><a href="SRL0310"><img src="icons/units/unidentified_icon.png" width="21px" /></a></td>
+        <td><code>srl0310</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SRL0310">Othismash: Tech 3 Mobile EMP Missile Launcher</a></td>
     </tr>
     <tr>
         <td><a href="SRL0311"><img src="icons/units/SRL0311_icon.png" width="21px" /></a></td>
@@ -1066,7 +1066,7 @@ Units with the <code>LAND</code> category.
         <td><a href="WRL0301"><img src="icons/units/WRL0301_icon.png" width="21px" /></a></td>
         <td><code>wrl0301</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WRL0301">SeaLion: Tech 3 Heavy Amphibious Stealth Tank</a></td>
+        <td><a href="WRL0301">SeaLion: Tech 3 Amphibious Stealth Tank</a></td>
     </tr>
     <tr>
         <td><a href="WRL0305"><img src="icons/units/WRL0305_icon.png" width="21px" /></a></td>
@@ -1186,127 +1186,109 @@ Units with the <code>LAND</code> category.
         <td><a href="BAL0401"><img src="icons/units/BAL0401_icon.png" width="21px" /></a></td>
         <td><code>bal0401</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BAL0401">Inquisitor: Experimental Heavy Siege Bot</a></td>
+        <td><a href="BAL0401">Inquisitor: Experimental Heavy Siege Bot (Siege)</a></td>
     </tr>
     <tr>
         <td><a href="BAL0402"><img src="icons/units/BAL0402_icon.png" width="21px" /></a></td>
         <td><code>bal0402</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BAL0402">Genesis: Experimental Medium Assault Hover-Tank</a></td>
+        <td><a href="BAL0402">Genesis: Experimental Medium Assault Hover-Tank (Siege)</a></td>
     </tr>
     <tr>
         <td><a href="BAL0403"><img src="icons/units/BAL0403_icon.png" width="21px" /></a></td>
         <td><code>bal0403</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BAL0403">Interrogater: Experimental Medium Sniper Bot</a></td>
+        <td><a href="BAL0403">Interrogater: Experimental Medium Sniper Bot (Sniper)</a></td>
     </tr>
     <tr>
         <td><a href="BEL0402"><img src="icons/units/BEL0402_icon.png" width="21px" /></a></td>
         <td><code>bel0402</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BEL0402">Goliath: Ultra Heavy Assault Bot</a></td>
+        <td><a href="BEL0402">Goliath: Ultra Heavy Assault Bot (Brawler)</a></td>
     </tr>
     <tr>
         <td><a href="BRL0401"><img src="icons/units/BRL0401_icon.png" width="21px" /></a></td>
         <td><code>brl0401</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRL0401">Basilisk: Regenerative Ultra Heavy Siege Mech</a></td>
+        <td><a href="BRL0401">Basilisk: Regenerative Ultra Heavy Siege Mech (Brawler/Siege)</a></td>
     </tr>
     <tr>
         <td><a href="BRMT3AVA"><img src="icons/units/BRMT3AVA_icon.png" width="21px" /></a></td>
         <td><code>brmt3ava</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRMT3AVA">Avalanche: Experimental Ultra Heavy Assault Beetlebot</a></td>
-    </tr>
-    <tr>
-        <td><a href="BRMT3MCM"><img src="icons/units/BRMT3MCM_icon.png" width="21px" /></a></td>
-        <td><code>brmt3mcm</code></td>
-        <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRMT3MCM">MadCat: Experimental Medium Assault Mech</a></td>
+        <td><a href="BRMT3AVA">Avalanche Mk.2: Experimental Ultra Heavy Assault Beetlebot (Assault/Siege)</a></td>
     </tr>
     <tr>
         <td><a href="BRMT3MCM2"><img src="icons/units/BRMT3MCM2_icon.png" width="21px" /></a></td>
         <td><code>brmt3mcm2</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRMT3MCM2">MadBolo: Experimental Heavy Assault Mech</a></td>
+        <td><a href="BRMT3MCM2">MadBolo: Experimental Heavy Assault Mech (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BRMT3VUL"><img src="icons/units/BRMT3VUL_icon.png" width="21px" /></a></td>
         <td><code>brmt3vul</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRMT3VUL">Vulture: Experimental Light Battle Mech</a></td>
+        <td><a href="BRMT3VUL">Vulture: Experimental Light Battle Mech (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BRNT3BLASP"><img src="icons/units/BRNT3BLASP_icon.png" width="21px" /></a></td>
         <td><code>brnt3blasp</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRNT3BLASP">Blood Asp: Experimental Medium Assault Mech</a></td>
-    </tr>
-    <tr>
-        <td><a href="BRNT3OW"><img src="icons/units/BRNT3OW_icon.png" width="21px" /></a></td>
-        <td><code>brnt3ow</code></td>
-        <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRNT3OW">Owens: Experimental Light Support Mech</a></td>
+        <td><a href="BRNT3BLASP">Blood Asp: Experimental Medium Assault Mech (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BRNT3SHBM"><img src="icons/units/BRNT3SHBM_icon.png" width="21px" /></a></td>
         <td><code>brnt3shbm</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRNT3SHBM">Mayhem: Experimental Heavy Battle Mech</a></td>
-    </tr>
-    <tr>
-        <td><a href="BROT3HAM"><img src="icons/units/BROT3HAM_icon.png" width="21px" /></a></td>
-        <td><code>brot3ham</code></td>
-        <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BROT3HAM">Ezriel: Experimental Light Battle Mech</a></td>
+        <td><a href="BRNT3SHBM">Mayhem: Experimental Heavy Battle Mech (Brawler)</a></td>
     </tr>
     <tr>
         <td><a href="BROT3NCM"><img src="icons/units/BROT3NCM_icon.png" width="21px" /></a></td>
         <td><code>brot3ncm</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BROT3NCM">Eliash: Experimental Heavy Assault Mech</a></td>
+        <td><a href="BROT3NCM">Eliash: Experimental Heavy Assault Mech (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BROT3SHBM"><img src="icons/units/BROT3SHBM_icon.png" width="21px" /></a></td>
         <td><code>brot3shbm</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BROT3SHBM">Elias: Experimental Medium Assault Mech</a></td>
+        <td><a href="BROT3SHBM">Elias: Experimental Medium Assault Mech (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BRPEXBOT"><img src="icons/units/BRPEXBOT_icon.png" width="21px" /></a></td>
         <td><code>brpexbot</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPEXBOT">Yenah-lao: Experimental Medium Assault Bot</a></td>
+        <td><a href="BRPEXBOT">Yenah-lao: Experimental Medium Assault Bot (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BRPEXBTBOT"><img src="icons/units/BRPEXBTBOT_icon.png" width="21px" /></a></td>
         <td><code>brpexbtbot</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPEXBTBOT">Tha-Yath: Experimental Light AA Support Mech</a></td>
+        <td><a href="BRPEXBTBOT">Tha-Yath: Experimental Light AA Support Mech (Assault/Support)</a></td>
     </tr>
     <tr>
         <td><a href="BRPEXHVBOT"><img src="icons/units/BRPEXHVBOT_icon.png" width="21px" /></a></td>
         <td><code>brpexhvbot</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPEXHVBOT">Athusil: Experimental Medium Assault-Support Bot</a></td>
+        <td><a href="BRPEXHVBOT">Athusil: Experimental Medium Assault-Support Bot (Assault/Support)</a></td>
     </tr>
     <tr>
         <td><a href="BRPEXSHBM"><img src="icons/units/BRPEXSHBM_icon.png" width="21px" /></a></td>
         <td><code>brpexshbm</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPEXSHBM">Thaez-Atha: Experimental Ultra Heavy Artillery Support Bot</a></td>
+        <td><a href="BRPEXSHBM">Thaez-Atha: Experimental Ultra Heavy Artillery Support Bot (Artillery)</a></td>
     </tr>
     <tr>
         <td><a href="BRPEXTANK"><img src="icons/units/BRPEXTANK_icon.png" width="21px" /></a></td>
         <td><code>brpextank</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPEXTANK">Yath-Us: Experimental Light Assault Tank</a></td>
+        <td><a href="BRPEXTANK">Yath-Us: Experimental Light Assault Tank (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BSL0401"><img src="icons/units/BSL0401_icon.png" width="21px" /></a></td>
         <td><code>bsl0401</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BSL0401">Yenzotha: Experimental Heavy Hover Tank</a></td>
+        <td><a href="BSL0401">Yenzotha: Experimental Heavy Hover Tank (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BSL0403"><img src="icons/units/BSL0403_icon.png" width="21px" /></a></td>
@@ -1324,13 +1306,13 @@ Units with the <code>LAND</code> category.
         <td><a href="BSL0406"><img src="icons/units/BSL0406_icon.png" width="21px" /></a></td>
         <td><code>bsl0406</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BSL0406">Seth Ilhaas: Experimental Light Protector Bot</a></td>
+        <td><a href="BSL0406">Seth Ilhaas: Experimental Light Protector Bot (Support)</a></td>
     </tr>
     <tr>
         <td><a href="SAL0401"><img src="icons/units/SAL0401_icon.png" width="21px" /></a></td>
         <td><code>sal0401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAL0401">Absolution: Experimental Siege Tank</a></td>
+        <td><a href="SAL0401">Absolution: Experimental Siege Tank (Artillery)</a></td>
     </tr>
     <tr>
         <td><a href="SEB3404"><img src="icons/units/SEB3404_icon.png" width="21px" /></a></td>
@@ -1348,37 +1330,37 @@ Units with the <code>LAND</code> category.
         <td><a href="SRL0401"><img src="icons/units/SRL0401_icon.png" width="21px" /></a></td>
         <td><code>srl0401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SRL0401">Abyss Crawler: Experimental Transport</a></td>
+        <td><a href="SRL0401">Abyss Crawler: Experimental Transport (Transport)</a></td>
     </tr>
     <tr>
         <td><a href="SSL0403"><img src="icons/units/SSL0403_icon.png" width="21px" /></a></td>
         <td><code>ssl0403</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSL0403">Iyadesu: Experimental Reconstruction Engineer</a></td>
+        <td><a href="SSL0403">Iyadesu: Experimental Reconstruction Engineer (Technology Reclaimer)</a></td>
     </tr>
     <tr>
         <td><a href="SSL0404"><img src="icons/units/SSL0404_icon.png" width="21px" /></a></td>
         <td><code>ssl0404</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSL0404">Sisha-Ah: Experimental Sniper Bot</a></td>
+        <td><a href="SSL0404">Sisha-Ah: Experimental Sniper Bot (Sniper)</a></td>
     </tr>
     <tr>
         <td><a href="SSL0405"><img src="icons/units/SSL0405_icon.png" width="21px" /></a></td>
         <td><code>ssl0405</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSL0405">Suedath-Zmara: Experimental Heavy Arthrobot</a></td>
+        <td><a href="SSL0405">Suedath-Zmara: Experimental Heavy Arthrobot (Melee)</a></td>
     </tr>
     <tr>
         <td><a href="UAL0401"><img src="icons/units/UAL0401_icon.png" width="21px" /></a></td>
         <td><code>ual0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0401">Galactic Colossus: Experimental Heavy Assault Bot</a></td>
+        <td><a href="UAL0401">Galactic Colossus: Experimental Heavy Assault Bot (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="UAL0402"><img src="icons/units/UAL0402_icon.png" width="21px" /></a></td>
         <td><code>ual0402</code></td>
         <td><a href="4th Dimension Units for LOUD"><img src="icons/mods/4th-dimension-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="UAL0402">Overlord: Experimental Medium Assault Bot</a></td>
+        <td><a href="UAL0402">Overlord: Experimental Medium Assault Bot (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="UALX401"><img src="icons/units/UALX401_icon.png" width="21px" /></a></td>
@@ -1390,13 +1372,13 @@ Units with the <code>LAND</code> category.
         <td><a href="UEL0401"><img src="icons/units/UEL0401_icon.png" width="21px" /></a></td>
         <td><code>uel0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0401">Fatboy: Experimental Heavy Mobile Artillery Platform</a></td>
+        <td><a href="UEL0401">Fatboy: Experimental Heavy Mobile Artillery Platform (Support)</a></td>
     </tr>
     <tr>
         <td><a href="UEL0402"><img src="icons/units/UEL0402_icon.png" width="21px" /></a></td>
         <td><code>uel0402</code></td>
         <td><a href="4th Dimension Units for LOUD"><img src="icons/mods/4th-dimension-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="UEL0402">Rampage: Experimental Light Assault Mech</a></td>
+        <td><a href="UEL0402">Rampage: Experimental Light Assault Mech (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="URL0401"><img src="icons/units/URL0401_icon.png" width="21px" /></a></td>
@@ -1408,79 +1390,73 @@ Units with the <code>LAND</code> category.
         <td><a href="URL0402"><img src="icons/units/URL0402_icon.png" width="21px" /></a></td>
         <td><code>url0402</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0402">Monkeylord: Experimental Medium Spiderbot</a></td>
+        <td><a href="URL0402">Monkeylord: Experimental Medium Spiderbot (Raider)</a></td>
     </tr>
     <tr>
         <td><a href="WAL0401"><img src="icons/units/WAL0401_icon.png" width="21px" /></a></td>
         <td><code>wal0401</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WAL0401">Universal Colossus: Experimental Heavy Assault Bot</a></td>
+        <td><a href="WAL0401">Universal Colossus: Experimental Heavy Assault Bot (Brawler)</a></td>
     </tr>
     <tr>
         <td><a href="WAL4404"><img src="icons/units/WAL4404_icon.png" width="21px" /></a></td>
         <td><code>wal4404</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WAL4404">Maruda: Experimental Light Assault Bot</a></td>
+        <td><a href="WAL4404">Maruda: Experimental Light Assault Bot (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="WEL0401"><img src="icons/units/WEL0401_icon.png" width="21px" /></a></td>
         <td><code>wel0401</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WEL0401">Wyvern: Experimental Assault Artillery Platform</a></td>
+        <td><a href="WEL0401">Wyvern: Experimental Assault Artillery Platform (Artillery)</a></td>
     </tr>
     <tr>
         <td><a href="WEL0405"><img src="icons/units/WEL0405_icon.png" width="21px" /></a></td>
         <td><code>wel0405</code></td>
         <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
-        <td><a href="WEL0405">King Kraptor: Experimental Ultra Heavy Assault Bot</a></td>
+        <td><a href="WEL0405">King Kraptor: Experimental Ultra Heavy Assault Bot (Brawler)</a></td>
     </tr>
     <tr>
         <td><a href="WEL0416"><img src="icons/units/WEL0416_icon.png" width="21px" /></a></td>
         <td><code>wel0416</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WEL0416">Dragonite: Experimental Regenerative Ultra Heavy Assault Mech</a></td>
+        <td><a href="WEL0416">Dragonite: Experimental Regenerative Ultra Heavy Assault Mech (Brawler)</a></td>
     </tr>
     <tr>
         <td><a href="WEL4404"><img src="icons/units/WEL4404_icon.png" width="21px" /></a></td>
         <td><code>wel4404</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WEL4404">Star Adder: Experimental Medium Assault Mech</a></td>
+        <td><a href="WEL4404">Star Adder: Experimental Medium Assault Mech (Raider)</a></td>
     </tr>
     <tr>
         <td><a href="WRL0404"><img src="icons/units/WRL0404_icon.png" width="21px" /></a></td>
         <td><code>wrl0404</code></td>
         <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
-        <td><a href="WRL0404">Megaroach: Experimental Ultra Heavy Battle Roachbot</a></td>
+        <td><a href="WRL0404">Megaroach: Experimental Heavy Battle Roachbot (Brawler)</a></td>
     </tr>
     <tr>
         <td><a href="WRL1466"><img src="icons/units/WRL1466_icon.png" width="21px" /></a></td>
         <td><code>wrl1466</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WRL1466">Storm Strider: Experimental Ultra Heavy Assault Roachbot</a></td>
+        <td><a href="WRL1466">Storm Strider: Experimental Heavy Assault Roachbot (Raider)</a></td>
     </tr>
     <tr>
         <td><a href="WSL0404"><img src="icons/units/WSL0404_icon.png" width="21px" /></a></td>
         <td><code>wsl0404</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WSL0404">Yath-Yen: Experimental Light Mobile Artillery</a></td>
-    </tr>
-    <tr>
-        <td><a href="WSL0405"><img src="icons/units/WSL0405_icon.png" width="21px" /></a></td>
-        <td><code>wsl0405</code></td>
-        <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
-        <td><a href="WSL0405">Echibum: Experimental Ultra Heavy Hover Tank</a></td>
+        <td><a href="WSL0404">Yath-Yen: Experimental Light Mobile Artillery (Artillery)</a></td>
     </tr>
     <tr>
         <td><a href="XRL0403"><img src="icons/units/XRL0403_icon.png" width="21px" /></a></td>
         <td><code>xrl0403</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XRL0403">Megalith: Experimental Heavy Assault Megabot</a></td>
+        <td><a href="XRL0403">Megalith: Experimental Heavy Assault Megabot (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="XSL0401"><img src="icons/units/XSL0401_icon.png" width="21px" /></a></td>
         <td><code>xsl0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0401">Ythotha: Experimental Heavy Assault Bot</a></td>
+        <td><a href="XSL0401">Ythotha: Experimental Heavy Assault Bot (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="XSL0402"><img src="icons/units/XSL0402_icon.png" width="21px" /></a></td>

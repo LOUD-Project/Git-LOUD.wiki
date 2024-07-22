@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Angel unit icon" src="icons/units/UALX401_icon.png" />Angel<br />Experimental Guardian
+                <img align="left" src="icons/units/UALX401_icon.png" title="Angel unit icon" /><img align="right" src="icons/strategicicons/icon_surface4_shield_rest.png" title="icon_surface4_shield" />Angel<br />Experimental Guardian
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>ualx401</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/LOUD_Units/mods/LOUD Unit Additions/units/UALX401/UALX401_unit.bp"><code>ualx401</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Aeon</td>
+            <td><a href="_categories.AEON">Aeon</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -28,7 +28,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 48000 (+18/s)</td>
+            <td><img src="icons/health.png" title="Health" /> 44000 (+15/s)</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -40,12 +40,16 @@
         </tr>
         <tr>
             <td align="right"><strong>Shield radius:</strong></td>
-            <td>22.5</td>
+            <td> <span title="0.45 km, 0.28 mi">22.5 (450 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
+            <td align="right"><strong>Population cost:</strong></td>
+            <td><img src="icons/tank.png" title="Unit" /> 10</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 750000</td>
+            <td><img src="icons/energy.png" title="Energy" /> 825000</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
@@ -53,11 +57,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>12500 (<a href="#construction">Details</a>)</td>
+            <td>82500 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr>
             <td align="right"><strong>Maintenance cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 4750/s</td>
+            <td><img src="icons/energy.png" title="Energy" /> 4350/s</td>
         </tr>
         <tr>
             <td align="right"><strong>Build rate:</strong></td>
@@ -66,19 +70,19 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>50</td>
+            <td> <span title="960 m, 0.60 mi">48 (0.96 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>20</td>
+            <td> <span title="0.32 km, 0.20 mi">16 (320 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Radar radius:</strong></td>
-            <td>165</td>
+            <td> <span title="2560 m, 1.59 mi">128 (2.56 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Omni radius:</strong></td>
-            <td>60</td>
+            <td> <span title="1120 m, 0.70 mi">56 (1.12 km)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -87,7 +91,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>2.4</td>
+            <td> <span title="173 km/h, 107 mph">2.4 (48 m/s)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -96,7 +100,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 24000<br /><img src="icons/mass.png" title="Mass" /> 13050<br /><img src="icons/energy.png" title="Energy" /> 37500</td>
+            <td><img src="icons/health.png" title="Health" /> 22000<br /><img src="icons/mass.png" title="Mass" /> 10875<br /><img src="icons/energy.png" title="Energy" /> 41250</td>
         </tr>
     </tbody>
 </table>
@@ -120,17 +124,17 @@ The build description for this unit is:
 
 * Hover
 * Shield Dome
-* Omni Radar
+* Omni Sensor
 * Anti-Teleport field
 * Strategic Missile Defense
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 03:28 ‒ <img src="icons/energy.png" title="Energy" /> 3600/s ‒ <img src="icons/mass.png" title="Mass" /> 209/s — Built by <a href="UAL0301">Tech 3 Support Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 04:10 ‒ <img src="icons/energy.png" title="Energy" /> 3000/s ‒ <img src="icons/mass.png" title="Mass" /> 174/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 13:53 ‒ <img src="icons/energy.png" title="Energy" /> 900/s ‒ <img src="icons/mass.png" title="Mass" /> 52/s — Built by <a href="SSA0001">Drone</a>
-* <img src="icons/time.png" title="Time" /> 20:50 ‒ <img src="icons/energy.png" title="Energy" /> 600/s ‒ <img src="icons/mass.png" title="Mass" /> 35/s — Built by <a href="EAL0001">Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 20:50 ‒ <img src="icons/energy.png" title="Energy" /> 600/s ‒ <img src="icons/mass.png" title="Mass" /> 35/s — Built by <a href="UAL0001">Armored Command Unit</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 22:55 ‒ <img src="icons/energy.png" title="Energy" /> 600/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="UAL0301">Tech 3 Support Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 27:30 ‒ <img src="icons/energy.png" title="Energy" /> 500/s ‒ <img src="icons/mass.png" title="Mass" /> 26/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 1:31:40 ‒ <img src="icons/energy.png" title="Energy" /> 150/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="SSA0001">Drone</a>
+* <img src="icons/time.png" title="Time" /> 2:17:30 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="EAL0001">Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 2:17:30 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="UAL0001">Armored Command Unit</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:
@@ -157,8 +161,12 @@ Turn the selected units shield dome on/off" /></td>
             <td><code>RULEWTT_Projectile</code><br />(Anti-strategic)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/AIMSaintAntiNuke01/AIMSaintAntiNuke01_proj.bp><code>AIMSaintAntiNuke01</code></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>30 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>30 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -166,7 +174,7 @@ Turn the selected units shield dome on/off" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>100</td>
+            <td> <span title="2000 m, 1.24 mi">100 (2 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>

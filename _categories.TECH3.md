@@ -1,4 +1,4 @@
-Units with the <code>TECH3</code> category.
+322 units have the <code>TECH3</code> category.
 <table>
     <tr>
         <td><a href="BAA0309"><img src="icons/units/BAA0309_icon.png" width="21px" /></a></td>
@@ -199,12 +199,6 @@ Units with the <code>TECH3</code> category.
         <td><a href="BRMT3LZT">Trilobyte: Tech 3 Amphib. AA/Support Tank</a></td>
     </tr>
     <tr>
-        <td><a href="BRMT3ML"><img src="icons/units/BRMT3ML_icon.png" width="21px" /></a></td>
-        <td><code>brmt3ml</code></td>
-        <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRMT3ML">Pavestone: Tech 3 Mobile Rocket Battery</a></td>
-    </tr>
-    <tr>
         <td><a href="BRMT3PD"><img src="icons/units/BRMT3PD_icon.png" width="21px" /></a></td>
         <td><code>brmt3pd</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
@@ -257,12 +251,6 @@ Units with the <code>TECH3</code> category.
         <td><code>brot3pdro</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
         <td><a href="BROT3PDRO">Zheela: Tech 3 Plasma Mortar Battery</a></td>
-    </tr>
-    <tr>
-        <td><a href="BRPAT3GUNSHIP"><img src="icons/units/BRPAT3GUNSHIP_icon.png" width="21px" /></a></td>
-        <td><code>brpat3gunship</code></td>
-        <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPAT3GUNSHIP">Ia-Usla: Tech 3 Heavy Gunship</a></td>
     </tr>
     <tr>
         <td><a href="BRPT3BOT"><img src="icons/units/BRPT3BOT_icon.png" width="21px" /></a></td>
@@ -427,6 +415,12 @@ Units with the <code>TECH3</code> category.
         <td><a href="LSB2320">Incubus: Tech 3 Barrage Artillery</a></td>
     </tr>
     <tr>
+        <td><a href="SAA0313"><img src="icons/units/SAA0313_icon.png" width="21px" /></a></td>
+        <td><code>saa0313</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SAA0313">Helios: Tech 3 Penetration Fighter</a></td>
+    </tr>
+    <tr>
         <td><a href="SAA0314"><img src="icons/units/SAA0314_icon.png" width="21px" /></a></td>
         <td><code>saa0314</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
@@ -461,6 +455,12 @@ Units with the <code>TECH3</code> category.
         <td><code>sab3301</code></td>
         <td><a href="BrewLAN Bletchley Park"><img src="icons/mods/brewlan-bletchley-park.png" width="21px" /></a></td>
         <td><a href="SAB3301">Heimdallr: Tech 3 Omni Sensor Array</a></td>
+    </tr>
+    <tr>
+        <td><a href="SAB4401"><img src="icons/units/SAB4401_icon.png" width="21px" /></a></td>
+        <td><code>sab4401</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SAB4401">Pillar of Prominence: Tech 3 Heavy Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="SAB5301"><img src="icons/units/SAB5301_icon.png" width="21px" /></a></td>
@@ -574,7 +574,7 @@ Units with the <code>TECH3</code> category.
         <td><a href="SEB4303"><img src="icons/units/SEB4303_icon.png" width="21px" /></a></td>
         <td><code>seb4303</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEB4303">Recoil: Tech 3 Artillery Defense Grid</a></td>
+        <td><a href="SEB4303">Recoil: Tech 3 Artillery Defense Shield</a></td>
     </tr>
     <tr>
         <td><a href="SEB5310"><img src="icons/units/SEB5310_icon.png" width="21px" /></a></td>
@@ -691,6 +691,12 @@ Units with the <code>TECH3</code> category.
         <td><a href="SRB3301">Qain: Tech 3 Omni Sensor Array</a></td>
     </tr>
     <tr>
+        <td><a href="SRB4401"><img src="icons/units/SRB4401_icon.png" width="21px" /></a></td>
+        <td><code>srb4401</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SRB4401">Iron Curtain: Tech 3 Heavy Shield Generator</a></td>
+    </tr>
+    <tr>
         <td><a href="SRB5310"><img src="icons/units/SRB5310_icon.png" width="21px" /></a></td>
         <td><code>srb5310</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
@@ -719,6 +725,12 @@ Units with the <code>TECH3</code> category.
         <td><code>srb9301</code></td>
         <td><a href="Research & Daiquiris - LOUD Edition"><img src="icons/mods/research-&-daiquiris---loud-edition.png" width="21px" /></a></td>
         <td><a href="SRB9301">Heisenberg Facility: Tech 3 Research Center</a></td>
+    </tr>
+    <tr>
+        <td><a href="SRL0310"><img src="icons/units/unidentified_icon.png" width="21px" /></a></td>
+        <td><code>srl0310</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SRL0310">Othismash: Tech 3 Mobile EMP Missile Launcher</a></td>
     </tr>
     <tr>
         <td><a href="SRL0311"><img src="icons/units/SRL0311_icon.png" width="21px" /></a></td>
@@ -982,7 +994,7 @@ Units with the <code>TECH3</code> category.
         <td><a href="UAB3104"><img src="icons/units/UAB3104_icon.png" width="21px" /></a></td>
         <td><code>uab3104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB3104">Oculus: Tech 3 Omni Sensor Array</a></td>
+        <td><a href="UAB3104">Tech 3 Omni Sensor Array</a></td>
     </tr>
     <tr>
         <td><a href="UAB3105"><img src="icons/units/UAB3105_icon.png" width="21px" /></a></td>
@@ -1198,7 +1210,7 @@ Units with the <code>TECH3</code> category.
         <td><a href="UEB3104"><img src="icons/units/UEB3104_icon.png" width="21px" /></a></td>
         <td><code>ueb3104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB3104">Tech 3 Omni Sensor Array</a></td>
+        <td><a href="UEB3104">SA2 - 2000: Tech 3 Omni Sensor Array</a></td>
     </tr>
     <tr>
         <td><a href="UEB3105"><img src="icons/units/UEB3105_icon.png" width="21px" /></a></td>
@@ -1288,7 +1300,7 @@ Units with the <code>TECH3</code> category.
         <td><a href="UES0305"><img src="icons/units/UES0305_icon.png" width="21px" /></a></td>
         <td><code>ues0305</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0305">Tech 3 Sonar Platform</a></td>
+        <td><a href="UES0305">SA2 - 2000: Tech 3 Sonar Platform</a></td>
     </tr>
     <tr>
         <td><a href="URA0302"><img src="icons/units/URA0302_icon.png" width="21px" /></a></td>
@@ -1558,7 +1570,7 @@ Units with the <code>TECH3</code> category.
         <td><a href="WRL0301"><img src="icons/units/WRL0301_icon.png" width="21px" /></a></td>
         <td><code>wrl0301</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WRL0301">SeaLion: Tech 3 Heavy Amphibious Stealth Tank</a></td>
+        <td><a href="WRL0301">SeaLion: Tech 3 Amphibious Stealth Tank</a></td>
     </tr>
     <tr>
         <td><a href="WRL0305"><img src="icons/units/WRL0305_icon.png" width="21px" /></a></td>

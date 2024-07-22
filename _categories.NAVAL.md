@@ -1,4 +1,4 @@
-Units with the <code>NAVAL</code> category.
+68 units have the <code>NAVAL</code> category.
 <table>
     <tr>
         <td><a href="UAB0103"><img src="icons/units/UAB0103_icon.png" width="21px" /></a></td>
@@ -358,54 +358,54 @@ Units with the <code>NAVAL</code> category.
         <td><a href="BES0402"><img src="icons/units/BES0402_icon.png" width="21px" /></a></td>
         <td><code>bes0402</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BES0402">Conquest Class: Experimental Battleship</a></td>
+        <td><a href="BES0402">Conquest Class: Experimental Battleship (Battleship)</a></td>
     </tr>
     <tr>
         <td><a href="BRS0402"><img src="icons/units/BRS0402_icon.png" width="21px" /></a></td>
         <td><code>brs0402</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRS0402">SeaDragon MKII: Experimental Battleship</a></td>
+        <td><a href="BRS0402">SeaDragon MKII: Experimental Battleship (Battleship/Bombardment)</a></td>
     </tr>
     <tr>
         <td><a href="BSS0401"><img src="icons/units/BSS0401_icon.png" width="21px" /></a></td>
         <td><code>bss0401</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BSS0401">Hovatha-Hauthu: Experimental Battleship</a></td>
+        <td><a href="BSS0401">Hovatha-Hauthu: Experimental Battleship (Battleship)</a></td>
     </tr>
     <tr>
         <td><a href="SAS0401"><img src="icons/units/SAS0401_icon.png" width="21px" /></a></td>
         <td><code>sas0401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAS0401">Deluge Class: Experimental Light Battlecruiser</a></td>
+        <td><a href="SAS0401">Deluge Class: Experimental Light Battlecruiser (Bombardment)</a></td>
     </tr>
     <tr>
         <td><a href="SSL0405"><img src="icons/units/SSL0405_icon.png" width="21px" /></a></td>
         <td><code>ssl0405</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSL0405">Suedath-Zmara: Experimental Heavy Arthrobot</a></td>
+        <td><a href="SSL0405">Suedath-Zmara: Experimental Heavy Arthrobot (Melee)</a></td>
     </tr>
     <tr>
         <td><a href="UAS0401"><img src="icons/units/UAS0401_icon.png" width="21px" /></a></td>
         <td><code>uas0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0401">Tempest: Experimental Heavy Battleship/Submarine</a></td>
+        <td><a href="UAS0401">Tempest: Experimental Heavy Battleship/Submarine (Support)</a></td>
     </tr>
     <tr>
         <td><a href="UES0401"><img src="icons/units/UES0401_icon.png" width="21px" /></a></td>
         <td><code>ues0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0401">Atlantis: Experimental Aircraft Carrier</a></td>
+        <td><a href="UES0401">Atlantis: Experimental Aircraft Carrier (Support)</a></td>
     </tr>
     <tr>
         <td><a href="XRS0402"><img src="icons/units/XRS0402_icon.png" width="21px" /></a></td>
         <td><code>xrs0402</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="XRS0402">SeaDragon Class: Experimental Heavy Bombardment Ship</a></td>
+        <td><a href="XRS0402">SeaDragon Class: Experimental Heavy Bombardment Ship (Bombardment)</a></td>
     </tr>
     <tr>
-        <td><a href="XSS0403"><img src="icons/units/XSS0403_icon.png" width="21px" /></a></td>
+        <td><a href="xSS0403"><img src="icons/units/xSS0403_icon.png" width="21px" /></a></td>
         <td><code>xss0403</code></td>
         <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
-        <td><a href="XSS0403">Vergra: Experimental Medium AA Cruiser</a></td>
+        <td><a href="xSS0403">Vergra: Experimental Medium AA Cruiser (Cruiser/Support)</a></td>
     </tr>
 </table>

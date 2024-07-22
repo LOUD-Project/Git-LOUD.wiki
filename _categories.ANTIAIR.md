@@ -1,4 +1,4 @@
-Units with the <code>ANTIAIR</code> category.
+70 units have the <code>ANTIAIR</code> category.
 <table>
     <tr>
         <td><a href="BRMT1EXPD"><img src="icons/units/BRMT1EXPD_icon.png" width="21px" /></a></td>
@@ -118,13 +118,25 @@ Units with the <code>ANTIAIR</code> category.
         <td><a href="DEA0202"><img src="icons/units/DEA0202_icon.png" width="21px" /></a></td>
         <td><code>dea0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="DEA0202">Janus: Tech 2 Fighter/Bomber</a></td>
+        <td><a href="DEA0202">Janus: Tech 2 Fighter</a></td>
     </tr>
     <tr>
         <td><a href="DRA0202"><img src="icons/units/DRA0202_icon.png" width="21px" /></a></td>
         <td><code>dra0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
         <td><a href="DRA0202">Corsair: Tech 2 Fighter/Bomber</a></td>
+    </tr>
+    <tr>
+        <td><a href="SEA0212"><img src="icons/units/SEA0212_icon.png" width="21px" /></a></td>
+        <td><code>sea0212</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SEA0212">Raptor: Tech 2 Combat Fighter</a></td>
+    </tr>
+    <tr>
+        <td><a href="SRA0212"><img src="icons/units/SRA0212_icon.png" width="21px" /></a></td>
+        <td><code>sra0212</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SRA0212">Dioscuri: Tech 2 Combat Fighter</a></td>
     </tr>
     <tr>
         <td><a href="UAB2204"><img src="icons/units/UAB2204_icon.png" width="21px" /></a></td>
@@ -221,6 +233,12 @@ Units with the <code>ANTIAIR</code> category.
         <td><code>bslk004</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
         <td><a href="BSLK004">Uyanah: Tech 3 Lightning AA Tank</a></td>
+    </tr>
+    <tr>
+        <td><a href="SAA0313"><img src="icons/units/SAA0313_icon.png" width="21px" /></a></td>
+        <td><code>saa0313</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SAA0313">Helios: Tech 3 Penetration Fighter</a></td>
     </tr>
     <tr>
         <td><a href="SAL0320"><img src="icons/units/SAL0320_icon.png" width="21px" /></a></td>
@@ -361,10 +379,16 @@ Units with the <code>ANTIAIR</code> category.
         <td><a href="XSB3304">Sinnatha Hu: Tech 3 Heavy AA Flak Artillery</a></td>
     </tr>
     <tr>
+        <td><a href="BEA0402"><img src="icons/units/BEA0402_icon.png" width="21px" /></a></td>
+        <td><code>bea0402</code></td>
+        <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
+        <td><a href="BEA0402">Citadel Mk.2: Citadel II Aerial Fortress (Defense)</a></td>
+    </tr>
+    <tr>
         <td><a href="SEA0401"><img src="icons/units/SEA0401_icon.png" width="21px" /></a></td>
         <td><code>sea0401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEA0401">AC-500 Centurion: Experimental Medium AA Gunship</a></td>
+        <td><a href="SEA0401">AC-500 Centurion: Experimental Medium AA Gunship (Gunship)</a></td>
     </tr>
     <tr>
         <td><a href="SEB2402"><img src="icons/units/SEB2402_icon.png" width="21px" /></a></td>

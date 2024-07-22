@@ -19,13 +19,13 @@
         </tr>
         <tr>
             <td align="right"><strong>Version:</strong></td>
-            <td>6.0</td>
+            <td>6.3</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
         <tr>
             <td align="right"><strong>UEF:</strong></td>
-            <td>16</td>
+            <td>15</td>
         </tr>
         <tr>
             <td align="right"><strong>Aeon:</strong></td>
@@ -40,6 +40,10 @@
             <td>31</td>
         </tr>
         <tr>
+            <td align="right"><strong>Other:</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Total:</strong></td>
             <td>87</td>
         </tr>
@@ -51,9 +55,25 @@
 
 ***BlackOps Unleashed Units for LOUD*** is a mod by Lt_hawkeye. Its mod menu description is:
 <blockquote>BlackOps Unleashed Unitpack for LOUD</blockquote>
+
+<brewwikitoc>
+
+<details>
+<summary>Contents</summary>
+
+1. – <a href="#units">Units</a>
+    * – <a href="#uef">UEF</a>
+    * – <a href="#aeon">Aeon</a>
+    * – <a href="#cybran">Cybran</a>
+    * – <a href="#seraphim">Seraphim</a>
+    * – <a href="#other">Other</a>
+</details>
+</brewwikitoc>
 </brewwikileadtext>
 <brewwikimodunits>
-Version 6.0 contains the following units:
+
+## Units
+Version 6.3 contains the following units:
 
 ### UEF
 <table>
@@ -76,14 +96,10 @@ Version 6.0 contains the following units:
     </tr>
     <tr>
         <td><img src="icons/T4.png" title="T4" /></td>
-        <td><a href="BEL0402"><img src="icons/units/BEL0402_icon.png" title="Ultra Heavy Assault Bot" width="64px" /></a></td>
-        <td><a href="BEA0403"><img src="icons/units/BEA0403_icon.png" title="Citadel I Aerial Fortress" width="64px" /></a></td>
-        <td><a href="BEA0402"><img src="icons/units/BEA0402_icon.png" title="Citadel II Aerial Fortress" width="64px" /></a></td>
-        <td><a href="BES0402"><img src="icons/units/BES0402_icon.png" title="Experimental Battleship" width="64px" /></a></td>
-    </tr>
-    <tr>
-        <td></td>
-        <td><a href="BEB0001"><img src="icons/units/BEB0001_icon.png" title="Citadel II Airpad" width="64px" /></a></td>
+        <td><a href="BEL0402"><img src="icons/units/BEL0402_icon.png" title="Ultra Heavy Assault Bot (Brawler)" width="64px" /></a></td>
+        <td><a href="BEA0403"><img src="icons/units/BEA0403_icon.png" title="Citadel I Aerial Fortress (Defense)" width="64px" /></a></td>
+        <td><a href="BEA0402"><img src="icons/units/BEA0402_icon.png" title="Citadel II Aerial Fortress (Defense)" width="64px" /></a></td>
+        <td><a href="BES0402"><img src="icons/units/BES0402_icon.png" title="Experimental Battleship (Battleship)" width="64px" /></a></td>
     </tr>
 </table>
 
@@ -113,9 +129,9 @@ Version 6.0 contains the following units:
     </tr>
     <tr>
         <td><img src="icons/T4.png" title="T4" /></td>
-        <td><a href="BAL0403"><img src="icons/units/BAL0403_icon.png" title="Experimental Medium Sniper Bot" width="64px" /></a></td>
-        <td><a href="BAL0402"><img src="icons/units/BAL0402_icon.png" title="Experimental Medium Assault Hover-Tank" width="64px" /></a></td>
-        <td><a href="BAL0401"><img src="icons/units/BAL0401_icon.png" title="Experimental Heavy Siege Bot" width="64px" /></a></td>
+        <td><a href="BAL0403"><img src="icons/units/BAL0403_icon.png" title="Experimental Medium Sniper Bot (Sniper)" width="64px" /></a></td>
+        <td><a href="BAL0402"><img src="icons/units/BAL0402_icon.png" title="Experimental Medium Assault Hover-Tank (Siege)" width="64px" /></a></td>
+        <td><a href="BAL0401"><img src="icons/units/BAL0401_icon.png" title="Experimental Heavy Siege Bot (Siege)" width="64px" /></a></td>
     </tr>
 </table>
 
@@ -151,10 +167,10 @@ Version 6.0 contains the following units:
     </tr>
     <tr>
         <td><img src="icons/T4.png" title="T4" /></td>
-        <td><a href="BRL0401"><img src="icons/units/BRL0401_icon.png" title="Regenerative Ultra Heavy Siege Mech" width="64px" /></a></td>
-        <td><a href="BRA0409"><img src="icons/units/BRA0409_icon.png" title="Assault Transport" width="64px" /></a></td>
-        <td><a href="XRS0402"><img src="icons/units/XRS0402_icon.png" title="Experimental Heavy Bombardment Ship" width="64px" /></a></td>
-        <td><a href="BRS0402"><img src="icons/units/BRS0402_icon.png" title="Experimental Battleship" width="64px" /></a></td>
+        <td><a href="BRL0401"><img src="icons/units/BRL0401_icon.png" title="Regenerative Ultra Heavy Siege Mech (Brawler/Siege)" width="64px" /></a></td>
+        <td><a href="BRA0409"><img src="icons/units/BRA0409_icon.png" title="Assault Transport (Transport)" width="64px" /></a></td>
+        <td><a href="XRS0402"><img src="icons/units/XRS0402_icon.png" title="Experimental Heavy Bombardment Ship (Bombardment)" width="64px" /></a></td>
+        <td><a href="BRS0402"><img src="icons/units/BRS0402_icon.png" title="Experimental Battleship (Battleship/Bombardment)" width="64px" /></a></td>
     </tr>
 </table>
 
@@ -200,13 +216,24 @@ Version 6.0 contains the following units:
         <td><a href="BSB0405"><img src="icons/units/BSB0405_icon.png" title="Lambda Generator Advanced Point Defense" width="64px" /></a></td>
         <td><a href="BSL0403"><img src="icons/units/BSL0403_icon.png" title="Unidentified Residual Energy Signature" width="64px" /></a></td>
         <td><a href="BSL0404"><img src="icons/units/BSL0404_icon.png" title="Unidentified Residual Energy Signature" width="64px" /></a></td>
-        <td><a href="BSL0406"><img src="icons/units/BSL0406_icon.png" title="Experimental Light Protector Bot" width="64px" /></a></td>
-        <td><a href="BSL0401"><img src="icons/units/BSL0401_icon.png" title="Experimental Heavy Hover Tank" width="64px" /></a></td>
-        <td><a href="BSS0401"><img src="icons/units/BSS0401_icon.png" title="Experimental Battleship" width="64px" /></a></td>
+        <td><a href="BSL0406"><img src="icons/units/BSL0406_icon.png" title="Experimental Light Protector Bot (Support)" width="64px" /></a></td>
+        <td><a href="BSL0401"><img src="icons/units/BSL0401_icon.png" title="Experimental Heavy Hover Tank (Assault)" width="64px" /></a></td>
+        <td><a href="BSS0401"><img src="icons/units/BSS0401_icon.png" title="Experimental Battleship (Battleship)" width="64px" /></a></td>
     </tr>
     <tr>
         <td></td>
-        <td><a href="BSA0004"><img src="icons/units/BSA0004_icon.png" title="Heavy Attack Drone" width="64px" /></a></td>
+        <td><a href="BSA0004"><img src="icons/units/BSA0004_icon.png" title="Attack Drone" width="64px" /></a></td>
+    </tr>
+</table>
+
+### Other
+<table>
+    <tr>
+        <td></td>
+        <td><a href="BEB0001"><img src="icons/units/BEB0001_icon.png" title="Citadel II Airpad" width="64px" /></a></td>
     </tr>
 </table>
 </brewwikimodunits>
+
+<brewwikimergeunits>
+</brewwikimergeunits>

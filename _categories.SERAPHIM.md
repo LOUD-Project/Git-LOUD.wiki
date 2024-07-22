@@ -1,4 +1,4 @@
-Units with the <code>SERAPHIM</code> category.
+205 units have the <code>SERAPHIM</code> category.
 <table>
     <tr>
         <td><a href="BRPT1EXM1"><img src="icons/units/BRPT1EXM1_icon.png" width="21px" /></a></td>
@@ -10,13 +10,13 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="BRPT1HT"><img src="icons/units/BRPT1HT_icon.png" width="21px" /></a></td>
         <td><code>brpt1ht</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPT1HT">Yenshavoh: Tech 1 Medium Hovertank</a></td>
+        <td><a href="BRPT1HT">Yenshavoh: Tech 1 Light Hovertank</a></td>
     </tr>
     <tr>
         <td><a href="BRPT1PD"><img src="icons/units/BRPT1PD_icon.png" width="21px" /></a></td>
         <td><code>brpt1pd</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPT1PD">Hethula-Uttaus: Tech 1 Heavy Point Defense</a></td>
+        <td><a href="BRPT1PD">Hethula-Uttaus: Tech 1 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="BSL0106"><img src="icons/units/BSL0106_icon.png" width="21px" /></a></td>
@@ -166,7 +166,7 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSB5101"><img src="icons/units/XSB5101_icon.png" width="21px" /></a></td>
         <td><code>xsb5101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB5101">Haas: Tech 1 Wall Section</a></td>
+        <td><a href="XSB5101">Tech 1 Wall Section</a></td>
     </tr>
     <tr>
         <td><a href="XSL0101"><img src="icons/units/XSL0101_icon.png" width="21px" /></a></td>
@@ -310,7 +310,7 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="SSB5210"><img src="icons/units/SSB5210_icon.png" width="21px" /></a></td>
         <td><code>ssb5210</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSB5210">Haas-haas: Tech 2 Medium Wall Segment</a></td>
+        <td><a href="SSB5210">Tech 2 Quad Medium Wall Segment</a></td>
     </tr>
     <tr>
         <td><a href="SSB9201"><img src="icons/units/SSB9201_icon.png" width="21px" /></a></td>
@@ -526,7 +526,7 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSM0001"><img src="icons/units/XSM0001_icon.png" width="21px" /></a></td>
         <td><code>xsm0001</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSM0001">Sele-haas: Tech 2 Wall Section</a></td>
+        <td><a href="XSM0001">Tech 2 Wall Section</a></td>
     </tr>
     <tr>
         <td><a href="XSS0201"><img src="icons/units/XSS0201_icon.png" width="21px" /></a></td>
@@ -539,12 +539,6 @@ Units with the <code>SERAPHIM</code> category.
         <td><code>xss0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
         <td><a href="XSS0202">Ithalua: Tech 2 Cruiser</a></td>
-    </tr>
-    <tr>
-        <td><a href="BRPAT3GUNSHIP"><img src="icons/units/BRPAT3GUNSHIP_icon.png" width="21px" /></a></td>
-        <td><code>brpat3gunship</code></td>
-        <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPAT3GUNSHIP">Ia-Usla: Tech 3 Heavy Gunship</a></td>
     </tr>
     <tr>
         <td><a href="BRPT3BOT"><img src="icons/units/BRPT3BOT_icon.png" width="21px" /></a></td>
@@ -1000,19 +994,19 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="BRPEXBOT"><img src="icons/units/BRPEXBOT_icon.png" width="21px" /></a></td>
         <td><code>brpexbot</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPEXBOT">Yenah-lao: Experimental Medium Assault Bot</a></td>
+        <td><a href="BRPEXBOT">Yenah-lao: Experimental Medium Assault Bot (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BRPEXBTBOT"><img src="icons/units/BRPEXBTBOT_icon.png" width="21px" /></a></td>
         <td><code>brpexbtbot</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPEXBTBOT">Tha-Yath: Experimental Light AA Support Mech</a></td>
+        <td><a href="BRPEXBTBOT">Tha-Yath: Experimental Light AA Support Mech (Assault/Support)</a></td>
     </tr>
     <tr>
         <td><a href="BRPEXHVBOT"><img src="icons/units/BRPEXHVBOT_icon.png" width="21px" /></a></td>
         <td><code>brpexhvbot</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPEXHVBOT">Athusil: Experimental Medium Assault-Support Bot</a></td>
+        <td><a href="BRPEXHVBOT">Athusil: Experimental Medium Assault-Support Bot (Assault/Support)</a></td>
     </tr>
     <tr>
         <td><a href="BRPEXPD"><img src="icons/units/BRPEXPD_icon.png" width="21px" /></a></td>
@@ -1024,13 +1018,13 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="BRPEXSHBM"><img src="icons/units/BRPEXSHBM_icon.png" width="21px" /></a></td>
         <td><code>brpexshbm</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPEXSHBM">Thaez-Atha: Experimental Ultra Heavy Artillery Support Bot</a></td>
+        <td><a href="BRPEXSHBM">Thaez-Atha: Experimental Ultra Heavy Artillery Support Bot (Artillery)</a></td>
     </tr>
     <tr>
         <td><a href="BRPEXTANK"><img src="icons/units/BRPEXTANK_icon.png" width="21px" /></a></td>
         <td><code>brpextank</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPEXTANK">Yath-Us: Experimental Light Assault Tank</a></td>
+        <td><a href="BRPEXTANK">Yath-Us: Experimental Light Assault Tank (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BSB0405"><img src="icons/units/BSB0405_icon.png" width="21px" /></a></td>
@@ -1048,7 +1042,7 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="BSL0401"><img src="icons/units/BSL0401_icon.png" width="21px" /></a></td>
         <td><code>bsl0401</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BSL0401">Yenzotha: Experimental Heavy Hover Tank</a></td>
+        <td><a href="BSL0401">Yenzotha: Experimental Heavy Hover Tank (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BSL0403"><img src="icons/units/BSL0403_icon.png" width="21px" /></a></td>
@@ -1066,13 +1060,13 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="BSL0406"><img src="icons/units/BSL0406_icon.png" width="21px" /></a></td>
         <td><code>bsl0406</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BSL0406">Seth Ilhaas: Experimental Light Protector Bot</a></td>
+        <td><a href="BSL0406">Seth Ilhaas: Experimental Light Protector Bot (Support)</a></td>
     </tr>
     <tr>
         <td><a href="BSS0401"><img src="icons/units/BSS0401_icon.png" width="21px" /></a></td>
         <td><code>bss0401</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BSS0401">Hovatha-Hauthu: Experimental Battleship</a></td>
+        <td><a href="BSS0401">Hovatha-Hauthu: Experimental Battleship (Battleship)</a></td>
     </tr>
     <tr>
         <td><a href="SSA0001"><img src="icons/units/SSA0001_icon.png" width="21px" /></a></td>
@@ -1102,7 +1096,7 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="SSB4401"><img src="icons/units/SSB4401_icon.png" width="21px" /></a></td>
         <td><code>ssb4401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSB4401">Iaathan: Experimental Shield Generator</a></td>
+        <td><a href="SSB4401">Iaathan: Heavy Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="SSB5401"><img src="icons/units/SSB5401_icon.png" width="21px" /></a></td>
@@ -1114,19 +1108,19 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="SSL0403"><img src="icons/units/SSL0403_icon.png" width="21px" /></a></td>
         <td><code>ssl0403</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSL0403">Iyadesu: Experimental Reconstruction Engineer</a></td>
+        <td><a href="SSL0403">Iyadesu: Experimental Reconstruction Engineer (Technology Reclaimer)</a></td>
     </tr>
     <tr>
         <td><a href="SSL0404"><img src="icons/units/SSL0404_icon.png" width="21px" /></a></td>
         <td><code>ssl0404</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSL0404">Sisha-Ah: Experimental Sniper Bot</a></td>
+        <td><a href="SSL0404">Sisha-Ah: Experimental Sniper Bot (Sniper)</a></td>
     </tr>
     <tr>
         <td><a href="SSL0405"><img src="icons/units/SSL0405_icon.png" width="21px" /></a></td>
         <td><code>ssl0405</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSL0405">Suedath-Zmara: Experimental Heavy Arthrobot</a></td>
+        <td><a href="SSL0405">Suedath-Zmara: Experimental Heavy Arthrobot (Melee)</a></td>
     </tr>
     <tr>
         <td><a href="VSB2302"><img src="icons/units/VSB2302_icon.png" width="21px" /></a></td>
@@ -1138,19 +1132,13 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="WSL0404"><img src="icons/units/WSL0404_icon.png" width="21px" /></a></td>
         <td><code>wsl0404</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WSL0404">Yath-Yen: Experimental Light Mobile Artillery</a></td>
-    </tr>
-    <tr>
-        <td><a href="WSL0405"><img src="icons/units/WSL0405_icon.png" width="21px" /></a></td>
-        <td><code>wsl0405</code></td>
-        <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
-        <td><a href="WSL0405">Echibum: Experimental Ultra Heavy Hover Tank</a></td>
+        <td><a href="WSL0404">Yath-Yen: Experimental Light Mobile Artillery (Artillery)</a></td>
     </tr>
     <tr>
         <td><a href="XSA0402"><img src="icons/units/XSA0402_icon.png" width="21px" /></a></td>
         <td><code>xsa0402</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSA0402">Ahwassa: Experimental Heavy Bomber</a></td>
+        <td><a href="XSA0402">Ahwassa: Experimental Heavy Bomber (Bomber)</a></td>
     </tr>
     <tr>
         <td><a href="XSB0305"><img src="icons/units/XSB0305_icon.png" width="21px" /></a></td>
@@ -1186,7 +1174,7 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSL0401"><img src="icons/units/XSL0401_icon.png" width="21px" /></a></td>
         <td><code>xsl0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSL0401">Ythotha: Experimental Heavy Assault Bot</a></td>
+        <td><a href="XSL0401">Ythotha: Experimental Heavy Assault Bot (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="XSL0402"><img src="icons/units/XSL0402_icon.png" width="21px" /></a></td>
@@ -1195,16 +1183,16 @@ Units with the <code>SERAPHIM</code> category.
         <td><a href="XSL0402">Unidentified Residual Energy Signature</a></td>
     </tr>
     <tr>
-        <td><a href="XSS0403"><img src="icons/units/XSS0403_icon.png" width="21px" /></a></td>
+        <td><a href="xSS0403"><img src="icons/units/xSS0403_icon.png" width="21px" /></a></td>
         <td><code>xss0403</code></td>
         <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
-        <td><a href="XSS0403">Vergra: Experimental Medium AA Cruiser</a></td>
+        <td><a href="xSS0403">Vergra: Experimental Medium AA Cruiser (Cruiser/Support)</a></td>
     </tr>
     <tr>
         <td><a href="BSA0004"><img src="icons/units/BSA0004_icon.png" width="21px" /></a></td>
         <td><code>bsa0004</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BSA0004">Heavy Attack Drone</a></td>
+        <td><a href="BSA0004">Attack Drone</a></td>
     </tr>
     <tr>
         <td><a href="ESL0001"><img src="icons/units/ESL0001_icon.png" width="21px" /></a></td>

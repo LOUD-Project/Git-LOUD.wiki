@@ -1,4 +1,4 @@
-Units with the <code>TECH1</code> category.
+154 units have the <code>TECH1</code> category.
 <table>
     <tr>
         <td><a href="BAL0110"><img src="icons/units/BAL0110_icon.png" width="21px" /></a></td>
@@ -94,13 +94,13 @@ Units with the <code>TECH1</code> category.
         <td><a href="BRPT1HT"><img src="icons/units/BRPT1HT_icon.png" width="21px" /></a></td>
         <td><code>brpt1ht</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPT1HT">Yenshavoh: Tech 1 Medium Hovertank</a></td>
+        <td><a href="BRPT1HT">Yenshavoh: Tech 1 Light Hovertank</a></td>
     </tr>
     <tr>
         <td><a href="BRPT1PD"><img src="icons/units/BRPT1PD_icon.png" width="21px" /></a></td>
         <td><code>brpt1pd</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPT1PD">Hethula-Uttaus: Tech 1 Heavy Point Defense</a></td>
+        <td><a href="BRPT1PD">Hethula-Uttaus: Tech 1 Point Defense</a></td>
     </tr>
     <tr>
         <td><a href="BSL0106"><img src="icons/units/BSL0106_icon.png" width="21px" /></a></td>
@@ -532,7 +532,7 @@ Units with the <code>TECH1</code> category.
         <td><a href="UEB3101"><img src="icons/units/UEB3101_icon.png" width="21px" /></a></td>
         <td><code>ueb3101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB3101">Tech 1 Radar System</a></td>
+        <td><a href="UEB3101">SA2 - 2000: Tech 1 Radar System</a></td>
     </tr>
     <tr>
         <td><a href="UEB3102"><img src="icons/units/UEB3102_icon.png" width="21px" /></a></td>
@@ -544,7 +544,7 @@ Units with the <code>TECH1</code> category.
         <td><a href="UEB5101"><img src="icons/units/UEB5101_icon.png" width="21px" /></a></td>
         <td><code>ueb5101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB5101">Calcicrete: Tech 1 Wall Section</a></td>
+        <td><a href="UEB5101">Tech 1 Wall Section</a></td>
     </tr>
     <tr>
         <td><a href="UEL0101"><img src="icons/units/UEL0101_icon.png" width="21px" /></a></td>
@@ -880,7 +880,7 @@ Units with the <code>TECH1</code> category.
         <td><a href="XSB5101"><img src="icons/units/XSB5101_icon.png" width="21px" /></a></td>
         <td><code>xsb5101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSB5101">Haas: Tech 1 Wall Section</a></td>
+        <td><a href="XSB5101">Tech 1 Wall Section</a></td>
     </tr>
     <tr>
         <td><a href="XSL0101"><img src="icons/units/XSL0101_icon.png" width="21px" /></a></td>

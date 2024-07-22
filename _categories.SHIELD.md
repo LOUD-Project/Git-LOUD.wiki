@@ -1,4 +1,4 @@
-Units with the <code>SHIELD</code> category.
+37 units have the <code>SHIELD</code> category.
 <table>
     <tr>
         <td><a href="UAB4202"><img src="icons/units/UAB4202_icon.png" width="21px" /></a></td>
@@ -67,10 +67,22 @@ Units with the <code>SHIELD</code> category.
         <td><a href="XSB4202">Atha: Tech 2 Shield Generator</a></td>
     </tr>
     <tr>
+        <td><a href="SAB4401"><img src="icons/units/SAB4401_icon.png" width="21px" /></a></td>
+        <td><code>sab4401</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SAB4401">Pillar of Prominence: Tech 3 Heavy Shield Generator</a></td>
+    </tr>
+    <tr>
         <td><a href="SEB4303"><img src="icons/units/SEB4303_icon.png" width="21px" /></a></td>
         <td><code>seb4303</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEB4303">Recoil: Tech 3 Artillery Defense Grid</a></td>
+        <td><a href="SEB4303">Recoil: Tech 3 Artillery Defense Shield</a></td>
+    </tr>
+    <tr>
+        <td><a href="SRB4401"><img src="icons/units/SRB4401_icon.png" width="21px" /></a></td>
+        <td><code>srb4401</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SRB4401">Iron Curtain: Tech 3 Heavy Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="UAB4301"><img src="icons/units/UAB4301_icon.png" width="21px" /></a></td>
@@ -139,28 +151,16 @@ Units with the <code>SHIELD</code> category.
         <td><a href="XSL0307">Athanah: Tech 3 Mobile Shield Generator</a></td>
     </tr>
     <tr>
-        <td><a href="SAB4401"><img src="icons/units/SAB4401_icon.png" width="21px" /></a></td>
-        <td><code>sab4401</code></td>
-        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAB4401">Pillar of Prominence: Experimental Shield Generator</a></td>
-    </tr>
-    <tr>
         <td><a href="SEB4401"><img src="icons/units/SEB4401_icon.png" width="21px" /></a></td>
         <td><code>seb4401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEB4401">BFS - Nullifier: Experimental Shield Generator</a></td>
-    </tr>
-    <tr>
-        <td><a href="SRB4401"><img src="icons/units/SRB4401_icon.png" width="21px" /></a></td>
-        <td><code>srb4401</code></td>
-        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SRB4401">Iron Curtain: Experimental Shield Generator</a></td>
+        <td><a href="SEB4401">BFS - Nullifier: Heavy Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="SSB4401"><img src="icons/units/SSB4401_icon.png" width="21px" /></a></td>
         <td><code>ssb4401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSB4401">Iaathan: Experimental Shield Generator</a></td>
+        <td><a href="SSB4401">Iaathan: Heavy Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="UABSSG01"><img src="icons/units/UABSSG01_icon.png" width="21px" /></a></td>

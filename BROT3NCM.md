@@ -1,10 +1,10 @@
-"Eliash": Experimental Heavy Assault Mech
+"Eliash": Experimental Heavy Assault Mech (Assault)
 ----
 <table align="right">
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Eliash unit icon" src="icons/units/BROT3NCM_icon.png" />Eliash<br />Experimental Heavy Assault Mech
+                <img align="left" src="icons/units/BROT3NCM_icon.png" title="Eliash unit icon" /><img align="right" src="icons/strategicicons/icon_seabed4_directfire_rest.png" title="icon_seabed4_directfire" />Eliash<br />Experimental Heavy Assault Mech (Assault)
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>brot3ncm</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/TotalMayhem/mods/TotalMayhem/units/BROT3NCM/BROT3NCM_unit.bp"><code>brot3ncm</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Aeon</td>
+            <td><a href="_categories.AEON">Aeon</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -28,7 +28,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 66500 (+22/s)</td>
+            <td><img src="icons/health.png" title="Health" /> 66500 (+20/s)</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -36,8 +36,12 @@
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
+            <td align="right"><strong>Population cost:</strong></td>
+            <td><img src="icons/tank.png" title="Unit" /> 5</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 410000</td>
+            <td><img src="icons/energy.png" title="Energy" /> 420000</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
@@ -45,20 +49,20 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>41000 (<a href="#construction">Details</a>)</td>
+            <td>42000 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>36</td>
+            <td> <span title="720 m, 0.45 mi">36 (0.72 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>25</td>
+            <td> <span title="0.48 km, 0.30 mi">24 (480 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Radar radius:</strong></td>
-            <td>65</td>
+            <td> <span title="1280 m, 0.80 mi">64 (1.28 km)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -67,7 +71,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>2.5</td>
+            <td> <span title="180 km/h, 112 mph">2.5 (50 m/s)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -76,13 +80,13 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 59850<br /><img src="icons/mass.png" title="Mass" /> 21060</td>
+            <td><img src="icons/health.png" title="Health" /> 59850<br /><img src="icons/mass.png" title="Mass" /> 14040<br /><img src="icons/energy.png" title="Energy" /> 75600</td>
         </tr>
     </tbody>
 </table>
 
 "Eliash" is an Aeon seabed amphibious unit included in *Total Mayhem for LOUD*.
-It is classified as a experimental heavy assault mech unit.
+It is classified as a experimental heavy assault mech (assault) unit.
 <p><error:buildable unit with no build description></p>
 
 <details>
@@ -99,14 +103,16 @@ It is classified as a experimental heavy assault mech unit.
 
 * Amphibious
 * Anti-Air
+* Tactical Missile Defense
+* Radar
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 11:23 ‒ <img src="icons/energy.png" title="Energy" /> 600/s ‒ <img src="icons/mass.png" title="Mass" /> 38/s — Built by <a href="UAL0301">Tech 3 Support Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 13:40 ‒ <img src="icons/energy.png" title="Energy" /> 500/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 45:33 ‒ <img src="icons/energy.png" title="Energy" /> 150/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSA0001">Drone</a>
-* <img src="icons/time.png" title="Time" /> 1:08:20 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 6/s — Built by <a href="EAL0001">Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 1:08:20 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 6/s — Built by <a href="UAL0001">Armored Command Unit</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 11:40 ‒ <img src="icons/energy.png" title="Energy" /> 600/s ‒ <img src="icons/mass.png" title="Mass" /> 37/s — Built by <a href="UAL0301">Tech 3 Support Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 14:00 ‒ <img src="icons/energy.png" title="Energy" /> 500/s ‒ <img src="icons/mass.png" title="Mass" /> 31/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 46:40 ‒ <img src="icons/energy.png" title="Energy" /> 150/s ‒ <img src="icons/mass.png" title="Mass" /> 9/s — Built by <a href="SSA0001">Drone</a>
+* <img src="icons/time.png" title="Time" /> 1:10:00 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 6/s — Built by <a href="EAL0001">Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 1:10:00 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 6/s — Built by <a href="UAL0001">Armored Command Unit</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:
@@ -121,7 +127,7 @@ The following orders can be issued to the unit:
 
 ### Weapons
 <details>
-<summary>Blue Laser</summary>
+<summary>MainLaser</summary>
 <p>
     <table>
         <tr>
@@ -129,145 +135,24 @@ The following orders can be issued to the unit:
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td><error:estimate exceeds max theoretically possible>Less than 416.66666666667 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>125 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>1000 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>0</td>
+            <td> <span title="0.03 km, 0.02 mi">1.5 (30 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
-            <td>1 beam collisions</td>
+            <td>10 beam collisions</td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
-            <td><code>Normal</code></td>
+            <td><code>ShieldMult0.8</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>44</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 0.3s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
-        </tr>
-    </table>
-</p>
-</details>
-<details>
-<summary>laserblue2</summary>
-<p>
-    <table>
-        <tr>
-            <td align="right"><strong>Target type:</strong></td>
-            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>375 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage:</strong></td>
-            <td>150 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage radius:</strong></td>
-            <td>0</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage instances:</strong></td>
-            <td>1 beam collisions</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage type:</strong></td>
-            <td><code>Normal</code></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Max range:</strong></td>
-            <td>44</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 0.4s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
-        </tr>
-    </table>
-</p>
-</details>
-<details>
-<summary>Blue Laser</summary>
-<p>
-    <table>
-        <tr>
-            <td align="right"><strong>Target type:</strong></td>
-            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>350 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage:</strong></td>
-            <td>140 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage radius:</strong></td>
-            <td>0</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage instances:</strong></td>
-            <td>1 beam collisions</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage type:</strong></td>
-            <td><code>Normal</code></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Max range:</strong></td>
-            <td>44</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 0.4s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
-        </tr>
-    </table>
-</p>
-</details>
-<details>
-<summary>lasergreen</summary>
-<p>
-    <table>
-        <tr>
-            <td align="right"><strong>Target type:</strong></td>
-            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>2000 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage:</strong></td>
-            <td>1000 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage radius:</strong></td>
-            <td>1.5</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage instances:</strong></td>
-            <td>5 beam collisions</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage type:</strong></td>
-            <td><code>Normal</code></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Max range:</strong></td>
-            <td>48</td>
+            <td> <span title="880 m, 0.55 mi">44 (0.88 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -281,6 +166,99 @@ The following orders can be issued to the unit:
 </p>
 </details>
 <details>
+<summary>Blue Laser</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>125 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage instances:</strong></td>
+            <td>1 beam collisions</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td> <span title="840 m, 0.52 mi">42 (0.84 km)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 0.3s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>laserred</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>150 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage instances:</strong></td>
+            <td>1 beam collisions</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td> <span title="840 m, 0.52 mi">42 (0.84 km)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 0.4s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>lasermix</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>140 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage instances:</strong></td>
+            <td>1 beam collisions</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td> <span title="840 m, 0.52 mi">42 (0.84 km)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 0.4s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
 <summary>Zealot AA Missile</summary>
 <p>
     <table>
@@ -289,16 +267,12 @@ The following orders can be issued to the unit:
             <td><code>RULEWTT_Unit</code><br />(Anti-Air)</td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>400 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/AAAZealotMissile01/AAAZealotMissile01_proj.bp><code>AAAZealotMissile01</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>400 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage radius:</strong></td>
-            <td>0</td>
+            <td>400 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -310,7 +284,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>42</td>
+            <td> <span title="960 m, 0.60 mi">48 (0.96 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -320,7 +294,7 @@ The following orders can be issued to the unit:
 </p>
 </details>
 <details>
-<summary>Gauss Cannon</summary>
+<summary>Robot Talk</summary>
 <p>
     <table>
         <tr>
@@ -328,12 +302,12 @@ The following orders can be issued to the unit:
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>0 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/NullShell/NullShell_proj.bp><code>NullShell</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>0 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>0 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
@@ -345,7 +319,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>65</td>
+            <td> <span title="960 m, 0.60 mi">48 (0.96 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
@@ -368,7 +342,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>8</td>
+            <td> <span title="0.16 km, 0.10 mi">8 (160 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -386,11 +360,11 @@ The following orders can be issued to the unit:
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 40 kills gives: <img src="icons/health.png" title="Health" /> +6650 (+10/s)
-2. 80 kills gives: <img src="icons/health.png" title="Health" /> +13300 (+20/s)
-3. 120 kills gives: <img src="icons/health.png" title="Health" /> +19950 (+30/s)
-4. 160 kills gives: <img src="icons/health.png" title="Health" /> +26600 (+40/s)
-5. 200 kills gives: <img src="icons/health.png" title="Health" /> +33250 (+50/s)
+1. 40 kills gives: <img src="icons/health.png" title="Health" /> +2660 (+10/s)
+2. 80 kills gives: <img src="icons/health.png" title="Health" /> +5320 (+20/s)
+3. 120 kills gives: <img src="icons/health.png" title="Health" /> +7980 (+30/s)
+4. 160 kills gives: <img src="icons/health.png" title="Health" /> +10640 (+40/s)
+5. 200 kills gives: <img src="icons/health.png" title="Health" /> +13300 (+50/s)
 
 <table align="center">
 <td width="1215px">Categories : 

@@ -1,4 +1,4 @@
-Units with the <code>BOMBER</code> category.
+21 units have the <code>BOMBER</code> category.
 <table>
     <tr>
         <td><a href="UAA0103"><img src="icons/units/UAA0103_icon.png" width="21px" /></a></td>
@@ -35,12 +35,6 @@ Units with the <code>BOMBER</code> category.
         <td><code>daa0206</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
         <td><a href="DAA0206">Mercy: Tech 2 Guided Missile</a></td>
-    </tr>
-    <tr>
-        <td><a href="DEA0202"><img src="icons/units/DEA0202_icon.png" width="21px" /></a></td>
-        <td><code>dea0202</code></td>
-        <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="DEA0202">Janus: Tech 2 Fighter/Bomber</a></td>
     </tr>
     <tr>
         <td><a href="DRA0202"><img src="icons/units/DRA0202_icon.png" width="21px" /></a></td>
@@ -127,15 +121,9 @@ Units with the <code>BOMBER</code> category.
         <td><a href="XSA0304">Sinntha: Tech 3 Strategic Bomber</a></td>
     </tr>
     <tr>
-        <td><a href="LEA0401"><img src="icons/units/LEA0401_icon.png" width="21px" /></a></td>
-        <td><code>lea0401</code></td>
-        <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
-        <td><a href="LEA0401">Lucidity: Experimental Medium Fighter/Bomber</a></td>
-    </tr>
-    <tr>
         <td><a href="XSA0402"><img src="icons/units/XSA0402_icon.png" width="21px" /></a></td>
         <td><code>xsa0402</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSA0402">Ahwassa: Experimental Heavy Bomber</a></td>
+        <td><a href="XSA0402">Ahwassa: Experimental Heavy Bomber (Bomber)</a></td>
     </tr>
 </table>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="MadCat unit icon" src="icons/units/BRMT3MCM_icon.png" />MadCat<br />Experimental Medium Assault Mech
+                <img align="left" src="icons/units/BRMT3MCM_icon.png" title="MadCat unit icon" /><img align="right" src="icons/strategicicons/icon_seabed4_directfire_rest.png" title="icon_seabed4_directfire" />MadCat<br />Experimental Medium Assault Mech
             </th>
         </tr>
     </thead>
@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Cybran</td>
+            <td><a href="_categories.CYBRAN">Cybran</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -36,6 +36,10 @@
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
+            <td align="right"><strong>Population cost:</strong></td>
+            <td><img src="icons/tank.png" title="Unit" /> 2</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Energy cost:</strong></td>
             <td><img src="icons/energy.png" title="Energy" /> 225000</td>
         </tr>
@@ -50,11 +54,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>32</td>
+            <td> <span title="640 m, 0.40 mi">32 (0.64 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>20</td>
+            <td> <span title="0.40 km, 0.25 mi">20 (400 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -63,7 +67,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>3.0</td>
+            <td> <span title="216 km/h, 134 mph">3.0 (60 m/s)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -129,12 +133,16 @@ Pause/unpause current construction order" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#cybranheavyrocket"><code>cybranheavyrocket</code></a></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Damage:</strong></td>
             <td>300 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>2</td>
+            <td> <span title="0.04 km, 0.02 mi">2 (40 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -146,11 +154,11 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>48</td>
+            <td> <span title="960 m, 0.60 mi">48 (0.96 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Min range:</strong></td>
-            <td>15</td>
+            <td> <span title="0.30 km, 0.19 mi">15 (300 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -166,6 +174,10 @@ Pause/unpause current construction order" /></td>
         <tr>
             <td align="right"><strong>Target type:</strong></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/TDFRiot02/TDFRiot02_proj.bp><code>TDFRiot02</code></td>
         </tr>
         <tr>
             <td align="right"><strong>DPS estimate:</strong></td>
@@ -185,7 +197,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>36</td>
+            <td> <span title="720 m, 0.45 mi">36 (0.72 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -203,6 +215,10 @@ Pause/unpause current construction order" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#mad-cat-molecular"><code>MadCatMolecular</code></a></td>
+        </tr>
+        <tr>
             <td align="right"><strong>DPS estimate:</strong></td>
             <td>425 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
         </tr>
@@ -212,7 +228,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>1</td>
+            <td> <span title="0.02 km, 0.01 mi">1 (20 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -220,7 +236,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>40</td>
+            <td> <span title="800 m, 0.50 mi">40 (0.8 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
@@ -242,6 +258,10 @@ Pause/unpause current construction order" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#cdf-bolter-02"><code>CDFBolter02</code></a></td>
+        </tr>
+        <tr>
             <td align="right"><strong>DPS estimate:</strong></td>
             <td>250 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
         </tr>
@@ -251,7 +271,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>1</td>
+            <td> <span title="0.02 km, 0.01 mi">1 (20 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -259,7 +279,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>38</td>
+            <td> <span title="760 m, 0.47 mi">38 (0.76 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
@@ -281,6 +301,10 @@ Pause/unpause current construction order" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#mad-cat-molecular"><code>MadCatMolecular</code></a></td>
+        </tr>
+        <tr>
             <td align="right"><strong>DPS estimate:</strong></td>
             <td>425 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
         </tr>
@@ -290,7 +314,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>1</td>
+            <td> <span title="0.02 km, 0.01 mi">1 (20 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -298,7 +322,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>40</td>
+            <td> <span title="800 m, 0.50 mi">40 (0.8 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
@@ -320,6 +344,10 @@ Pause/unpause current construction order" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#cdf-bolter-02"><code>CDFBolter02</code></a></td>
+        </tr>
+        <tr>
             <td align="right"><strong>DPS estimate:</strong></td>
             <td>250 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
         </tr>
@@ -329,7 +357,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>1</td>
+            <td> <span title="0.02 km, 0.01 mi">1 (20 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -337,7 +365,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>38</td>
+            <td> <span title="760 m, 0.47 mi">38 (0.76 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>

@@ -4,7 +4,7 @@ Tech 3 Crab Egg (Bouncer)
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="The unit icon" src="icons/units/BRLK005_icon.png" /><i>Unnamed</i><br />Tech 3 Crab Egg (Bouncer)
+                <img align="left" src="icons/units/BRLK005_icon.png" title="The unit icon" /><img align="right" src="icons/strategicicons/icon_structure_generic_rest.png" title="icon_structure_generic" /><i>Unnamed</i><br />Tech 3 Crab Egg (Bouncer)
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@ Tech 3 Crab Egg (Bouncer)
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>brlk005</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/BlackOps/mods/BlackOpsUnleashed/units/BRLK005/BRLK005_unit.bp"><code>brlk005</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Cybran</td>
+            <td><a href="_categories.CYBRAN">Cybran</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -45,16 +45,16 @@ Tech 3 Crab Egg (Bouncer)
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>3200</td>
+            <td>1600 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>1</td>
+            <td> <span title="0.02 km, 0.01 mi">1 (20 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -65,7 +65,6 @@ Tech 3 Crab Egg (Bouncer)
             <td align="right"><strong>Buildable layers:</strong></td>
             <td>Land</td>
         </tr>
-        <tr><td align="center" colspan="2"></td></tr>
     </tbody>
 </table>
 
@@ -76,11 +75,10 @@ This unit has no categories to define common builders, however the build descrip
 <blockquote>Advanced mobile anti-air unit. Utilizing a crude but effective target painter, the Bouncer can lead its missile salvo even to the fastest advanced aircraft. It can also use its missiles as anti-ground rockets without guidance.</blockquote>
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 00:17 ‒ <img src="icons/energy.png" title="Energy" /> 450/s ‒ <img src="icons/mass.png" title="Mass" /> 45/s — Built by <a href="XRL0403">Experimental Heavy Assault Megabot</a>
-* <img src="icons/time.png" title="Time" /> 00:12 ‒ <img src="icons/energy.png" title="Energy" /> 625/s ‒ <img src="icons/mass.png" title="Mass" /> 63/s — Built by <a href="BRMT3AVA">Experimental Ultra Heavy Assault Beetlebot</a>
-* <img src="icons/time.png" title="Time" /> 01:04 ‒ <img src="icons/energy.png" title="Energy" /> 125/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 03:33 ‒ <img src="icons/energy.png" title="Energy" /> 38/s ‒ <img src="icons/mass.png" title="Mass" /> 4/s — Built by <a href="SSA0001">Drone</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 00:08 ‒ <img src="icons/energy.png" title="Energy" /> 900/s ‒ <img src="icons/mass.png" title="Mass" /> 90/s — Built by <a href="XRL0403">Experimental Heavy Assault Megabot (Assault)</a>
+* <img src="icons/time.png" title="Time" /> 00:32 ‒ <img src="icons/energy.png" title="Energy" /> 250/s ‒ <img src="icons/mass.png" title="Mass" /> 25/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 01:46 ‒ <img src="icons/energy.png" title="Energy" /> 75/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="SSA0001">Drone</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:

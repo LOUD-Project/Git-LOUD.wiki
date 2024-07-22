@@ -1,4 +1,4 @@
-Units with the <code>HOVER</code> category.
+36 units have the <code>HOVER</code> category.
 <table>
     <tr>
         <td><a href="BROT1BT"><img src="icons/units/BROT1BT_icon.png" width="21px" /></a></td>
@@ -10,7 +10,7 @@ Units with the <code>HOVER</code> category.
         <td><a href="BRPT1HT"><img src="icons/units/BRPT1HT_icon.png" width="21px" /></a></td>
         <td><code>brpt1ht</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPT1HT">Yenshavoh: Tech 1 Medium Hovertank</a></td>
+        <td><a href="BRPT1HT">Yenshavoh: Tech 1 Light Hovertank</a></td>
     </tr>
     <tr>
         <td><a href="UAL0101"><img src="icons/units/UAL0101_icon.png" width="21px" /></a></td>
@@ -151,12 +151,6 @@ Units with the <code>HOVER</code> category.
         <td><a href="SSL0324">Yenesel: Tech 3 Mobile Sensor Array</a></td>
     </tr>
     <tr>
-        <td><a href="SSS0306"><img src="icons/units/SSS0306_icon.png" width="21px" /></a></td>
-        <td><code>sss0306</code></td>
-        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSS0306">Uosthuum: Tech 3 Torpedo Launcher</a></td>
-    </tr>
-    <tr>
         <td><a href="UAL0308"><img src="icons/units/UAL0308_icon.png" width="21px" /></a></td>
         <td><code>ual0308</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
@@ -184,13 +178,13 @@ Units with the <code>HOVER</code> category.
         <td><a href="BAL0402"><img src="icons/units/BAL0402_icon.png" width="21px" /></a></td>
         <td><code>bal0402</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BAL0402">Genesis: Experimental Medium Assault Hover-Tank</a></td>
+        <td><a href="BAL0402">Genesis: Experimental Medium Assault Hover-Tank (Siege)</a></td>
     </tr>
     <tr>
         <td><a href="BSL0401"><img src="icons/units/BSL0401_icon.png" width="21px" /></a></td>
         <td><code>bsl0401</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BSL0401">Yenzotha: Experimental Heavy Hover Tank</a></td>
+        <td><a href="BSL0401">Yenzotha: Experimental Heavy Hover Tank (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BSL0403"><img src="icons/units/BSL0403_icon.png" width="21px" /></a></td>
@@ -208,19 +202,13 @@ Units with the <code>HOVER</code> category.
         <td><a href="SAL0401"><img src="icons/units/SAL0401_icon.png" width="21px" /></a></td>
         <td><code>sal0401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAL0401">Absolution: Experimental Siege Tank</a></td>
+        <td><a href="SAL0401">Absolution: Experimental Siege Tank (Artillery)</a></td>
     </tr>
     <tr>
         <td><a href="UALX401"><img src="icons/units/UALX401_icon.png" width="21px" /></a></td>
         <td><code>ualx401</code></td>
         <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
         <td><a href="UALX401">Angel: Experimental Guardian</a></td>
-    </tr>
-    <tr>
-        <td><a href="WSL0405"><img src="icons/units/WSL0405_icon.png" width="21px" /></a></td>
-        <td><code>wsl0405</code></td>
-        <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
-        <td><a href="WSL0405">Echibum: Experimental Ultra Heavy Hover Tank</a></td>
     </tr>
     <tr>
         <td><a href="XSL0402"><img src="icons/units/XSL0402_icon.png" width="21px" /></a></td>

@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Owens unit icon" src="icons/units/BRNT3OW_icon.png" />Owens<br />Experimental Light Support Mech
+                <img align="left" src="icons/units/BRNT3OW_icon.png" title="Owens unit icon" /><img align="right" src="icons/strategicicons/icon_seabed4_directfire_rest.png" title="icon_seabed4_directfire" />Owens<br />Experimental Light Support Mech
             </th>
         </tr>
     </thead>
@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>UEF</td>
+            <td><a href="_categories.UEF">UEF</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -36,6 +36,10 @@
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
+            <td align="right"><strong>Population cost:</strong></td>
+            <td><img src="icons/tank.png" title="Unit" /> 3</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Energy cost:</strong></td>
             <td><img src="icons/energy.png" title="Energy" /> 120000</td>
         </tr>
@@ -50,15 +54,15 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>32</td>
+            <td> <span title="640 m, 0.40 mi">32 (0.64 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>21</td>
+            <td> <span title="0.42 km, 0.26 mi">21 (420 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Radar radius:</strong></td>
-            <td>90</td>
+            <td> <span title="1800 m, 1.12 mi">90 (1.8 km)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -67,7 +71,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>3.4</td>
+            <td> <span title="245 km/h, 152 mph">3.4 (68 m/s)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -135,6 +139,10 @@ Pause/unpause current construction order" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/TDFRiot02/TDFRiot02_proj.bp><code>TDFRiot02</code></td>
+        </tr>
+        <tr>
             <td align="right"><strong>DPS estimate:</strong></td>
             <td>400 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
         </tr>
@@ -156,7 +164,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>36</td>
+            <td> <span title="720 m, 0.45 mi">36 (0.72 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -174,12 +182,16 @@ Pause/unpause current construction order" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Air)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/TAALightFragmentationShell01/TAALightFragmentationShell01_proj.bp><code>TAALightFragmentationShell01</code></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Damage:</strong></td>
             <td>80 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>2.5</td>
+            <td> <span title="0.05 km, 0.03 mi">2.5 (50 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -191,7 +203,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>44</td>
+            <td> <span title="880 m, 0.55 mi">44 (0.88 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -209,12 +221,16 @@ Pause/unpause current construction order" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#cybranheavyrocket"><code>cybranheavyrocket</code></a></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Damage:</strong></td>
             <td>190 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>3</td>
+            <td> <span title="0.06 km, 0.04 mi">3 (60 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -226,7 +242,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>44</td>
+            <td> <span title="880 m, 0.55 mi">44 (0.88 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>

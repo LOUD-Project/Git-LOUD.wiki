@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Bouncer unit icon" src="icons/units/BRLK001_icon.png" />Bouncer<br />Tech 3 Mobile Missile Anti-Air
+                <img align="left" src="icons/units/BRLK001_icon.png" title="Bouncer unit icon" /><img align="right" src="icons/strategicicons/icon_land3_antiair_rest.png" title="icon_land3_antiair" />Bouncer<br />Tech 3 Mobile Missile Anti-Air
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>brlk001</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/BlackOps/mods/BlackOpsUnleashed/units/BRLK001/BRLK001_unit.bp"><code>brlk001</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Cybran</td>
+            <td><a href="_categories.CYBRAN">Cybran</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -50,11 +50,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>32</td>
+            <td> <span title="640 m, 0.40 mi">32 (0.64 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -63,7 +63,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>3.5</td>
+            <td> <span title="252 km/h, 157 mph">3.5 (70 m/s)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Transport class:</strong></td>
@@ -76,7 +76,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 1620<br /><img src="icons/mass.png" title="Mass" /> 648<br /><img src="icons/energy.png" title="Energy" /> 1440</td>
+            <td><img src="icons/health.png" title="Health" /> 1620<br /><img src="icons/mass.png" title="Mass" /> 432<br /><img src="icons/energy.png" title="Energy" /> 1440</td>
         </tr>
     </tbody>
 </table>
@@ -103,10 +103,10 @@ The build description for this unit is:
 * Can Toggle to fire at ground targets
 
 ### Construction
-
+Build times and rate include [EvenFlow](EvenFlow).
 * <img src="icons/time.png" title="Time" /> 00:32 ‒ <img src="icons/energy.png" title="Energy" /> 250/s ‒ <img src="icons/mass.png" title="Mass" /> 25/s — Built by <a href="URB0301">Tech 3 Land Factory</a>
 * <img src="icons/time.png" title="Time" /> 00:20 ‒ <img src="icons/energy.png" title="Energy" /> 400/s ‒ <img src="icons/mass.png" title="Mass" /> 40/s — Built by <a href="URB0304">Tech 3 Quantum Gateway</a>
-* <img src="icons/time.png" title="Time" /> 01:04 ‒ <img src="icons/energy.png" title="Energy" /> 125/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
+* <img src="icons/time.png" title="Time" /> 01:04 ‒ <img src="icons/energy.png" title="Energy" /> 125/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
 * <img src="icons/time.png" title="Time" /> 03:33 ‒ <img src="icons/energy.png" title="Energy" /> 38/s ‒ <img src="icons/mass.png" title="Mass" /> 4/s — Built by <a href="SSA0001">Drone</a>
 
 ### Order capabilities
@@ -135,12 +135,12 @@ Load into or onto another unit" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Air)</td>
         </tr>
         <tr>
-            <td align="right"><strong>Damage:</strong></td>
-            <td>100 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/CAANanoDart03/CAANanoDart03_proj.bp><code>CAANanoDart03</code></td>
         </tr>
         <tr>
-            <td align="right"><strong>Damage radius:</strong></td>
-            <td>0</td>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>100 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -152,7 +152,7 @@ Load into or onto another unit" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>50</td>
+            <td> <span title="960 m, 0.60 mi">48 (0.96 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -171,7 +171,7 @@ Load into or onto another unit" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>0.1 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>0.1 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -179,7 +179,7 @@ Load into or onto another unit" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>50</td>
+            <td> <span title="1000 m, 0.62 mi">50 (1 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -197,8 +197,12 @@ Load into or onto another unit" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Land)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/CAANanoDart05/CAANanoDart05_proj.bp><code>CAANanoDart05</code></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>100 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>100 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -210,11 +214,11 @@ Load into or onto another unit" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>28</td>
+            <td> <span title="600 m, 0.37 mi">30 (0.6 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 5.0s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+            <td>Once every 1.0s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
         </tr>
     </table>
 </p>
@@ -224,11 +228,11 @@ Load into or onto another unit" /></td>
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 10 kills gives: <img src="icons/health.png" title="Health" /> +180 (+3/s)
-2. 20 kills gives: <img src="icons/health.png" title="Health" /> +360 (+6/s)
-3. 30 kills gives: <img src="icons/health.png" title="Health" /> +540 (+9/s)
-4. 40 kills gives: <img src="icons/health.png" title="Health" /> +720 (+12/s)
-5. 50 kills gives: <img src="icons/health.png" title="Health" /> +900 (+15/s)
+1. 10 kills gives: <img src="icons/health.png" title="Health" /> +72 (+3/s)
+2. 20 kills gives: <img src="icons/health.png" title="Health" /> +144 (+6/s)
+3. 30 kills gives: <img src="icons/health.png" title="Health" /> +216 (+9/s)
+4. 40 kills gives: <img src="icons/health.png" title="Health" /> +288 (+12/s)
+5. 50 kills gives: <img src="icons/health.png" title="Health" /> +360 (+15/s)
 
 <table align="center">
 <td width="1215px">Categories : 

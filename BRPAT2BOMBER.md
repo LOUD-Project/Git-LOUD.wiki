@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Vesinnee unit icon" src="icons/units/BRPAT2BOMBER_icon.png" />Vesinnee<br />Tech 2 Improved Attack Bomber
+                <img align="left" src="icons/units/BRPAT2BOMBER_icon.png" title="Vesinnee unit icon" /><img align="right" src="icons/strategicicons/icon_bomber2_directfire_rest.png" title="icon_bomber2_directfire" />Vesinnee<br />Tech 2 Improved Attack Bomber
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>brpat2bomber</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/TotalMayhem/mods/TotalMayhem/units/BRPAT2BOMBER/BRPAT2BOMBER_unit.bp"><code>brpat2bomber</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Seraphim</td>
+            <td><a href="_categories.SERAPHIM">Seraphim</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -45,20 +45,20 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>3322 (<a href="#construction">Details</a>)</td>
+            <td>2067 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>32</td>
+            <td> <span title="720 m, 0.45 mi">36 (0.72 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Radar radius:</strong></td>
-            <td>55</td>
+            <td> <span title="960 m, 0.60 mi">48 (0.96 km)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -67,7 +67,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>14</td>
+            <td> <span title="1008 km/h, 626 mph, Mach 0.82">14 (280 m/s)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Fuel:</strong></td>
@@ -110,11 +110,11 @@ The build description for this unit is:
 * Radar
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 00:47 ‒ <img src="icons/energy.png" title="Energy" /> 327/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="XSB0202">Tech 2 Air Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:33 ‒ <img src="icons/energy.png" title="Energy" /> 467/s ‒ <img src="icons/mass.png" title="Mass" /> 11/s — Built by <a href="XSB0302">Tech 3 Air Factory</a>
-* <img src="icons/time.png" title="Time" /> 01:06 ‒ <img src="icons/energy.png" title="Energy" /> 233/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 03:41 ‒ <img src="icons/energy.png" title="Energy" /> 70/s ‒ <img src="icons/mass.png" title="Mass" /> 2/s — Built by <a href="SSA0001">Drone</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 00:29 ‒ <img src="icons/energy.png" title="Energy" /> 525/s ‒ <img src="icons/mass.png" title="Mass" /> 12/s — Built by <a href="XSB0202">Tech 2 Air Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:20 ‒ <img src="icons/energy.png" title="Energy" /> 750/s ‒ <img src="icons/mass.png" title="Mass" /> 17/s — Built by <a href="XSB0302">Tech 3 Air Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:41 ‒ <img src="icons/energy.png" title="Energy" /> 375/s ‒ <img src="icons/mass.png" title="Mass" /> 9/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 02:17 ‒ <img src="icons/energy.png" title="Energy" /> 112/s ‒ <img src="icons/mass.png" title="Mass" /> 3/s — Built by <a href="SSA0001">Drone</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:
@@ -142,12 +142,16 @@ Recall aircraft to nearest air staging facility for refueling and repairs" /></t
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/SBOOtheTacticalBomb01/SBOOtheTacticalBomb01_proj.bp><code>SBOOtheTacticalBomb01</code></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>240 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>240 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>2.5</td>
+            <td> <span title="0.05 km, 0.03 mi">2.5 (50 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -159,11 +163,11 @@ Recall aircraft to nearest air staging facility for refueling and repairs" /></t
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>40</td>
+            <td> <span title="800 m, 0.50 mi">40 (0.8 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 2.0s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+            <td>Once every 1.0s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Flags:</strong></td>
@@ -182,7 +186,7 @@ Recall aircraft to nearest air staging facility for refueling and repairs" /></t
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>1</td>
+            <td> <span title="0.02 km, 0.01 mi">1 (20 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -200,11 +204,11 @@ Recall aircraft to nearest air staging facility for refueling and repairs" /></t
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 5 kills gives: <img src="icons/health.png" title="Health" /> +125
-2. 10 kills gives: <img src="icons/health.png" title="Health" /> +250
-3. 15 kills gives: <img src="icons/health.png" title="Health" /> +375
-4. 20 kills gives: <img src="icons/health.png" title="Health" /> +500
-5. 25 kills gives: <img src="icons/health.png" title="Health" /> +625
+1. 5 kills gives: <img src="icons/health.png" title="Health" /> +50
+2. 10 kills gives: <img src="icons/health.png" title="Health" /> +100
+3. 15 kills gives: <img src="icons/health.png" title="Health" /> +150
+4. 20 kills gives: <img src="icons/health.png" title="Health" /> +200
+5. 25 kills gives: <img src="icons/health.png" title="Health" /> +250
 
 <table align="center">
 <td width="1215px">Categories : 

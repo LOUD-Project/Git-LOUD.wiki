@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Thanatos unit icon" src="icons/units/XSBSSG02_icon.png" />Thanatos<br />Experimental Squareshield & Storage
+                <img align="left" src="icons/units/XSBSSG02_icon.png" title="Thanatos unit icon" /><img align="right" src="icons/strategicicons/icon_structure4_shield_rest.png" title="icon_structure4_shield" />Thanatos<br />Experimental Squareshield & Storage
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>xsbssg02</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/LOUD_Units/mods/LOUD Unit Additions/units/XSBSSG02/XSBSSG02_unit.bp"><code>xsbssg02</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Seraphim</td>
+            <td><a href="_categories.SERAPHIM">Seraphim</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -40,9 +40,13 @@
         </tr>
         <tr>
             <td align="right"><strong>Shield radius:</strong></td>
-            <td>55</td>
+            <td> <span title="1100 m, 0.68 mi">55 (1.1 km)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Population cost:</strong></td>
+            <td><img src="icons/tank.png" title="Unit" /> 5</td>
+        </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
             <td><img src="icons/energy.png" title="Energy" /> 200000</td>
@@ -53,7 +57,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>19147</td>
+            <td>20000 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr>
             <td align="right"><strong>Maintenance cost:</strong></td>
@@ -66,11 +70,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -107,10 +111,10 @@ This unit has no categories to define common builders, however the build descrip
 This unit counts as `SIZE16` for adjacency effects from other structures. This theoretically means that it can be surrounded by exactly 16 structures the size of a standard tech 1 power generator, which is accurate; meaning it can get the maximum intended buff effects. 
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 10:38 ‒ <img src="icons/energy.png" title="Energy" /> 313/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Upgrade from <a href="XSBSSG01">Experimental Squareshield</a>
-* <img src="icons/time.png" title="Time" /> 06:22 ‒ <img src="icons/energy.png" title="Energy" /> 522/s ‒ <img src="icons/mass.png" title="Mass" /> 29/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 21:16 ‒ <img src="icons/energy.png" title="Energy" /> 157/s ‒ <img src="icons/mass.png" title="Mass" /> 9/s — Built by <a href="SSA0001">Drone</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 11:06 ‒ <img src="icons/energy.png" title="Energy" /> 300/s ‒ <img src="icons/mass.png" title="Mass" /> 17/s — Upgrade from <a href="XSBSSG01">Experimental Squareshield</a>
+* <img src="icons/time.png" title="Time" /> 06:40 ‒ <img src="icons/energy.png" title="Energy" /> 500/s ‒ <img src="icons/mass.png" title="Mass" /> 28/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 22:13 ‒ <img src="icons/energy.png" title="Energy" /> 150/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="SSA0001">Drone</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:

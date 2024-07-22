@@ -1,4 +1,4 @@
-Units with the <code>AEON</code> category.
+193 units have the <code>AEON</code> category.
 <table>
     <tr>
         <td><a href="BAL0110"><img src="icons/units/BAL0110_icon.png" width="21px" /></a></td>
@@ -316,7 +316,7 @@ Units with the <code>AEON</code> category.
         <td><a href="SAB5210"><img src="icons/units/SAB5210_icon.png" width="21px" /></a></td>
         <td><code>sab5210</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAB5210">Tech 2 Medium Wall Segment</a></td>
+        <td><a href="SAB5210">Tech 2 Quad Medium Wall Segment</a></td>
     </tr>
     <tr>
         <td><a href="SAB9201"><img src="icons/units/SAB9201_icon.png" width="21px" /></a></td>
@@ -649,6 +649,12 @@ Units with the <code>AEON</code> category.
         <td><a href="LAB2320">Zion: Tech 3 Barrage Artillery</a></td>
     </tr>
     <tr>
+        <td><a href="SAA0313"><img src="icons/units/SAA0313_icon.png" width="21px" /></a></td>
+        <td><code>saa0313</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SAA0313">Helios: Tech 3 Penetration Fighter</a></td>
+    </tr>
+    <tr>
         <td><a href="SAA0314"><img src="icons/units/SAA0314_icon.png" width="21px" /></a></td>
         <td><code>saa0314</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
@@ -683,6 +689,12 @@ Units with the <code>AEON</code> category.
         <td><code>sab3301</code></td>
         <td><a href="BrewLAN Bletchley Park"><img src="icons/mods/brewlan-bletchley-park.png" width="21px" /></a></td>
         <td><a href="SAB3301">Heimdallr: Tech 3 Omni Sensor Array</a></td>
+    </tr>
+    <tr>
+        <td><a href="SAB4401"><img src="icons/units/SAB4401_icon.png" width="21px" /></a></td>
+        <td><code>sab4401</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SAB4401">Pillar of Prominence: Tech 3 Heavy Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="SAB5301"><img src="icons/units/SAB5301_icon.png" width="21px" /></a></td>
@@ -832,7 +844,7 @@ Units with the <code>AEON</code> category.
         <td><a href="UAB3104"><img src="icons/units/UAB3104_icon.png" width="21px" /></a></td>
         <td><code>uab3104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAB3104">Oculus: Tech 3 Omni Sensor Array</a></td>
+        <td><a href="UAB3104">Tech 3 Omni Sensor Array</a></td>
     </tr>
     <tr>
         <td><a href="UAB3105"><img src="icons/units/UAB3105_icon.png" width="21px" /></a></td>
@@ -982,37 +994,31 @@ Units with the <code>AEON</code> category.
         <td><a href="BAL0401"><img src="icons/units/BAL0401_icon.png" width="21px" /></a></td>
         <td><code>bal0401</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BAL0401">Inquisitor: Experimental Heavy Siege Bot</a></td>
+        <td><a href="BAL0401">Inquisitor: Experimental Heavy Siege Bot (Siege)</a></td>
     </tr>
     <tr>
         <td><a href="BAL0402"><img src="icons/units/BAL0402_icon.png" width="21px" /></a></td>
         <td><code>bal0402</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BAL0402">Genesis: Experimental Medium Assault Hover-Tank</a></td>
+        <td><a href="BAL0402">Genesis: Experimental Medium Assault Hover-Tank (Siege)</a></td>
     </tr>
     <tr>
         <td><a href="BAL0403"><img src="icons/units/BAL0403_icon.png" width="21px" /></a></td>
         <td><code>bal0403</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BAL0403">Interrogater: Experimental Medium Sniper Bot</a></td>
-    </tr>
-    <tr>
-        <td><a href="BROT3HAM"><img src="icons/units/BROT3HAM_icon.png" width="21px" /></a></td>
-        <td><code>brot3ham</code></td>
-        <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BROT3HAM">Ezriel: Experimental Light Battle Mech</a></td>
+        <td><a href="BAL0403">Interrogater: Experimental Medium Sniper Bot (Sniper)</a></td>
     </tr>
     <tr>
         <td><a href="BROT3NCM"><img src="icons/units/BROT3NCM_icon.png" width="21px" /></a></td>
         <td><code>brot3ncm</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BROT3NCM">Eliash: Experimental Heavy Assault Mech</a></td>
+        <td><a href="BROT3NCM">Eliash: Experimental Heavy Assault Mech (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BROT3SHBM"><img src="icons/units/BROT3SHBM_icon.png" width="21px" /></a></td>
         <td><code>brot3shbm</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BROT3SHBM">Elias: Experimental Medium Assault Mech</a></td>
+        <td><a href="BROT3SHBM">Elias: Experimental Medium Assault Mech (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BROT3SHPD"><img src="icons/units/BROT3SHPD_icon.png" width="21px" /></a></td>
@@ -1024,7 +1030,7 @@ Units with the <code>AEON</code> category.
         <td><a href="SAA0306"><img src="icons/units/SAA0306_icon.png" width="21px" /></a></td>
         <td><code>saa0306</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAA0306">Solaris: Heavy Air Transport</a></td>
+        <td><a href="SAA0306">Solaris: Experimental Air Transport (Transport)</a></td>
     </tr>
     <tr>
         <td><a href="SAB0401"><img src="icons/units/SAB0401_icon.png" width="21px" /></a></td>
@@ -1033,28 +1039,22 @@ Units with the <code>AEON</code> category.
         <td><a href="SAB0401">Independence Engine: Experimental Air Factory</a></td>
     </tr>
     <tr>
-        <td><a href="SAB4401"><img src="icons/units/SAB4401_icon.png" width="21px" /></a></td>
-        <td><code>sab4401</code></td>
-        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAB4401">Pillar of Prominence: Experimental Shield Generator</a></td>
-    </tr>
-    <tr>
         <td><a href="SAL0401"><img src="icons/units/SAL0401_icon.png" width="21px" /></a></td>
         <td><code>sal0401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAL0401">Absolution: Experimental Siege Tank</a></td>
+        <td><a href="SAL0401">Absolution: Experimental Siege Tank (Artillery)</a></td>
     </tr>
     <tr>
         <td><a href="SAS0401"><img src="icons/units/SAS0401_icon.png" width="21px" /></a></td>
         <td><code>sas0401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAS0401">Deluge Class: Experimental Light Battlecruiser</a></td>
+        <td><a href="SAS0401">Deluge Class: Experimental Light Battlecruiser (Bombardment)</a></td>
     </tr>
     <tr>
         <td><a href="UAA0310"><img src="icons/units/UAA0310_icon.png" width="21px" /></a></td>
         <td><code>uaa0310</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAA0310">CZAR: Experimental Aircraft Carrier</a></td>
+        <td><a href="UAA0310">CZAR: Experimental Aircraft Carrier (Direct Strike)</a></td>
     </tr>
     <tr>
         <td><a href="UAB0305"><img src="icons/units/UAB0305_icon.png" width="21px" /></a></td>
@@ -1084,13 +1084,13 @@ Units with the <code>AEON</code> category.
         <td><a href="UAL0401"><img src="icons/units/UAL0401_icon.png" width="21px" /></a></td>
         <td><code>ual0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAL0401">Galactic Colossus: Experimental Heavy Assault Bot</a></td>
+        <td><a href="UAL0401">Galactic Colossus: Experimental Heavy Assault Bot (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="UAL0402"><img src="icons/units/UAL0402_icon.png" width="21px" /></a></td>
         <td><code>ual0402</code></td>
         <td><a href="4th Dimension Units for LOUD"><img src="icons/mods/4th-dimension-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="UAL0402">Overlord: Experimental Medium Assault Bot</a></td>
+        <td><a href="UAL0402">Overlord: Experimental Medium Assault Bot (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="UALX401"><img src="icons/units/UALX401_icon.png" width="21px" /></a></td>
@@ -1102,7 +1102,7 @@ Units with the <code>AEON</code> category.
         <td><a href="UAS0401"><img src="icons/units/UAS0401_icon.png" width="21px" /></a></td>
         <td><code>uas0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0401">Tempest: Experimental Heavy Battleship/Submarine</a></td>
+        <td><a href="UAS0401">Tempest: Experimental Heavy Battleship/Submarine (Support)</a></td>
     </tr>
     <tr>
         <td><a href="VAB2302"><img src="icons/units/VAB2302_icon.png" width="21px" /></a></td>
@@ -1114,19 +1114,19 @@ Units with the <code>AEON</code> category.
         <td><a href="WAL0401"><img src="icons/units/WAL0401_icon.png" width="21px" /></a></td>
         <td><code>wal0401</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WAL0401">Universal Colossus: Experimental Heavy Assault Bot</a></td>
+        <td><a href="WAL0401">Universal Colossus: Experimental Heavy Assault Bot (Brawler)</a></td>
     </tr>
     <tr>
         <td><a href="WAL4404"><img src="icons/units/WAL4404_icon.png" width="21px" /></a></td>
         <td><code>wal4404</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WAL4404">Maruda: Experimental Light Assault Bot</a></td>
+        <td><a href="WAL4404">Maruda: Experimental Light Assault Bot (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="WEL0405"><img src="icons/units/WEL0405_icon.png" width="21px" /></a></td>
         <td><code>wel0405</code></td>
         <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
-        <td><a href="WEL0405">King Kraptor: Experimental Ultra Heavy Assault Bot</a></td>
+        <td><a href="WEL0405">King Kraptor: Experimental Ultra Heavy Assault Bot (Brawler)</a></td>
     </tr>
     <tr>
         <td><a href="XAB1401"><img src="icons/units/XAB1401_icon.png" width="21px" /></a></td>

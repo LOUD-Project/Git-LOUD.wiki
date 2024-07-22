@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Ezriel unit icon" src="icons/units/BROT3HAM_icon.png" />Ezriel<br />Experimental Light Battle Mech
+                <img align="left" src="icons/units/BROT3HAM_icon.png" title="Ezriel unit icon" /><img align="right" src="icons/strategicicons/icon_seabed4_directfire_rest.png" title="icon_seabed4_directfire" />Ezriel<br />Experimental Light Battle Mech
             </th>
         </tr>
     </thead>
@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Aeon</td>
+            <td><a href="_categories.AEON">Aeon</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -36,6 +36,10 @@
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
+            <td align="right"><strong>Population cost:</strong></td>
+            <td><img src="icons/tank.png" title="Unit" /> 3</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Energy cost:</strong></td>
             <td><img src="icons/energy.png" title="Energy" /> 130000</td>
         </tr>
@@ -50,11 +54,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>32</td>
+            <td> <span title="640 m, 0.40 mi">32 (0.64 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>21</td>
+            <td> <span title="0.42 km, 0.26 mi">21 (420 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -63,7 +67,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>3.2</td>
+            <td> <span title="230 km/h, 143 mph">3.2 (64 m/s)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -124,12 +128,16 @@ The following orders can be issued to the unit:
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#brot-3m-lproj"><code>BROT3MLproj</code></a></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Damage:</strong></td>
             <td>200 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>3</td>
+            <td> <span title="0.06 km, 0.04 mi">3 (60 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -141,11 +149,11 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>58</td>
+            <td> <span title="1160 m, 0.72 mi">58 (1.16 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Min range:</strong></td>
-            <td>12</td>
+            <td> <span title="0.24 km, 0.15 mi">12 (240 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -163,6 +171,10 @@ The following orders can be issued to the unit:
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#brot-3h-tproj"><code>BROT3HTproj</code></a></td>
+        </tr>
+        <tr>
             <td align="right"><strong>DPS estimate:</strong></td>
             <td>462 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
         </tr>
@@ -172,7 +184,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>1.5</td>
+            <td> <span title="0.03 km, 0.02 mi">1.5 (30 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -184,7 +196,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>40</td>
+            <td> <span title="800 m, 0.50 mi">40 (0.8 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -200,6 +212,10 @@ The following orders can be issued to the unit:
         <tr>
             <td align="right"><strong>Target type:</strong></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface, Low-Altidude Anti-Air)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/ADFLaserLight02/ADFLaserLight02_proj.bp><code>ADFLaserLight02</code></td>
         </tr>
         <tr>
             <td align="right"><strong>DPS estimate:</strong></td>
@@ -223,7 +239,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>34</td>
+            <td> <span title="680 m, 0.42 mi">34 (0.68 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>

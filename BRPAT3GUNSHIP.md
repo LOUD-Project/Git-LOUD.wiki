@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Ia-Usla unit icon" src="icons/units/BRPAT3GUNSHIP_icon.png" />Ia-Usla<br />Tech 3 Heavy Gunship
+                <img align="left" src="icons/units/BRPAT3GUNSHIP_icon.png" title="Ia-Usla unit icon" /><img align="right" src="icons/strategicicons/icon_gunship3_directfire_rest.png" title="icon_gunship3_directfire" />Ia-Usla<br />Tech 3 Heavy Gunship
             </th>
         </tr>
     </thead>
@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Seraphim</td>
+            <td><a href="_categories.SERAPHIM">Seraphim</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -54,11 +54,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>32</td>
+            <td> <span title="640 m, 0.40 mi">32 (0.64 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Flags:</strong></td>
@@ -71,7 +71,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>7</td>
+            <td> <span title="504 km/h, 313 mph">7 (140 m/s)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Fuel:</strong></td>
@@ -151,12 +151,16 @@ Recall aircraft to nearest air staging facility for refueling and repairs" /></t
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/SDFTauCannon01/SDFTauCannon01_proj.bp><code>SDFTauCannon01</code></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Damage:</strong></td>
             <td>50 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>1</td>
+            <td> <span title="0.02 km, 0.01 mi">1 (20 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -168,7 +172,7 @@ Recall aircraft to nearest air staging facility for refueling and repairs" /></t
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>32</td>
+            <td> <span title="640 m, 0.40 mi">32 (0.64 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
@@ -191,6 +195,10 @@ Recall aircraft to nearest air staging facility for refueling and repairs" /></t
             <td><code>RULEWTT_Unit</code><br />(Anti-Air)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#saa-losaare-auto-cannon-01"><code>SAALosaareAutoCannon01</code></a></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Damage:</strong></td>
             <td>12 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
         </tr>
@@ -208,7 +216,7 @@ Recall aircraft to nearest air staging facility for refueling and repairs" /></t
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>34</td>
+            <td> <span title="680 m, 0.42 mi">34 (0.68 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
@@ -231,7 +239,7 @@ Recall aircraft to nearest air staging facility for refueling and repairs" /></t
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>3</td>
+            <td> <span title="0.06 km, 0.04 mi">3 (60 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>

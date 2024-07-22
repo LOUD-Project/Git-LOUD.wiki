@@ -45,8 +45,23 @@
 </brewwikimodinfobox>
 <brewwikileadtext>
 
-***LOUD*** is by Sprouto and the LOUD team. </brewwikileadtext>
+***LOUD*** is by Sprouto and the LOUD team. 
+<brewwikitoc>
+
+<details>
+<summary>Contents</summary>
+
+1. – <a href="#units">Units</a>
+    * – <a href="#uef">UEF</a>
+    * – <a href="#aeon">Aeon</a>
+    * – <a href="#cybran">Cybran</a>
+    * – <a href="#seraphim">Seraphim</a>
+</details>
+</brewwikitoc>
+</brewwikileadtext>
 <brewwikimodunits>
+
+## Units
 *LOUD* contains the following units:
 
 ### UEF
@@ -103,12 +118,12 @@
     <tr>
         <td><a href="UEB2204"><img src="icons/units/UEB2204_icon.png" title="Tech 2 Anti-Air Flak Artillery" width="64px" /></a></td>
         <td><a href="UEB2303"><img src="icons/units/UEB2303_icon.png" title="Tech 2 Artillery Installation" width="64px" /></a></td>
+        <td><a href="UEM0006"><img src="icons/units/UEM0006_icon.png" title="Tech 2 Wall Section" width="64px" /></a></td>
         <td><a href="UEB2205"><img src="icons/units/UEB2205_icon.png" title="Tech 2 Torpedo Launcher" width="64px" /></a></td>
         <td><a href="UEB4202"><img src="icons/units/UEB4202_icon.png" title="Tech 2 Shield Generator" width="64px" /></a></td>
         <td><a href="UEB2108"><img src="icons/units/UEB2108_icon.png" title="Tech 2 Tactical Missile Launcher" width="64px" /></a></td>
         <td><a href="UEB4201"><img src="icons/units/UEB4201_icon.png" title="Tech 2 Tactical Missile Defense" width="64px" /></a></td>
         <td><a href="UEB5202"><img src="icons/units/UEB5202_icon.png" title="Tech 2 Air Staging Facility" width="64px" /></a></td>
-        <td><a href="UEM0006"><img src="icons/units/UEM0006_icon.png" title="Tech 2 Wall Section" width="64px" /></a></td>
     </tr>
     <tr>
         <td><a href="UEB3201"><img src="icons/units/UEB3201_icon.png" title="Tech 2 Radar System" width="64px" /></a></td>
@@ -116,7 +131,7 @@
         <td><a href="UEB4203"><img src="icons/units/UEB4203_icon.png" title="Tech 2 Stealth Field Generator" width="64px" /></a></td>
         <td><a href="UEL0208"><img src="icons/units/UEL0208_icon.png" title="Tech 2 Engineer" width="64px" /></a></td>
         <td><a href="XEL0209"><img src="icons/units/XEL0209_icon.png" title="Tech 2 Field Engineer" width="64px" /></a></td>
-        <td><a href="DEA0202"><img src="icons/units/DEA0202_icon.png" title="Tech 2 Fighter/Bomber" width="64px" /></a></td>
+        <td><a href="DEA0202"><img src="icons/units/DEA0202_icon.png" title="Tech 2 Fighter" width="64px" /></a></td>
         <td><a href="DEL0204"><img src="icons/units/DEL0204_icon.png" title="Tech 2 Gatling Bot" width="64px" /></a></td>
         <td><a href="UEA0204"><img src="icons/units/UEA0204_icon.png" title="Tech 2 Torpedo Bomber" width="64px" /></a></td>
     </tr>
@@ -187,8 +202,8 @@
         <td><img src="icons/T4.png" title="T4" /></td>
         <td><a href="SEB1401"><img src="icons/units/SEB1401_icon.png" title="Experimental Resource Generator" width="64px" /></a></td>
         <td><a href="UEB2401"><img src="icons/units/UEB2401_icon.png" title="Experimental Artillery" width="64px" /></a></td>
-        <td><a href="UEL0401"><img src="icons/units/UEL0401_icon.png" title="Experimental Heavy Mobile Artillery Platform" width="64px" /></a></td>
-        <td><a href="UES0401"><img src="icons/units/UES0401_icon.png" title="Experimental Aircraft Carrier" width="64px" /></a></td>
+        <td><a href="UEL0401"><img src="icons/units/UEL0401_icon.png" title="Experimental Heavy Mobile Artillery Platform (Support)" width="64px" /></a></td>
+        <td><a href="UES0401"><img src="icons/units/UES0401_icon.png" title="Experimental Aircraft Carrier (Support)" width="64px" /></a></td>
     </tr>
     <tr>
         <td></td>
@@ -247,14 +262,14 @@
     <tr>
         <td><a href="UAB2204"><img src="icons/units/UAB2204_icon.png" title="Tech 2 Anti-Air Flak Artillery" width="64px" /></a></td>
         <td><a href="UAB2303"><img src="icons/units/UAB2303_icon.png" title="Tech 2 Artillery Installation" width="64px" /></a></td>
+        <td><a href="UAM0004"><img src="icons/units/UAM0004_icon.png" title="Tech 2 Wall Section" width="64px" /></a></td>
         <td><a href="UAB2205"><img src="icons/units/UAB2205_icon.png" title="Tech 2 Torpedo Launcher" width="64px" /></a></td>
         <td><a href="UAB4202"><img src="icons/units/UAB4202_icon.png" title="Tech 2 Shield Generator" width="64px" /></a></td>
         <td><a href="UAB2108"><img src="icons/units/UAB2108_icon.png" title="Tech 2 Tactical Missile Launcher" width="64px" /></a></td>
         <td><a href="UAB4201"><img src="icons/units/UAB4201_icon.png" title="Tech 2 Tactical Missile Defense" width="64px" /></a></td>
-        <td><a href="UAB5202"><img src="icons/units/UAB5202_icon.png" title="Tech 2 Air Staging Facility" width="64px" /></a></td>
     </tr>
     <tr>
-        <td><a href="UAM0004"><img src="icons/units/UAM0004_icon.png" title="Tech 2 Wall Section" width="64px" /></a></td>
+        <td><a href="UAB5202"><img src="icons/units/UAB5202_icon.png" title="Tech 2 Air Staging Facility" width="64px" /></a></td>
         <td><a href="UAB3201"><img src="icons/units/UAB3201_icon.png" title="Tech 2 Radar System" width="64px" /></a></td>
         <td><a href="UAB3202"><img src="icons/units/UAB3202_icon.png" title="Tech 2 Sonar System" width="64px" /></a></td>
         <td><a href="UAB4203"><img src="icons/units/UAB4203_icon.png" title="Tech 2 Stealth Field Generator" width="64px" /></a></td>
@@ -329,9 +344,9 @@
         <td><img src="icons/T4.png" title="T4" /></td>
         <td><a href="XAB1401"><img src="icons/units/XAB1401_icon.png" title="Experimental Resource Generator" width="64px" /></a></td>
         <td><a href="XAB2307"><img src="icons/units/XAB2307_icon.png" title="Rapid-Fire Artillery Installation" width="64px" /></a></td>
-        <td><a href="UAL0401"><img src="icons/units/UAL0401_icon.png" title="Experimental Heavy Assault Bot" width="64px" /></a></td>
-        <td><a href="UAA0310"><img src="icons/units/UAA0310_icon.png" title="Experimental Aircraft Carrier" width="64px" /></a></td>
-        <td><a href="UAS0401"><img src="icons/units/UAS0401_icon.png" title="Experimental Heavy Battleship/Submarine" width="64px" /></a></td>
+        <td><a href="UAL0401"><img src="icons/units/UAL0401_icon.png" title="Experimental Heavy Assault Bot (Assault)" width="64px" /></a></td>
+        <td><a href="UAA0310"><img src="icons/units/UAA0310_icon.png" title="Experimental Aircraft Carrier (Direct Strike)" width="64px" /></a></td>
+        <td><a href="UAS0401"><img src="icons/units/UAS0401_icon.png" title="Experimental Heavy Battleship/Submarine (Support)" width="64px" /></a></td>
     </tr>
     <tr>
         <td></td>
@@ -392,16 +407,16 @@
     <tr>
         <td><a href="URB2204"><img src="icons/units/URB2204_icon.png" title="Tech 2 Anti-Air Flak Artillery" width="64px" /></a></td>
         <td><a href="URB2303"><img src="icons/units/URB2303_icon.png" title="Tech 2 Artillery Installation" width="64px" /></a></td>
+        <td><a href="URM0004"><img src="icons/units/URM0004_icon.png" title="Tech 2 Wall Section" width="64px" /></a></td>
         <td><a href="URB2205"><img src="icons/units/URB2205_icon.png" title="Tech 2 Torpedo Launcher" width="64px" /></a></td>
         <td><a href="URB4202"><img src="icons/units/URB4202_icon.png" title="Tech 2 Shield Generator" width="64px" /></a></td>
         <td><a href="URB4204"><img src="icons/units/URB4204_icon.png" title="Tech 2 Shield Generator" width="64px" /></a></td>
         <td><a href="URB4206"><img src="icons/units/URB4206_icon.png" title="Tech 2 Shield Generator" width="64px" /></a></td>
         <td><a href="URB2108"><img src="icons/units/URB2108_icon.png" title="Tech 2 Tactical Missile Launcher" width="64px" /></a></td>
-        <td><a href="URB4201"><img src="icons/units/URB4201_icon.png" title="Tech 2 Tactical Missile Defense" width="64px" /></a></td>
     </tr>
     <tr>
+        <td><a href="URB4201"><img src="icons/units/URB4201_icon.png" title="Tech 2 Tactical Missile Defense" width="64px" /></a></td>
         <td><a href="URB5202"><img src="icons/units/URB5202_icon.png" title="Tech 2 Air Staging Facility" width="64px" /></a></td>
-        <td><a href="URM0004"><img src="icons/units/URM0004_icon.png" title="Tech 2 Wall Section" width="64px" /></a></td>
         <td><a href="URB3201"><img src="icons/units/URB3201_icon.png" title="Tech 2 Radar System" width="64px" /></a></td>
         <td><a href="URB3202"><img src="icons/units/URB3202_icon.png" title="Tech 2 Sonar System" width="64px" /></a></td>
         <td><a href="URB4203"><img src="icons/units/URB4203_icon.png" title="Tech 2 Stealth Field Generator" width="64px" /></a></td>
@@ -442,13 +457,13 @@
         <td><a href="URB1302"><img src="icons/units/URB1302_icon.png" title="Tech 3 Mass Extractor" width="64px" /></a></td>
         <td><a href="URB1303"><img src="icons/units/URB1303_icon.png" title="Tech 3 Mass Fabricator" width="64px" /></a></td>
         <td><a href="URB1301"><img src="icons/units/URB1301_icon.png" title="Tech 3 Power Generator" width="64px" /></a></td>
-        <td><a href="URB2304"><img src="icons/units/URB2304_icon.png" title="Tech 3 Anti-Air SAM Launcher" width="64px" /></a></td>
+        <td><a href="URB4207"><img src="icons/units/URB4207_icon.png" title="Tech 3 Shield Generator" width="64px" /></a></td>
     </tr>
     <tr>
+        <td><a href="URB2304"><img src="icons/units/URB2304_icon.png" title="Tech 3 Anti-Air SAM Launcher" width="64px" /></a></td>
         <td><a href="URB3304"><img src="icons/units/URB3304_icon.png" title="Tech 3 Heavy AA Flak Artillery" width="64px" /></a></td>
         <td><a href="URB2302"><img src="icons/units/URB2302_icon.png" title="Tech 3 Heavy Artillery Installation" width="64px" /></a></td>
         <td><a href="XRB2308"><img src="icons/units/XRB2308_icon.png" title="Tech 3 Torpedo Ambushing System" width="64px" /></a></td>
-        <td><a href="URB4207"><img src="icons/units/URB4207_icon.png" title="Tech 3 Shield Generator" width="64px" /></a></td>
         <td><a href="URB2305"><img src="icons/units/URB2305_icon.png" title="Tech 3 Strategic Missile Launcher" width="64px" /></a></td>
         <td><a href="URB4302"><img src="icons/units/URB4302_icon.png" title="Tech 3 Strategic Missile Defense" width="64px" /></a></td>
         <td><a href="URS0305"><img src="icons/units/URS0305_icon.png" title="Tech 3 Sonar Platform" width="64px" /></a></td>
@@ -484,10 +499,10 @@
     <tr>
         <td><img src="icons/T4.png" title="T4" /></td>
         <td><a href="SRB1401"><img src="icons/units/SRB1401_icon.png" title="Experimental Resource Generator" width="64px" /></a></td>
-        <td><a href="URL0402"><img src="icons/units/URL0402_icon.png" title="Experimental Medium Spiderbot" width="64px" /></a></td>
-        <td><a href="XRL0403"><img src="icons/units/XRL0403_icon.png" title="Experimental Heavy Assault Megabot" width="64px" /></a></td>
+        <td><a href="URL0402"><img src="icons/units/URL0402_icon.png" title="Experimental Medium Spiderbot (Raider)" width="64px" /></a></td>
+        <td><a href="XRL0403"><img src="icons/units/XRL0403_icon.png" title="Experimental Heavy Assault Megabot (Assault)" width="64px" /></a></td>
         <td><a href="URL0401"><img src="icons/units/URL0401_icon.png" title="Experimental Mobile Rapid-Fire Artillery" width="64px" /></a></td>
-        <td><a href="URA0401"><img src="icons/units/URA0401_icon.png" title="Experimental Heavy Gunship" width="64px" /></a></td>
+        <td><a href="URA0401"><img src="icons/units/URA0401_icon.png" title="Experimental Heavy Gunship (Raider)" width="64px" /></a></td>
     </tr>
     <tr>
         <td></td>
@@ -544,12 +559,12 @@
     </tr>
     <tr>
         <td><a href="XSB2303"><img src="icons/units/XSB2303_icon.png" title="Tech 2 Artillery Installation" width="64px" /></a></td>
+        <td><a href="XSM0001"><img src="icons/units/XSM0001_icon.png" title="Tech 2 Wall Section" width="64px" /></a></td>
         <td><a href="XSB2205"><img src="icons/units/XSB2205_icon.png" title="Tech 2 Torpedo Launcher" width="64px" /></a></td>
         <td><a href="XSB4202"><img src="icons/units/XSB4202_icon.png" title="Tech 2 Shield Generator" width="64px" /></a></td>
         <td><a href="XSB2108"><img src="icons/units/XSB2108_icon.png" title="Tech 2 Tactical Missile Launcher" width="64px" /></a></td>
         <td><a href="XSB4201"><img src="icons/units/XSB4201_icon.png" title="Tech 2 Tactical Missile Defense" width="64px" /></a></td>
         <td><a href="XSB5202"><img src="icons/units/XSB5202_icon.png" title="Tech 2 Air Staging Beacon" width="64px" /></a></td>
-        <td><a href="XSM0001"><img src="icons/units/XSM0001_icon.png" title="Tech 2 Wall Section" width="64px" /></a></td>
         <td><a href="XSB3201"><img src="icons/units/XSB3201_icon.png" title="Tech 2 Radar System" width="64px" /></a></td>
     </tr>
     <tr>
@@ -615,8 +630,8 @@
         <td><a href="SSB1401"><img src="icons/units/SSB1401_icon.png" title="Experimental Resource Generator" width="64px" /></a></td>
         <td><a href="XSB2401"><img src="icons/units/XSB2401_icon.png" title="Experimental Missile Launcher" width="64px" /></a></td>
         <td><a href="XSL0402"><img src="icons/units/XSL0402_icon.png" title="Unidentified Residual Energy Signature" width="64px" /></a></td>
-        <td><a href="XSL0401"><img src="icons/units/XSL0401_icon.png" title="Experimental Heavy Assault Bot" width="64px" /></a></td>
-        <td><a href="XSA0402"><img src="icons/units/XSA0402_icon.png" title="Experimental Heavy Bomber" width="64px" /></a></td>
+        <td><a href="XSL0401"><img src="icons/units/XSL0401_icon.png" title="Experimental Heavy Assault Bot (Assault)" width="64px" /></a></td>
+        <td><a href="XSA0402"><img src="icons/units/XSA0402_icon.png" title="Experimental Heavy Bomber (Bomber)" width="64px" /></a></td>
     </tr>
     <tr>
         <td></td>
@@ -624,3 +639,6 @@
     </tr>
 </table>
 </brewwikimodunits>
+
+<brewwikimergeunits>
+</brewwikimergeunits>

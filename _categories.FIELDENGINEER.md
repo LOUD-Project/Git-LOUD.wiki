@@ -1,4 +1,4 @@
-Units with the <code>FIELDENGINEER</code> category.
+14 units have the <code>FIELDENGINEER</code> category.
 <table>
     <tr>
         <td><a href="SEL0119"><img src="icons/units/SEL0119_icon.png" width="21px" /></a></td>
@@ -82,6 +82,6 @@ Units with the <code>FIELDENGINEER</code> category.
         <td><a href="SSL0403"><img src="icons/units/SSL0403_icon.png" width="21px" /></a></td>
         <td><code>ssl0403</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSL0403">Iyadesu: Experimental Reconstruction Engineer</a></td>
+        <td><a href="SSL0403">Iyadesu: Experimental Reconstruction Engineer (Technology Reclaimer)</a></td>
     </tr>
 </table>

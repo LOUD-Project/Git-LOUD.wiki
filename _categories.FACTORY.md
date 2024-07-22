@@ -1,4 +1,4 @@
-Units with the <code>FACTORY</code> category.
+72 units have the <code>FACTORY</code> category.
 <table>
     <tr>
         <td><a href="SAB9101"><img src="icons/units/SAB9101_icon.png" width="21px" /></a></td>
@@ -388,7 +388,7 @@ Units with the <code>FACTORY</code> category.
         <td><a href="UAA0310"><img src="icons/units/UAA0310_icon.png" width="21px" /></a></td>
         <td><code>uaa0310</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAA0310">CZAR: Experimental Aircraft Carrier</a></td>
+        <td><a href="UAA0310">CZAR: Experimental Aircraft Carrier (Direct Strike)</a></td>
     </tr>
     <tr>
         <td><a href="UAB0305"><img src="icons/units/UAB0305_icon.png" width="21px" /></a></td>
@@ -400,7 +400,7 @@ Units with the <code>FACTORY</code> category.
         <td><a href="UAS0401"><img src="icons/units/UAS0401_icon.png" width="21px" /></a></td>
         <td><code>uas0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAS0401">Tempest: Experimental Heavy Battleship/Submarine</a></td>
+        <td><a href="UAS0401">Tempest: Experimental Heavy Battleship/Submarine (Support)</a></td>
     </tr>
     <tr>
         <td><a href="UEB0305"><img src="icons/units/UEB0305_icon.png" width="21px" /></a></td>
@@ -412,13 +412,13 @@ Units with the <code>FACTORY</code> category.
         <td><a href="UEL0401"><img src="icons/units/UEL0401_icon.png" width="21px" /></a></td>
         <td><code>uel0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0401">Fatboy: Experimental Heavy Mobile Artillery Platform</a></td>
+        <td><a href="UEL0401">Fatboy: Experimental Heavy Mobile Artillery Platform (Support)</a></td>
     </tr>
     <tr>
         <td><a href="UES0401"><img src="icons/units/UES0401_icon.png" width="21px" /></a></td>
         <td><code>ues0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0401">Atlantis: Experimental Aircraft Carrier</a></td>
+        <td><a href="UES0401">Atlantis: Experimental Aircraft Carrier (Support)</a></td>
     </tr>
     <tr>
         <td><a href="URB0305"><img src="icons/units/URB0305_icon.png" width="21px" /></a></td>

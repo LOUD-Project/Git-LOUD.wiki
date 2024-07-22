@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Luminesc unit icon" src="icons/units/UABSSG02_icon.png" />Luminesc<br />Experimental Squareshield & Storage
+                <img align="left" src="icons/units/UABSSG02_icon.png" title="Luminesc unit icon" /><img align="right" src="icons/strategicicons/icon_structure4_shield_rest.png" title="icon_structure4_shield" />Luminesc<br />Experimental Squareshield & Storage
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>uabssg02</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/LOUD_Units/mods/LOUD Unit Additions/units/UABSSG02/UABSSG02_unit.bp"><code>uabssg02</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Aeon</td>
+            <td><a href="_categories.AEON">Aeon</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -40,9 +40,13 @@
         </tr>
         <tr>
             <td align="right"><strong>Shield radius:</strong></td>
-            <td>48</td>
+            <td> <span title="960 m, 0.60 mi">48 (0.96 km)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Population cost:</strong></td>
+            <td><img src="icons/tank.png" title="Unit" /> 5</td>
+        </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
             <td><img src="icons/energy.png" title="Energy" /> 280820</td>
@@ -53,7 +57,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>18250</td>
+            <td>28082 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr>
             <td align="right"><strong>Maintenance cost:</strong></td>
@@ -66,11 +70,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -84,7 +88,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 1350<br /><img src="icons/mass.png" title="Mass" /> 1378.62</td>
+            <td><img src="icons/health.png" title="Health" /> 1350<br /><img src="icons/mass.png" title="Mass" /> 919.08<br /><img src="icons/energy.png" title="Energy" /> 8424.6</td>
         </tr>
     </tbody>
 </table>
@@ -107,10 +111,10 @@ This unit has no categories to define common builders, however the build descrip
 This unit counts as `SIZE16` for adjacency effects from other structures. This theoretically means that it can be surrounded by exactly 16 structures the size of a standard tech 1 power generator, which is accurate; meaning it can get the maximum intended buff effects. 
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 10:08 ‒ <img src="icons/energy.png" title="Energy" /> 462/s ‒ <img src="icons/mass.png" title="Mass" /> 25/s — Upgrade from <a href="UABSSG01">Experimental Squareshield</a>
-* <img src="icons/time.png" title="Time" /> 06:05 ‒ <img src="icons/energy.png" title="Energy" /> 769/s ‒ <img src="icons/mass.png" title="Mass" /> 42/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 20:16 ‒ <img src="icons/energy.png" title="Energy" /> 231/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="SSA0001">Drone</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 15:36 ‒ <img src="icons/energy.png" title="Energy" /> 300/s ‒ <img src="icons/mass.png" title="Mass" /> 16/s — Upgrade from <a href="UABSSG01">Experimental Squareshield</a>
+* <img src="icons/time.png" title="Time" /> 09:21 ‒ <img src="icons/energy.png" title="Energy" /> 500/s ‒ <img src="icons/mass.png" title="Mass" /> 27/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 31:12 ‒ <img src="icons/energy.png" title="Energy" /> 150/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="SSA0001">Drone</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:

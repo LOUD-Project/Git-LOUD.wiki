@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Heth-Athala unit icon" src="icons/units/BRPEXPD_icon.png" />Heth-Athala<br />Experimental Multirole Point Defense
+                <img align="left" src="icons/units/BRPEXPD_icon.png" title="Heth-Athala unit icon" /><img align="right" src="icons/strategicicons/icon_structure4_directfire_rest.png" title="icon_structure4_directfire" />Heth-Athala<br />Experimental Multirole Point Defense
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>brpexpd</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/TotalMayhem/mods/TotalMayhem/units/BRPEXPD/BRPEXPD_unit.bp"><code>brpexpd</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Seraphim</td>
+            <td><a href="_categories.SERAPHIM">Seraphim</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -36,6 +36,10 @@
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
+            <td align="right"><strong>Population cost:</strong></td>
+            <td><img src="icons/tank.png" title="Unit" /> 4</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Energy cost:</strong></td>
             <td><img src="icons/energy.png" title="Energy" /> 95000</td>
         </tr>
@@ -45,16 +49,16 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>8250 (<a href="#construction">Details</a>)</td>
+            <td>9500 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>42</td>
+            <td> <span title="880 m, 0.55 mi">44 (0.88 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -72,7 +76,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 16650<br /><img src="icons/mass.png" title="Mass" /> 7087.5<br /><img src="icons/energy.png" title="Energy" /> 25650</td>
+            <td><img src="icons/health.png" title="Health" /> 16650<br /><img src="icons/mass.png" title="Mass" /> 4725<br /><img src="icons/energy.png" title="Energy" /> 25650</td>
         </tr>
     </tbody>
 </table>
@@ -104,12 +108,12 @@ The build description for this unit is:
 This unit counts as `SIZE8` for adjacency effects from other structures. This theoretically means that it can be surrounded by exactly 8 structures the size of a standard tech 1 power generator, which is accurate; meaning it can get the maximum intended buff effects. 
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 02:17 ‒ <img src="icons/energy.png" title="Energy" /> 691/s ‒ <img src="icons/mass.png" title="Mass" /> 64/s — Built by <a href="XSL0301">Tech 3 Support Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 02:45 ‒ <img src="icons/energy.png" title="Energy" /> 576/s ‒ <img src="icons/mass.png" title="Mass" /> 53/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 09:10 ‒ <img src="icons/energy.png" title="Energy" /> 173/s ‒ <img src="icons/mass.png" title="Mass" /> 16/s — Built by <a href="SSA0001">Drone</a>
-* <img src="icons/time.png" title="Time" /> 13:45 ‒ <img src="icons/energy.png" title="Energy" /> 115/s ‒ <img src="icons/mass.png" title="Mass" /> 11/s — Built by <a href="ESL0001">Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 13:45 ‒ <img src="icons/energy.png" title="Energy" /> 115/s ‒ <img src="icons/mass.png" title="Mass" /> 11/s — Built by <a href="XSL0001">Armored Command Unit</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 02:38 ‒ <img src="icons/energy.png" title="Energy" /> 600/s ‒ <img src="icons/mass.png" title="Mass" /> 55/s — Built by <a href="XSL0301">Tech 3 Support Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 03:10 ‒ <img src="icons/energy.png" title="Energy" /> 500/s ‒ <img src="icons/mass.png" title="Mass" /> 46/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 10:33 ‒ <img src="icons/energy.png" title="Energy" /> 150/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="SSA0001">Drone</a>
+* <img src="icons/time.png" title="Time" /> 15:50 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 9/s — Built by <a href="ESL0001">Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 15:50 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 9/s — Built by <a href="XSL0001">Armored Command Unit</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:
@@ -129,16 +133,12 @@ The following orders can be issued to the unit:
             <td><code>RULEWTT_Unit</code><error:Weapon hits high alt air and other stuff></td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>1133 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>340 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>340 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>0</td>
+            <td> <span title="0.03 km, 0.02 mi">1.5 (30 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -146,11 +146,11 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
-            <td><code>Normal</code></td>
+            <td><code>ShieldMult1.1</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>90</td>
+            <td> <span title="1840 m, 1.14 mi">92 (1.84 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -158,7 +158,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Firing cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 750 (250/s for 3.0s)</td>
+            <td><img src="icons/energy.png" title="Energy" /> 2100 (525/s for 4s)</td>
         </tr>
     </table>
 </p>
@@ -173,7 +173,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>6</td>
+            <td> <span title="0.12 km, 0.07 mi">6 (120 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -191,11 +191,21 @@ The following orders can be issued to the unit:
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 20 kills gives: <img src="icons/health.png" title="Health" /> +1850 (+15/s)
-2. 40 kills gives: <img src="icons/health.png" title="Health" /> +3700 (+30/s)
-3. 60 kills gives: <img src="icons/health.png" title="Health" /> +5550 (+45/s)
-4. 80 kills gives: <img src="icons/health.png" title="Health" /> +7400 (+60/s)
-5. 100 kills gives: <img src="icons/health.png" title="Health" /> +9250 (+75/s)
+1. 20 kills gives: <img src="icons/health.png" title="Health" /> +740 (+15/s)
+    *  Energy weapon: 0.96
+    *  Vision radius: 2
+2. 40 kills gives: <img src="icons/health.png" title="Health" /> +1480 (+30/s)
+    *  Energy weapon: 0.92
+    *  Vision radius: 3
+3. 60 kills gives: <img src="icons/health.png" title="Health" /> +2220 (+45/s)
+    *  Energy weapon: 0.88
+    *  Vision radius: 4
+4. 80 kills gives: <img src="icons/health.png" title="Health" /> +2960 (+60/s)
+    *  Energy weapon: 0.84
+    *  Vision radius: 5
+5. 100 kills gives: <img src="icons/health.png" title="Health" /> +3700 (+75/s)
+    *  Energy weapon: 0.8
+    *  Vision radius: 6
 
 <table align="center">
 <td width="1215px">Categories : 

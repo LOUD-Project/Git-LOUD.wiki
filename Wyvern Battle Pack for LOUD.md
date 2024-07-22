@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Version:</strong></td>
-            <td>1.0</td>
+            <td>6.3</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
@@ -51,9 +51,24 @@
 
 ***Wyvern Battle Pack for LOUD*** is a mod by Brandon Potter. Its mod menu description is:
 <blockquote>Selected Wyvern Battle Pack units for The LOUD Project</blockquote>
+
+<brewwikitoc>
+
+<details>
+<summary>Contents</summary>
+
+1. – <a href="#units">Units</a>
+    * – <a href="#uef">UEF</a>
+    * – <a href="#aeon">Aeon</a>
+    * – <a href="#cybran">Cybran</a>
+    * – <a href="#seraphim">Seraphim</a>
+</details>
+</brewwikitoc>
 </brewwikileadtext>
 <brewwikimodunits>
-Version 1.0 contains the following units:
+
+## Units
+Version 6.3 contains the following units:
 
 ### UEF
 <table>
@@ -74,9 +89,9 @@ Version 1.0 contains the following units:
     <tr>
         <td><img src="icons/T4.png" title="T4" /></td>
         <td><a href="WEB0404"><img src="icons/units/WEB0404_icon.png" title="Naval Defense Firestation" width="64px" /></a></td>
-        <td><a href="WEL4404"><img src="icons/units/WEL4404_icon.png" title="Experimental Medium Assault Mech" width="64px" /></a></td>
-        <td><a href="WEL0401"><img src="icons/units/WEL0401_icon.png" title="Experimental Assault Artillery Platform" width="64px" /></a></td>
-        <td><a href="WEL0416"><img src="icons/units/WEL0416_icon.png" title="Experimental Regenerative Ultra Heavy Assault Mech" width="64px" /></a></td>
+        <td><a href="WEL4404"><img src="icons/units/WEL4404_icon.png" title="Experimental Medium Assault Mech (Raider)" width="64px" /></a></td>
+        <td><a href="WEL0401"><img src="icons/units/WEL0401_icon.png" title="Experimental Assault Artillery Platform (Artillery)" width="64px" /></a></td>
+        <td><a href="WEL0416"><img src="icons/units/WEL0416_icon.png" title="Experimental Regenerative Ultra Heavy Assault Mech (Brawler)" width="64px" /></a></td>
     </tr>
 </table>
 
@@ -88,8 +103,8 @@ Version 1.0 contains the following units:
     </tr>
     <tr>
         <td><img src="icons/T4.png" title="T4" /></td>
-        <td><a href="WAL4404"><img src="icons/units/WAL4404_icon.png" title="Experimental Light Assault Bot" width="64px" /></a></td>
-        <td><a href="WAL0401"><img src="icons/units/WAL0401_icon.png" title="Experimental Heavy Assault Bot" width="64px" /></a></td>
+        <td><a href="WAL4404"><img src="icons/units/WAL4404_icon.png" title="Experimental Light Assault Bot (Assault)" width="64px" /></a></td>
+        <td><a href="WAL0401"><img src="icons/units/WAL0401_icon.png" title="Experimental Heavy Assault Bot (Brawler)" width="64px" /></a></td>
     </tr>
 </table>
 
@@ -102,13 +117,13 @@ Version 1.0 contains the following units:
     <tr>
         <td><img src="icons/T3.png" title="T3" /></td>
         <td><a href="WRL0305"><img src="icons/units/WRL0305_icon.png" title="Tech 3 Sniper Bot" width="64px" /></a></td>
-        <td><a href="WRL0301"><img src="icons/units/WRL0301_icon.png" title="Tech 3 Heavy Amphibious Stealth Tank" width="64px" /></a></td>
+        <td><a href="WRL0301"><img src="icons/units/WRL0301_icon.png" title="Tech 3 Amphibious Stealth Tank" width="64px" /></a></td>
         <td><a href="WRL0309"><img src="icons/units/WRL0309_icon.png" title="Tech 3 Mobile Anti-Air Tank" width="64px" /></a></td>
     </tr>
     <tr>
         <td><img src="icons/T4.png" title="T4" /></td>
-        <td><a href="WRL1466"><img src="icons/units/WRL1466_icon.png" title="Experimental Ultra Heavy Assault Roachbot" width="64px" /></a></td>
-        <td><a href="WRA0401"><img src="icons/units/WRA0401_icon.png" title="Experimental Ultra Heavy Siege-Assault Gunship" width="64px" /></a></td>
+        <td><a href="WRL1466"><img src="icons/units/WRL1466_icon.png" title="Experimental Heavy Assault Roachbot (Raider)" width="64px" /></a></td>
+        <td><a href="WRA0401"><img src="icons/units/WRA0401_icon.png" title="Experimental Siege-Assault Gunship (Gunship)" width="64px" /></a></td>
     </tr>
 </table>
 
@@ -125,7 +140,10 @@ Version 1.0 contains the following units:
     </tr>
     <tr>
         <td><img src="icons/T4.png" title="T4" /></td>
-        <td><a href="WSL0404"><img src="icons/units/WSL0404_icon.png" title="Experimental Light Mobile Artillery" width="64px" /></a></td>
+        <td><a href="WSL0404"><img src="icons/units/WSL0404_icon.png" title="Experimental Light Mobile Artillery (Artillery)" width="64px" /></a></td>
     </tr>
 </table>
 </brewwikimodunits>
+
+<brewwikimergeunits>
+</brewwikimergeunits>

@@ -4,7 +4,12 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Iaathanahee unit icon" src="icons/units/SSB4401_Small_icon.png" />Iaathanahee<br />Experimental Shield Drone
+                <img align="left" src="icons/units/SSB4401_Small_icon.png" title="Iaathanahee unit icon" /><img align="right" src="icons/strategicicons/icon_gunship_shield_rest.png" title="icon_gunship_shield" />Iaathanahee<br />Experimental Shield Drone
+            </th>
+        </tr>
+        <tr>
+            <th colspan="2">
+                <a href="images/units/SSB4401_Small.jpg"><img src="images/units/SSB4401_Small.jpg" width="256px" /></a>
             </th>
         </tr>
     </thead>
@@ -15,11 +20,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>ssb4401_small</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/BrewLAN_LOUD/mods/BrewLAN_LOUD/units/SSB4401/SSB4401_Small_unit.bp"><code>ssb4401_small</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Seraphim</td>
+            <td><a href="_categories.SERAPHIM">Seraphim</a></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -36,13 +41,17 @@
         </tr>
         <tr>
             <td align="right"><strong>Shield radius:</strong></td>
-            <td>13</td>
+            <td> <span title="0.26 km, 0.16 mi">13 (260 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Flags:</strong></td>
             <td>Unselectable</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Population cost:</strong></td>
+            <td><img src="icons/tank.png" title="Unit" /> 0</td>
+        </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
             <td><img src="icons/energy.png" title="Energy" /> 0</td>
@@ -58,11 +67,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -71,7 +80,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>4</td>
+            <td> <span title="288 km/h, 179 mph">4 (80 m/s)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Elevation:</strong></td>

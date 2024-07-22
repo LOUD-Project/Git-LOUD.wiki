@@ -1,4 +1,4 @@
-Units with the <code>UEF</code> category.
+214 units have the <code>UEF</code> category.
 <table>
     <tr>
         <td><a href="BRNT1EXPD"><img src="icons/units/BRNT1EXPD_icon.png" width="21px" /></a></td>
@@ -160,7 +160,7 @@ Units with the <code>UEF</code> category.
         <td><a href="UEB3101"><img src="icons/units/UEB3101_icon.png" width="21px" /></a></td>
         <td><code>ueb3101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB3101">Tech 1 Radar System</a></td>
+        <td><a href="UEB3101">SA2 - 2000: Tech 1 Radar System</a></td>
     </tr>
     <tr>
         <td><a href="UEB3102"><img src="icons/units/UEB3102_icon.png" width="21px" /></a></td>
@@ -172,7 +172,7 @@ Units with the <code>UEF</code> category.
         <td><a href="UEB5101"><img src="icons/units/UEB5101_icon.png" width="21px" /></a></td>
         <td><code>ueb5101</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB5101">Calcicrete: Tech 1 Wall Section</a></td>
+        <td><a href="UEB5101">Tech 1 Wall Section</a></td>
     </tr>
     <tr>
         <td><a href="UEL0101"><img src="icons/units/UEL0101_icon.png" width="21px" /></a></td>
@@ -292,7 +292,7 @@ Units with the <code>UEF</code> category.
         <td><a href="DEA0202"><img src="icons/units/DEA0202_icon.png" width="21px" /></a></td>
         <td><code>dea0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="DEA0202">Janus: Tech 2 Fighter/Bomber</a></td>
+        <td><a href="DEA0202">Janus: Tech 2 Fighter</a></td>
     </tr>
     <tr>
         <td><a href="DEL0204"><img src="icons/units/DEL0204_icon.png" width="21px" /></a></td>
@@ -311,6 +311,12 @@ Units with the <code>UEF</code> category.
         <td><code>sea0211</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
         <td><a href="SEA0211">Tornado: Tech 2 Tactical Bomber</a></td>
+    </tr>
+    <tr>
+        <td><a href="SEA0212"><img src="icons/units/SEA0212_icon.png" width="21px" /></a></td>
+        <td><code>sea0212</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SEA0212">Raptor: Tech 2 Combat Fighter</a></td>
     </tr>
     <tr>
         <td><a href="SEB1201"><img src="icons/units/SEB1201_icon.png" width="21px" /></a></td>
@@ -334,7 +340,7 @@ Units with the <code>UEF</code> category.
         <td><a href="SEB5210"><img src="icons/units/SEB5210_icon.png" width="21px" /></a></td>
         <td><code>seb5210</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEB5210">General Destruction Impasse: Tech 2 Medium Wall Segment</a></td>
+        <td><a href="SEB5210">Tech 2 Quad Medium Wall Segment</a></td>
     </tr>
     <tr>
         <td><a href="SEB9201"><img src="icons/units/SEB9201_icon.png" width="21px" /></a></td>
@@ -538,7 +544,7 @@ Units with the <code>UEF</code> category.
         <td><a href="UEM0006"><img src="icons/units/UEM0006_icon.png" width="21px" /></a></td>
         <td><code>uem0006</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEM0006">Calcicrete 2.0: Tech 2 Wall Section</a></td>
+        <td><a href="UEM0006">Tech 2 Wall Section</a></td>
     </tr>
     <tr>
         <td><a href="UES0201"><img src="icons/units/UES0201_icon.png" width="21px" /></a></td>
@@ -730,7 +736,7 @@ Units with the <code>UEF</code> category.
         <td><a href="SEB4303"><img src="icons/units/SEB4303_icon.png" width="21px" /></a></td>
         <td><code>seb4303</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEB4303">Recoil: Tech 3 Artillery Defense Grid</a></td>
+        <td><a href="SEB4303">Recoil: Tech 3 Artillery Defense Shield</a></td>
     </tr>
     <tr>
         <td><a href="SEB5310"><img src="icons/units/SEB5310_icon.png" width="21px" /></a></td>
@@ -898,7 +904,7 @@ Units with the <code>UEF</code> category.
         <td><a href="UEB3104"><img src="icons/units/UEB3104_icon.png" width="21px" /></a></td>
         <td><code>ueb3104</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEB3104">Tech 3 Omni Sensor Array</a></td>
+        <td><a href="UEB3104">SA2 - 2000: Tech 3 Omni Sensor Array</a></td>
     </tr>
     <tr>
         <td><a href="UEB3105"><img src="icons/units/UEB3105_icon.png" width="21px" /></a></td>
@@ -988,7 +994,7 @@ Units with the <code>UEF</code> category.
         <td><a href="UES0305"><img src="icons/units/UES0305_icon.png" width="21px" /></a></td>
         <td><code>ues0305</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0305">Tech 3 Sonar Platform</a></td>
+        <td><a href="UES0305">SA2 - 2000: Tech 3 Sonar Platform</a></td>
     </tr>
     <tr>
         <td><a href="WEB4301"><img src="icons/units/WEB4301_icon.png" width="21px" /></a></td>
@@ -1090,43 +1096,37 @@ Units with the <code>UEF</code> category.
         <td><a href="BEA0402"><img src="icons/units/BEA0402_icon.png" width="21px" /></a></td>
         <td><code>bea0402</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BEA0402">Citadel Mk.2: Citadel II Aerial Fortress</a></td>
+        <td><a href="BEA0402">Citadel Mk.2: Citadel II Aerial Fortress (Defense)</a></td>
     </tr>
     <tr>
         <td><a href="BEA0403"><img src="icons/units/BEA0403_icon.png" width="21px" /></a></td>
         <td><code>bea0403</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BEA0403">Citadel Mk.1: Citadel I Aerial Fortress</a></td>
+        <td><a href="BEA0403">Citadel Mk.1: Citadel I Aerial Fortress (Defense)</a></td>
     </tr>
     <tr>
         <td><a href="BEL0402"><img src="icons/units/BEL0402_icon.png" width="21px" /></a></td>
         <td><code>bel0402</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BEL0402">Goliath: Ultra Heavy Assault Bot</a></td>
+        <td><a href="BEL0402">Goliath: Ultra Heavy Assault Bot (Brawler)</a></td>
     </tr>
     <tr>
         <td><a href="BES0402"><img src="icons/units/BES0402_icon.png" width="21px" /></a></td>
         <td><code>bes0402</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BES0402">Conquest Class: Experimental Battleship</a></td>
+        <td><a href="BES0402">Conquest Class: Experimental Battleship (Battleship)</a></td>
     </tr>
     <tr>
         <td><a href="BRNT3BLASP"><img src="icons/units/BRNT3BLASP_icon.png" width="21px" /></a></td>
         <td><code>brnt3blasp</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRNT3BLASP">Blood Asp: Experimental Medium Assault Mech</a></td>
-    </tr>
-    <tr>
-        <td><a href="BRNT3OW"><img src="icons/units/BRNT3OW_icon.png" width="21px" /></a></td>
-        <td><code>brnt3ow</code></td>
-        <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRNT3OW">Owens: Experimental Light Support Mech</a></td>
+        <td><a href="BRNT3BLASP">Blood Asp: Experimental Medium Assault Mech (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BRNT3SHBM"><img src="icons/units/BRNT3SHBM_icon.png" width="21px" /></a></td>
         <td><code>brnt3shbm</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRNT3SHBM">Mayhem: Experimental Heavy Battle Mech</a></td>
+        <td><a href="BRNT3SHBM">Mayhem: Experimental Heavy Battle Mech (Brawler)</a></td>
     </tr>
     <tr>
         <td><a href="BRNT3SHPD"><img src="icons/units/BRNT3SHPD_icon.png" width="21px" /></a></td>
@@ -1135,16 +1135,10 @@ Units with the <code>UEF</code> category.
         <td><a href="BRNT3SHPD">Blockhouse: Heavy Fortification</a></td>
     </tr>
     <tr>
-        <td><a href="LEA0401"><img src="icons/units/LEA0401_icon.png" width="21px" /></a></td>
-        <td><code>lea0401</code></td>
-        <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
-        <td><a href="LEA0401">Lucidity: Experimental Medium Fighter/Bomber</a></td>
-    </tr>
-    <tr>
         <td><a href="SEA0401"><img src="icons/units/SEA0401_icon.png" width="21px" /></a></td>
         <td><code>sea0401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEA0401">AC-500 Centurion: Experimental Medium AA Gunship</a></td>
+        <td><a href="SEA0401">AC-500 Centurion: Experimental Medium AA Gunship (Gunship)</a></td>
     </tr>
     <tr>
         <td><a href="SEB0401"><img src="icons/units/SEB0401_icon.png" width="21px" /></a></td>
@@ -1186,7 +1180,7 @@ Units with the <code>UEF</code> category.
         <td><a href="SEB4401"><img src="icons/units/SEB4401_icon.png" width="21px" /></a></td>
         <td><code>seb4401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEB4401">BFS - Nullifier: Experimental Shield Generator</a></td>
+        <td><a href="SEB4401">BFS - Nullifier: Heavy Shield Generator</a></td>
     </tr>
     <tr>
         <td><a href="SEL3401"><img src="icons/units/SEL3401_icon.png" width="21px" /></a></td>
@@ -1228,19 +1222,19 @@ Units with the <code>UEF</code> category.
         <td><a href="UEL0401"><img src="icons/units/UEL0401_icon.png" width="21px" /></a></td>
         <td><code>uel0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEL0401">Fatboy: Experimental Heavy Mobile Artillery Platform</a></td>
+        <td><a href="UEL0401">Fatboy: Experimental Heavy Mobile Artillery Platform (Support)</a></td>
     </tr>
     <tr>
         <td><a href="UEL0402"><img src="icons/units/UEL0402_icon.png" width="21px" /></a></td>
         <td><code>uel0402</code></td>
         <td><a href="4th Dimension Units for LOUD"><img src="icons/mods/4th-dimension-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="UEL0402">Rampage: Experimental Light Assault Mech</a></td>
+        <td><a href="UEL0402">Rampage: Experimental Light Assault Mech (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="UES0401"><img src="icons/units/UES0401_icon.png" width="21px" /></a></td>
         <td><code>ues0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UES0401">Atlantis: Experimental Aircraft Carrier</a></td>
+        <td><a href="UES0401">Atlantis: Experimental Aircraft Carrier (Support)</a></td>
     </tr>
     <tr>
         <td><a href="VEB2302"><img src="icons/units/VEB2302_icon.png" width="21px" /></a></td>
@@ -1258,31 +1252,25 @@ Units with the <code>UEF</code> category.
         <td><a href="WEL0401"><img src="icons/units/WEL0401_icon.png" width="21px" /></a></td>
         <td><code>wel0401</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WEL0401">Wyvern: Experimental Assault Artillery Platform</a></td>
+        <td><a href="WEL0401">Wyvern: Experimental Assault Artillery Platform (Artillery)</a></td>
     </tr>
     <tr>
         <td><a href="WEL0416"><img src="icons/units/WEL0416_icon.png" width="21px" /></a></td>
         <td><code>wel0416</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WEL0416">Dragonite: Experimental Regenerative Ultra Heavy Assault Mech</a></td>
+        <td><a href="WEL0416">Dragonite: Experimental Regenerative Ultra Heavy Assault Mech (Brawler)</a></td>
     </tr>
     <tr>
         <td><a href="WEL4404"><img src="icons/units/WEL4404_icon.png" width="21px" /></a></td>
         <td><code>wel4404</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WEL4404">Star Adder: Experimental Medium Assault Mech</a></td>
-    </tr>
-    <tr>
-        <td><a href="BEB0001"><img src="icons/units/BEB0001_icon.png" width="21px" /></a></td>
-        <td><code>beb0001</code></td>
-        <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BEB0001">Citadel II Airpad</a></td>
+        <td><a href="WEL4404">Star Adder: Experimental Medium Assault Mech (Raider)</a></td>
     </tr>
     <tr>
         <td><a href="EEA0002"><img src="icons/units/EEA0002_icon.png" width="21px" /></a></td>
         <td><code>eea0002</code></td>
         <td><a href="BlackOps Adv Command Units for LOUD"><img src="icons/mods/blackops-adv-command-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="EEA0002">Spy Satellite</a></td>
+        <td><a href="EEA0002">Recon Satellite</a></td>
     </tr>
     <tr>
         <td><a href="EEL0001"><img src="icons/units/EEL0001_icon.png" width="21px" /></a></td>

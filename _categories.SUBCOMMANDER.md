@@ -1,4 +1,4 @@
-Units with the <code>SUBCOMMANDER</code> category.
+4 units have the <code>SUBCOMMANDER</code> category.
 <table>
     <tr>
         <td><a href="UAL0301"><img src="icons/units/UAL0301_icon.png" width="21px" /></a></td>

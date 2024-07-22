@@ -19,7 +19,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Version:</strong></td>
-            <td>1</td>
+            <td>6.3</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><strong>Unit counts:</strong></td></tr>
@@ -51,16 +51,31 @@
 
 ***BlackOps Adv Command Units for LOUD*** is a mod by Exavier Macbeth. Its mod menu description is:
 <blockquote>Redesigns ACU Upgrades for More Options. Increases ACUs power to experimental levels as upgraded.</blockquote>
+
+<brewwikitoc>
+
+<details>
+<summary>Contents</summary>
+
+1. – <a href="#units">Units</a>
+    * – <a href="#uef">UEF</a>
+    * – <a href="#aeon">Aeon</a>
+    * – <a href="#cybran">Cybran</a>
+    * – <a href="#seraphim">Seraphim</a>
+</details>
+</brewwikitoc>
 </brewwikileadtext>
 <brewwikimodunits>
-Version 1 contains the following units:
+
+## Units
+Version 6.3 contains the following units:
 
 ### UEF
 <table>
     <tr>
         <td></td>
         <td><a href="EEL0001"><img src="icons/units/EEL0001_icon.png" title="Armored Command Unit" width="64px" /></a></td>
-        <td><a href="EEA0002"><img src="icons/units/EEA0002_icon.png" title="Spy Satellite" width="64px" /></a></td>
+        <td><a href="EEA0002"><img src="icons/units/EEA0002_icon.png" title="Recon Satellite" width="64px" /></a></td>
     </tr>
 </table>
 
@@ -88,3 +103,6 @@ Version 1 contains the following units:
     </tr>
 </table>
 </brewwikimodunits>
+
+<brewwikimergeunits>
+</brewwikimergeunits>

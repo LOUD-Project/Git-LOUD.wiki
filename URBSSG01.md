@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="ED-X unit icon" src="icons/units/URBSSG01_icon.png" />ED-X<br />Experimental Squareshield
+                <img align="left" src="icons/units/URBSSG01_icon.png" title="ED-X unit icon" /><img align="right" src="icons/strategicicons/icon_structure4_shield_rest.png" title="icon_structure4_shield" />ED-X<br />Experimental Squareshield
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>urbssg01</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/LOUD_Units/mods/LOUD Unit Additions/units/URBSSG01/URBSSG01_unit.bp"><code>urbssg01</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Cybran</td>
+            <td><a href="_categories.CYBRAN">Cybran</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -40,9 +40,13 @@
         </tr>
         <tr>
             <td align="right"><strong>Shield radius:</strong></td>
-            <td>50</td>
+            <td> <span title="1000 m, 0.62 mi">50 (1 km)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Population cost:</strong></td>
+            <td><img src="icons/tank.png" title="Unit" /> 10</td>
+        </tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
             <td><img src="icons/energy.png" title="Energy" /> 400000</td>
@@ -53,7 +57,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>18500 (<a href="#construction">Details</a>)</td>
+            <td>40000 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr>
             <td align="right"><strong>Maintenance cost:</strong></td>
@@ -66,11 +70,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -100,9 +104,10 @@ The build description for this unit is:
 
 1. – <a href="#abilities">Abilities</a>
 2. – <a href="#adjacency">Adjacency</a>
-3. – <a href="#construction">Construction</a>
-4. – <a href="#order-capabilities">Order capabilities</a>
-5. – <a href="#engineering">Engineering</a>
+3. – <a href="#balance">Balance</a>
+4. – <a href="#construction">Construction</a>
+5. – <a href="#order-capabilities">Order capabilities</a>
+6. – <a href="#engineering">Engineering</a>
 </details>
 
 ### Abilities
@@ -113,13 +118,58 @@ The build description for this unit is:
 ### Adjacency
 This unit counts as `SIZE16` for adjacency effects from other structures. This theoretically means that it can be surrounded by exactly 16 structures the size of a standard tech 1 power generator, which is accurate; meaning it can get the maximum intended buff effects. 
 
-### Construction
+### Balance
+This unit has the folloing blueprint merge affecting it:
+<details>
+<summary>From <i>LOUD Integrated Storage</i></summary>
+<p>
+    <table>
+        <tr><td align="center" colspan="2"><b>Economy</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Rate</strong></td>
+            <td>25</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Buildable<br />Category</strong></td>
+            <td><code>urbssg02</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Rebuild Bonus<br />Ids</strong></td>
+            <td>
+<code>urbssg01</code><br /><code>urbssg02</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>General</b></td></tr>
+        <tr>
+            <td align="right"><strong>Cap Cost</strong></td>
+            <td>10</td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Command Caps</b></td></tr>
+        <tr>
+            <td align="right"><strong>RULEUCC Pause</strong></td>
+            <td><code>true</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>RULEUCC Stop</strong></td>
+            <td><code>true</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Upgrades To</strong></td>
+            <td>urbssg02</td>
+        </tr>
+    </table>
+</p>
+</details>
 
-* <img src="icons/time.png" title="Time" /> 05:08 ‒ <img src="icons/energy.png" title="Energy" /> 1297/s ‒ <img src="icons/mass.png" title="Mass" /> 73/s — Built by <a href="URL0301">Tech 3 Support Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 06:10 ‒ <img src="icons/energy.png" title="Energy" /> 1081/s ‒ <img src="icons/mass.png" title="Mass" /> 61/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 20:33 ‒ <img src="icons/energy.png" title="Energy" /> 324/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="SSA0001">Drone</a>
-* <img src="icons/time.png" title="Time" /> 30:50 ‒ <img src="icons/energy.png" title="Energy" /> 216/s ‒ <img src="icons/mass.png" title="Mass" /> 12/s — Built by <a href="ERL0001">Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 30:50 ‒ <img src="icons/energy.png" title="Energy" /> 216/s ‒ <img src="icons/mass.png" title="Mass" /> 12/s — Built by <a href="URL0001">Armored Command Unit</a>
+
+### Construction
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 11:06 ‒ <img src="icons/energy.png" title="Energy" /> 600/s ‒ <img src="icons/mass.png" title="Mass" /> 34/s — Built by <a href="URL0301">Tech 3 Support Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 13:20 ‒ <img src="icons/energy.png" title="Energy" /> 500/s ‒ <img src="icons/mass.png" title="Mass" /> 28/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 44:26 ‒ <img src="icons/energy.png" title="Energy" /> 150/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="SSA0001">Drone</a>
+* <img src="icons/time.png" title="Time" /> 1:06:40 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 6/s — Built by <a href="ERL0001">Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 1:06:40 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 6/s — Built by <a href="URL0001">Armored Command Unit</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:

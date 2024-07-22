@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Mite unit icon" src="icons/units/BRMT1BT_icon.png" />Mite<br />Tech 1 Amphibious Tank
+                <img align="left" src="icons/units/BRMT1BT_icon.png" title="Mite unit icon" /><img align="right" src="icons/strategicicons/icon_seabed1_directfire_rest.png" title="icon_seabed1_directfire" />Mite<br />Tech 1 Amphibious Tank
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>brmt1bt</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/TotalMayhem/mods/TotalMayhem/units/BRMT1BT/BRMT1BT_unit.bp"><code>brmt1bt</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Cybran</td>
+            <td><a href="_categories.CYBRAN">Cybran</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -45,16 +45,16 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>425 (<a href="#construction">Details</a>)</td>
+            <td>340 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>20</td>
+            <td> <span title="0.40 km, 0.25 mi">20 (400 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.24 km, 0.15 mi">12 (240 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -63,7 +63,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>2.5</td>
+            <td> <span title="180 km/h, 112 mph">2.5 (50 m/s)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Transport class:</strong></td>
@@ -76,7 +76,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 202.5<br /><img src="icons/mass.png" title="Mass" /> 68.85<br /><img src="icons/energy.png" title="Energy" /> 162</td>
+            <td><img src="icons/health.png" title="Health" /> 202.5<br /><img src="icons/mass.png" title="Mass" /> 45.9<br /><img src="icons/energy.png" title="Energy" /> 162</td>
         </tr>
     </tbody>
 </table>
@@ -97,13 +97,13 @@ The build description for this unit is:
 </details>
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 00:10 ‒ <img src="icons/energy.png" title="Energy" /> 56/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="URB0101">Tech 1 Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:06 ‒ <img src="icons/energy.png" title="Energy" /> 99/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="URB0201">Tech 2 Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:04 ‒ <img src="icons/energy.png" title="Energy" /> 141/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="URB0301">Tech 3 Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:02 ‒ <img src="icons/energy.png" title="Energy" /> 226/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="URB0304">Tech 3 Quantum Gateway</a>
-* <img src="icons/time.png" title="Time" /> 00:08 ‒ <img src="icons/energy.png" title="Energy" /> 71/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 00:28 ‒ <img src="icons/energy.png" title="Energy" /> 21/s ‒ <img src="icons/mass.png" title="Mass" /> 3/s — Built by <a href="SSA0001">Drone</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 00:08 ‒ <img src="icons/energy.png" title="Energy" /> 71/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="URB0101">Tech 1 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:04 ‒ <img src="icons/energy.png" title="Energy" /> 124/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="URB0201">Tech 2 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:03 ‒ <img src="icons/energy.png" title="Energy" /> 176/s ‒ <img src="icons/mass.png" title="Mass" /> 25/s — Built by <a href="URB0301">Tech 3 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:02 ‒ <img src="icons/energy.png" title="Energy" /> 282/s ‒ <img src="icons/mass.png" title="Mass" /> 40/s — Built by <a href="URB0304">Tech 3 Quantum Gateway</a>
+* <img src="icons/time.png" title="Time" /> 00:06 ‒ <img src="icons/energy.png" title="Energy" /> 88/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 00:22 ‒ <img src="icons/energy.png" title="Energy" /> 26/s ‒ <img src="icons/mass.png" title="Mass" /> 4/s — Built by <a href="SSA0001">Drone</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:
@@ -129,12 +129,12 @@ Load into or onto another unit" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>40 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/CDFLaserHeavy01/CDFLaserHeavy01_proj.bp><code>CDFLaserHeavy01</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>40 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>40 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
@@ -146,7 +146,7 @@ Load into or onto another unit" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>22</td>
+            <td> <span title="0.48 km, 0.30 mi">24 (480 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -160,11 +160,11 @@ Load into or onto another unit" /></td>
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 3 kills gives: <img src="icons/health.png" title="Health" /> +22.5
-2. 6 kills gives: <img src="icons/health.png" title="Health" /> +45
-3. 9 kills gives: <img src="icons/health.png" title="Health" /> +67.5
-4. 12 kills gives: <img src="icons/health.png" title="Health" /> +90
-5. 15 kills gives: <img src="icons/health.png" title="Health" /> +112.5
+1. 3 kills gives: <img src="icons/health.png" title="Health" /> +9
+2. 6 kills gives: <img src="icons/health.png" title="Health" /> +18
+3. 9 kills gives: <img src="icons/health.png" title="Health" /> +27
+4. 12 kills gives: <img src="icons/health.png" title="Health" /> +36
+5. 15 kills gives: <img src="icons/health.png" title="Health" /> +45
 
 <table align="center">
 <td width="1215px">Categories : 

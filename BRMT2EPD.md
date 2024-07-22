@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Anode unit icon" src="icons/units/BRMT2EPD_icon.png" />Anode<br />Tech 2 Adv. Shielded PD/AA
+                <img align="left" src="icons/units/BRMT2EPD_icon.png" title="Anode unit icon" /><img align="right" src="icons/strategicicons/icon_structure2_directfire_rest.png" title="icon_structure2_directfire" />Anode<br />Tech 2 Adv. Shielded PD/AA
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>brmt2epd</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/TotalMayhem/mods/TotalMayhem/units/BRMT2EPD/BRMT2EPD_unit.bp"><code>brmt2epd</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Cybran</td>
+            <td><a href="_categories.CYBRAN">Cybran</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -40,7 +40,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Shield radius:</strong></td>
-            <td>1.4</td>
+            <td> <span title="0.03 km, 0.02 mi">1.4 (28 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -62,11 +62,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>34</td>
+            <td> <span title="720 m, 0.45 mi">36 (0.72 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -84,7 +84,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 2160<br /><img src="icons/mass.png" title="Mass" /> 1620<br /><img src="icons/energy.png" title="Energy" /> 10395</td>
+            <td><img src="icons/health.png" title="Health" /> 2160<br /><img src="icons/mass.png" title="Mass" /> 972<br /><img src="icons/energy.png" title="Energy" /> 8910</td>
         </tr>
     </tbody>
 </table>
@@ -108,21 +108,21 @@ The build description for this unit is:
 
 ### Abilities
 
-* Dual Role PD/Anti-Air
+* Anti-Air
 
 ### Adjacency
 This unit counts as `SIZE4` for adjacency effects from other structures. This theoretically means that it can be surrounded by exactly 4 structures the size of a standard tech 1 power generator, which is accurate; meaning it can get the maximum intended buff effects. 
 
 ### Construction
-
+Build times and rate include [EvenFlow](EvenFlow).
 * <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 92/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="URL0208">Tech 2 Engineer</a>
-* <img src="icons/time.png" title="Time" /> 02:30 ‒ <img src="icons/energy.png" title="Energy" /> 110/s ‒ <img src="icons/mass.png" title="Mass" /> 12/s — Built by <a href="SRL0209">Tech 2 Field Engineer</a>
+* <img src="icons/time.png" title="Time" /> 02:43 ‒ <img src="icons/energy.png" title="Energy" /> 101/s ‒ <img src="icons/mass.png" title="Mass" /> 11/s — Built by <a href="SRL0209">Tech 2 Field Engineer</a>
 * <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 138/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="SRS0219">Tech 2 Field Engineering Ship</a>
 * <img src="icons/time.png" title="Time" /> 00:30 ‒ <img src="icons/energy.png" title="Energy" /> 550/s ‒ <img src="icons/mass.png" title="Mass" /> 60/s — Built by <a href="URL0301">Tech 3 Support Armored Command Unit</a>
 * <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 138/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="URL0309">Tech 3 Engineer</a>
-* <img src="icons/time.png" title="Time" /> 01:40 ‒ <img src="icons/energy.png" title="Energy" /> 165/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="SRL0319">Tech 3 Field Engineer</a>
+* <img src="icons/time.png" title="Time" /> 01:45 ‒ <img src="icons/energy.png" title="Energy" /> 156/s ‒ <img src="icons/mass.png" title="Mass" /> 17/s — Built by <a href="SRL0319">Tech 3 Field Engineer</a>
 * <img src="icons/time.png" title="Time" /> 01:21 ‒ <img src="icons/energy.png" title="Energy" /> 202/s ‒ <img src="icons/mass.png" title="Mass" /> 22/s — Built by <a href="SRS0319">Tech 3 Field Engineering Ship</a>
-* <img src="icons/time.png" title="Time" /> 00:36 ‒ <img src="icons/energy.png" title="Energy" /> 458/s ‒ <img src="icons/mass.png" title="Mass" /> 50/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
+* <img src="icons/time.png" title="Time" /> 00:36 ‒ <img src="icons/energy.png" title="Energy" /> 458/s ‒ <img src="icons/mass.png" title="Mass" /> 50/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
 * <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 138/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="SSA0001">Drone</a>
 * <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 92/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="ERL0001">Armored Command Unit</a>
 * <img src="icons/time.png" title="Time" /> 03:00 ‒ <img src="icons/energy.png" title="Energy" /> 92/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="URL0001">Armored Command Unit</a>
@@ -148,16 +148,16 @@ Turn the selected units shields on/off" /></td>
             <td><code>RULEWTT_Unit</code><error:Weapon hits high alt air and other stuff></td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>229 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/CDFLaserDisintegrator02/CDFLaserDisintegrator02_proj.bp><code>CDFLaserDisintegrator02</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>160 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>160 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>1</td>
+            <td>0</td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -165,11 +165,11 @@ Turn the selected units shields on/off" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>50</td>
+            <td> <span title="960 m, 0.60 mi">48 (0.96 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Min range:</strong></td>
-            <td>3</td>
+            <td> <span title="0.06 km, 0.04 mi">3 (60 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -187,11 +187,16 @@ Turn the selected units shields on/off" /></td>
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 10 kills gives: <img src="icons/health.png" title="Health" /> +240 (+4/s) VisionRadius: 2
-2. 20 kills gives: <img src="icons/health.png" title="Health" /> +480 (+8/s) VisionRadius: 3
-3. 30 kills gives: <img src="icons/health.png" title="Health" /> +720 (+12/s) VisionRadius: 4
-4. 40 kills gives: <img src="icons/health.png" title="Health" /> +960 (+16/s) VisionRadius: 5
-5. 50 kills gives: <img src="icons/health.png" title="Health" /> +1200 (+20/s) VisionRadius: 6
+1. 10 kills gives: <img src="icons/health.png" title="Health" /> +96 (+3/s)
+    *  Vision radius: 2
+2. 20 kills gives: <img src="icons/health.png" title="Health" /> +192 (+6/s)
+    *  Vision radius: 3
+3. 30 kills gives: <img src="icons/health.png" title="Health" /> +288 (+9/s)
+    *  Vision radius: 4
+4. 40 kills gives: <img src="icons/health.png" title="Health" /> +384 (+12/s)
+    *  Vision radius: 5
+5. 50 kills gives: <img src="icons/health.png" title="Health" /> +480 (+15/s)
+    *  Vision radius: 6
 
 <table align="center">
 <td width="1215px">Categories : 

@@ -3,8 +3,7 @@
 
 - [Game Setup Tips](Game-setup-tips)
 - [EvenFlow](Evenflow)
-- [Integrated Storage](Integrated-storage)
-- [LOUD Unit Additions](Loud-unit-additions)
+- [Integrated Storage](LOUD Integrated Storage)
 - [Structure Enhancements](Structure-enhancements)
 - [Zulan's Hotbuild](Zulan's-Hotbuild)
 
@@ -43,9 +42,9 @@
 <summary>UEF</summary>
 <p>
 
-* <a href="UES0401" title="Atlantis">Experimental Aircraft Carrier</a>
+* <a href="UES0401" title="Atlantis">Experimental Aircraft Carrier (Support)</a>
 * <a href="UEB2401" title="Mavor">Experimental Artillery</a>
-* <a href="UEL0401" title="Fatboy">Experimental Heavy Mobile Artillery Platform</a>
+* <a href="UEL0401" title="Fatboy">Experimental Heavy Mobile Artillery Platform (Support)</a>
 * <a href="SEB1401" title="Apotheosis">Experimental Resource Generator</a>
 * <a href="UEB0302" title="UEB0302">Tech 3 Air Factory</a>
 * <a href="UEA0303" title="Wasp">Tech 3 Air-Superiority Fighter</a>
@@ -72,10 +71,10 @@
 * <a href="XEL0306" title="Spearhead">Tech 3 Mobile Missile Platform</a>
 * <a href="UEL0308" title="Veloshield">Tech 3 Mobile Shield Generator</a>
 * <a href="UEB0303" title="UEB0303">Tech 3 Naval Factory</a>
-* <a href="UEB3104" title="UEB3104">Tech 3 Omni Sensor Array</a>
+* <a href="UEB3104" title="SA2 - 2000">Tech 3 Omni Sensor Array</a>
 * <a href="UEB1301" title="UEB1301">Tech 3 Power Generator</a>
 * <a href="UEB0304" title="UEB0304">Tech 3 Quantum Gateway</a>
-* <a href="UES0305" title="UES0305">Tech 3 Sonar Platform</a>
+* <a href="UES0305" title="SA2 - 2000">Tech 3 Sonar Platform</a>
 * <a href="UEA0302" title="SR90 Blackbird">Tech 3 Spy Plane</a>
 * <a href="UEA0304" title="Ambassador">Tech 3 Strategic Bomber</a>
 * <a href="UEB4302" title="Nuke Eliminator">Tech 3 Strategic Missile Defense</a>
@@ -94,7 +93,7 @@
 * <a href="UEL0208" title="UEL0208">Tech 2 Engineer</a>
 * <a href="XEB0104" title="The Kennel">Tech 2 Engineering Station</a>
 * <a href="XEL0209" title="Sparky">Tech 2 Field Engineer</a>
-* <a href="DEA0202" title="Janus">Tech 2 Fighter/Bomber</a>
+* <a href="DEA0202" title="Janus">Tech 2 Fighter</a>
 * <a href="DEL0204" title="Mongoose">Tech 2 Gatling Bot</a>
 * <a href="UEA0203" title="Stinger">Tech 2 Gunship</a>
 * <a href="UEL0202" title="Pillar">Tech 2 Heavy Tank</a>
@@ -118,7 +117,7 @@
 * <a href="XES0102" title="Cooper">Tech 2 Torpedo Boat</a>
 * <a href="UEA0204" title="Stork">Tech 2 Torpedo Bomber</a>
 * <a href="UEB2205" title="Tsunami">Tech 2 Torpedo Launcher</a>
-* <a href="UEM0006" title="Calcicrete 2.0">Tech 2 Wall Section</a>
+* <a href="UEM0006" title="UEM0006">Tech 2 Wall Section</a>
 * <a href="UEB0102" title="UEB0102">Tech 1 Air Factory</a>
 * <a href="UEA0101" title="Hummingbird">Tech 1 Air Scout</a>
 * <a href="UEB2104" title="DA1 Railgun">Tech 1 Anti-Air Turret</a>
@@ -144,10 +143,10 @@
 * <a href="UEB0103" title="UEB0103">Tech 1 Naval Factory</a>
 * <a href="UEB2101" title="DM1 Plasma Cannon">Tech 1 Point Defense</a>
 * <a href="UEB1101" title="UEB1101">Tech 1 Power Generator</a>
-* <a href="UEB3101" title="UEB3101">Tech 1 Radar System</a>
+* <a href="UEB3101" title="SA2 - 2000">Tech 1 Radar System</a>
 * <a href="UEB3102" title="UEB3102">Tech 1 Sonar System</a>
 * <a href="UEB2109" title="DN1">Tech 1 Torpedo Launcher</a>
-* <a href="UEB5101" title="Calcicrete">Tech 1 Wall Section</a>
+* <a href="UEB5101" title="UEB5101">Tech 1 Wall Section</a>
 * <a href="UEL0001" title="UEL0001">Armored Command Unit</a>
 </p>
 </details>
@@ -155,9 +154,9 @@
 <summary>Aeon</summary>
 <p>
 
-* <a href="UAA0310" title="CZAR">Experimental Aircraft Carrier</a>
-* <a href="UAL0401" title="Galactic Colossus">Experimental Heavy Assault Bot</a>
-* <a href="UAS0401" title="Tempest">Experimental Heavy Battleship/Submarine</a>
+* <a href="UAA0310" title="CZAR">Experimental Aircraft Carrier (Direct Strike)</a>
+* <a href="UAL0401" title="Galactic Colossus">Experimental Heavy Assault Bot (Assault)</a>
+* <a href="UAS0401" title="Tempest">Experimental Heavy Battleship/Submarine (Support)</a>
 * <a href="XAB1401" title="Paragon">Experimental Resource Generator</a>
 * <a href="XAB2307" title="Salvation">Rapid-Fire Artillery Installation</a>
 * <a href="XAA0305" title="Restorer">Tech 3 AA Gunship</a>
@@ -181,7 +180,7 @@
 * <a href="UAL0304" title="Serenity">Tech 3 Mobile Heavy Artillery</a>
 * <a href="UAL0308" title="Refuge">Tech 3 Mobile Shield Generator</a>
 * <a href="UAB0303" title="UAB0303">Tech 3 Naval Factory</a>
-* <a href="UAB3104" title="Oculus">Tech 3 Omni Sensor Array</a>
+* <a href="UAB3104" title="UAB3104">Tech 3 Omni Sensor Array</a>
 * <a href="UAB1301" title="UAB1301">Tech 3 Power Generator</a>
 * <a href="UAB0304" title="UAB0304">Tech 3 Quantum Gateway</a>
 * <a href="XAB3301" title="Eye of Rhianne">Tech 3 Quantum Optics Facility</a>
@@ -264,9 +263,9 @@
 <summary>Cybran</summary>
 <p>
 
-* <a href="XRL0403" title="Megalith">Experimental Heavy Assault Megabot</a>
-* <a href="URA0401" title="Soul Ripper">Experimental Heavy Gunship</a>
-* <a href="URL0402" title="Monkeylord">Experimental Medium Spiderbot</a>
+* <a href="XRL0403" title="Megalith">Experimental Heavy Assault Megabot (Assault)</a>
+* <a href="URA0401" title="Soul Ripper">Experimental Heavy Gunship (Raider)</a>
+* <a href="URL0402" title="Monkeylord">Experimental Medium Spiderbot (Raider)</a>
 * <a href="URL0401" title="Scathis">Experimental Mobile Rapid-Fire Artillery</a>
 * <a href="SRB1401" title="Demiurge">Experimental Resource Generator</a>
 * <a href="URB0302" title="URB0302">Tech 3 Air Factory</a>
@@ -382,8 +381,8 @@
 <summary>Seraphim</summary>
 <p>
 
-* <a href="XSL0401" title="Ythotha">Experimental Heavy Assault Bot</a>
-* <a href="XSA0402" title="Ahwassa">Experimental Heavy Bomber</a>
+* <a href="XSL0401" title="Ythotha">Experimental Heavy Assault Bot (Assault)</a>
+* <a href="XSA0402" title="Ahwassa">Experimental Heavy Bomber (Bomber)</a>
 * <a href="XSB2401" title="Yolona Oss">Experimental Missile Launcher</a>
 * <a href="SSB1401" title="Uyahyaliyaiya">Experimental Resource Generator</a>
 * <a href="XSL0402" title="XSL0402">Unidentified Residual Energy Signature</a>
@@ -447,7 +446,7 @@
 * <a href="XSB2108" title="Ythis">Tech 2 Tactical Missile Launcher</a>
 * <a href="XSA0204" title="Uosioz">Tech 2 Torpedo Bomber</a>
 * <a href="XSB2205" title="Uosthu">Tech 2 Torpedo Launcher</a>
-* <a href="XSM0001" title="Sele-haas">Tech 2 Wall Section</a>
+* <a href="XSM0001" title="XSM0001">Tech 2 Wall Section</a>
 * <a href="XSB0102" title="Ia-iya">Tech 1 Air Factory</a>
 * <a href="XSA0101" title="Sele-istle">Tech 1 Air Scout</a>
 * <a href="XSB2104" title="Ialla">Tech 1 Anti-Air Defense</a>
@@ -472,7 +471,7 @@
 * <a href="XSB3101" title="Esel">Tech 1 Radar System</a>
 * <a href="XSB3102" title="XSB3102">Tech 1 Sonar System</a>
 * <a href="XSB2109" title="Sou-atha">Tech 1 Torpedo Launcher</a>
-* <a href="XSB5101" title="Haas">Tech 1 Wall Section</a>
+* <a href="XSB5101" title="XSB5101">Tech 1 Wall Section</a>
 * <a href="XSL0001" title="XSL0001">Armored Command Unit</a>
 </p>
 </details>
@@ -493,7 +492,7 @@
 <summary>UEF</summary>
 <p>
 
-* <a href="UEL0402" title="Rampage">Experimental Light Assault Mech</a>
+* <a href="UEL0402" title="Rampage">Experimental Light Assault Mech (Assault)</a>
 * <a href="XEL0308" title="Hermes">Tech 3 Amphibious SAM Launcher</a>
 * <a href="UEB2306" title="Brimstone">Tech 3 Heavy Point Defense</a>
 * <a href="UES0206" title="Barnacle">Tech 2 UEF Naval Mine</a>
@@ -505,7 +504,7 @@
 <summary>Aeon</summary>
 <p>
 
-* <a href="UAL0402" title="Overlord">Experimental Medium Assault Bot</a>
+* <a href="UAL0402" title="Overlord">Experimental Medium Assault Bot (Assault)</a>
 * <a href="UAB2306" title="Anachronon">Tech 3 Heavy Point Defense</a>
 * <a href="UAL0310" title="Vindicator">Tech 3 Mobile Defense Unit</a>
 * <a href="UAA0206" title="Abolisher">Tech 2 Beam Gunship</a>
@@ -545,10 +544,10 @@
 <summary>UEF</summary>
 <p>
 
-* <a href="BEA0403" title="Citadel Mk.1">Citadel I Aerial Fortress</a>
-* <a href="BEA0402" title="Citadel Mk.2">Citadel II Aerial Fortress</a>
-* <a href="BES0402" title="Conquest Class">Experimental Battleship</a>
-* <a href="BEL0402" title="Goliath">Ultra Heavy Assault Bot</a>
+* <a href="BEA0403" title="Citadel Mk.1">Citadel I Aerial Fortress (Defense)</a>
+* <a href="BEA0402" title="Citadel Mk.2">Citadel II Aerial Fortress (Defense)</a>
+* <a href="BES0402" title="Conquest Class">Experimental Battleship (Battleship)</a>
+* <a href="BEL0402" title="Goliath">Ultra Heavy Assault Bot (Brawler)</a>
 * <a href="BEB4309" title="ATF-305 Preventer">Tech 3 Advanced Anti-Teleport Field Tower</a>
 * <a href="BEB1302" title="HCPP - X3000">Tech 3 Advanced Hydrocarbon Power Plant</a>
 * <a href="BEL0308" title="Bangerhead">Tech 3 Artillery Support Bot</a>
@@ -560,16 +559,15 @@
 * <a href="BEL0211" title="Inferno">Tech 2 Flamethrower Tank</a>
 * <a href="BEB1202" title="HCPP - X2000">Tech 2 Improved Hydrocarbon Plant</a>
 * <a href="BEB2303" title="Hellstorm Emplacement">Tech 2 Rapid Light Howitzer</a>
-* <a href="BEB0001" title="BEB0001">Citadel II Airpad</a>
 </p>
 </details>
 <details>
 <summary>Aeon</summary>
 <p>
 
-* <a href="BAL0401" title="Inquisitor">Experimental Heavy Siege Bot</a>
-* <a href="BAL0402" title="Genesis">Experimental Medium Assault Hover-Tank</a>
-* <a href="BAL0403" title="Interrogater">Experimental Medium Sniper Bot</a>
+* <a href="BAL0401" title="Inquisitor">Experimental Heavy Siege Bot (Siege)</a>
+* <a href="BAL0402" title="Genesis">Experimental Medium Assault Hover-Tank (Siege)</a>
+* <a href="BAL0403" title="Interrogater">Experimental Medium Sniper Bot (Sniper)</a>
 * <a href="BAB4309" title="Quantum Wake Generator">Tech 3 Adv. Anti-Teleport Generator</a>
 * <a href="BAB1302" title="BAB1302">Tech 3 Advanced Hydrocarbon Plant</a>
 * <a href="BAB4307" title="Purger">Tech 3 Advanced Tactical Missile Defense</a>
@@ -589,10 +587,10 @@
 <summary>Cybran</summary>
 <p>
 
-* <a href="BRA0409" title="Gargantuan">Assault Transport</a>
-* <a href="BRS0402" title="SeaDragon MKII">Experimental Battleship</a>
-* <a href="XRS0402" title="SeaDragon Class">Experimental Heavy Bombardment Ship</a>
-* <a href="BRL0401" title="Basilisk">Regenerative Ultra Heavy Siege Mech</a>
+* <a href="BRA0409" title="Gargantuan">Assault Transport (Transport)</a>
+* <a href="BRS0402" title="SeaDragon MKII">Experimental Battleship (Battleship/Bombardment)</a>
+* <a href="XRS0402" title="SeaDragon Class">Experimental Heavy Bombardment Ship (Bombardment)</a>
+* <a href="BRL0401" title="Basilisk">Regenerative Ultra Heavy Siege Mech (Brawler/Siege)</a>
 * <a href="BRB4309" title="Shroud">Tech 3 Advanced Anti-Teleport Tower</a>
 * <a href="BRB1302" title="BRB1302">Tech 3 Advanced Hydrocarbon Power Plant</a>
 * <a href="BRS0305" title="Leviathan">Tech 3 Assault Submarine</a>
@@ -619,9 +617,9 @@
 <summary>Seraphim</summary>
 <p>
 
-* <a href="BSS0401" title="Hovatha-Hauthu">Experimental Battleship</a>
-* <a href="BSL0401" title="Yenzotha">Experimental Heavy Hover Tank</a>
-* <a href="BSL0406" title="Seth Ilhaas">Experimental Light Protector Bot</a>
+* <a href="BSS0401" title="Hovatha-Hauthu">Experimental Battleship (Battleship)</a>
+* <a href="BSL0401" title="Yenzotha">Experimental Heavy Hover Tank (Assault)</a>
+* <a href="BSL0406" title="Seth Ilhaas">Experimental Light Protector Bot (Support)</a>
 * <a href="BSB0405" title="Uttaus-Athellu">Lambda Generator Advanced Point Defense</a>
 * <a href="BSB2402" title="Haasioz-Iya">Seraphim Quantum Rift Archway</a>
 * <a href="BSL0403" title="Othuy">Unidentified Residual Energy Signature</a>
@@ -649,7 +647,14 @@
 * <a href="BSB1202" title="Uya-atoh">Tech 2 Improved Hydrocarbon Plant</a>
 * <a href="BSB4205" title="Au-iya">Tech 2 Restoration Field Generator</a>
 * <a href="BSL0106" title="Ilhaas">Tech 1 Protector Bot</a>
-* <a href="BSA0004" title="BSA0004">Heavy Attack Drone</a>
+* <a href="BSA0004" title="BSA0004">Attack Drone</a>
+</p>
+</details>
+<details>
+<summary>Other</summary>
+<p>
+
+* <a href="BEB0001" title="BEB0001">Citadel II Airpad</a>
 </p>
 </details>
 
@@ -670,7 +675,7 @@
 <p>
 
 * <a href="EEL0001" title="EEL0001">Armored Command Unit</a>
-* <a href="EEA0002" title="EEA0002">Spy Satellite</a>
+* <a href="EEA0002" title="EEA0002">Recon Satellite</a>
 </p>
 </details>
 <details>
@@ -714,14 +719,14 @@
 * <a href="SEB2402" title="Mummy">Experimental Anti-Air Defence</a>
 * <a href="SEB2404" title="Ivan">Experimental Drop-Pod Artillery</a>
 * <a href="SEB0401" title="Gantry">Experimental Factory</a>
-* <a href="SEA0401" title="AC-500 Centurion">Experimental Medium AA Gunship</a>
+* <a href="SEA0401" title="AC-500 Centurion">Experimental Medium AA Gunship (Gunship)</a>
 * <a href="SEB2401" title="Excalibur">Experimental Point Defence</a>
 * <a href="SEB3404" title="Panopticon">Experimental Sensor Array</a>
-* <a href="SEB4401" title="BFS - Nullifier">Experimental Shield Generator</a>
+* <a href="SEB4401" title="BFS - Nullifier">Heavy Shield Generator</a>
 * <a href="SEB2311" title="Guardian">Tech 3 Anti-Armor Point Defense</a>
 * <a href="SEB5311" title="Harrow">Tech 3 Armored Gate Section</a>
 * <a href="SEB5310" title="Citadel">Tech 3 Armored Wall Section</a>
-* <a href="SEB4303" title="Recoil">Tech 3 Artillery Defense Grid</a>
+* <a href="SEB4303" title="Recoil">Tech 3 Artillery Defense Shield</a>
 * <a href="SEB5381" title="Superhot">Tech 3 Damage Boost Node</a>
 * <a href="SEA0310" title="Nark">Tech 3 Decoy Plane</a>
 * <a href="SEL0319" title="Custodian">Tech 3 Field Engineer</a>
@@ -739,9 +744,10 @@
 * <a href="SEB2308" title="Harpoon">Tech 3 Torpedo Launcher</a>
 * <a href="SEB2211" title="Stouty">Tech 2 Anti-Armor Point Defense</a>
 * <a href="SES0204" title="Cochrane">Tech 2 Attack Submarine</a>
+* <a href="SEA0212" title="Raptor">Tech 2 Combat Fighter</a>
 * <a href="SES0219" title="Fixxie Class">Tech 2 Field Engineering Ship</a>
-* <a href="SEB5210" title="General Destruction Impasse">Tech 2 Medium Wall Segment</a>
 * <a href="SEB2221" title="AM-24 Anti-Armor">Tech 2 Proximity Mine</a>
+* <a href="SEB5210" title="SEB5210">Tech 2 Quad Medium Wall Segment</a>
 * <a href="SEA0201" title="UX Dragonlady">Tech 2 Recon Plane</a>
 * <a href="SEA0211" title="Tornado">Tech 2 Tactical Bomber</a>
 * <a href="SEL0119" title="Wally">Tech 1 Field Engineer</a>
@@ -756,26 +762,27 @@
 <p>
 
 * <a href="SAB0401" title="Independence Engine">Experimental Air Factory</a>
-* <a href="SAS0401" title="Deluge Class">Experimental Light Battlecruiser</a>
-* <a href="SAB4401" title="Pillar of Prominence">Experimental Shield Generator</a>
-* <a href="SAL0401" title="Absolution">Experimental Siege Tank</a>
-* <a href="SAA0306" title="Solaris">Heavy Air Transport</a>
+* <a href="SAA0306" title="Solaris">Experimental Air Transport (Transport)</a>
+* <a href="SAS0401" title="Deluge Class">Experimental Light Battlecruiser (Bombardment)</a>
+* <a href="SAL0401" title="Absolution">Experimental Siege Tank (Artillery)</a>
 * <a href="SAB2311" title="Nihiloid">Tech 3 Anti-Armor Point Defense</a>
 * <a href="SAL0311" title="Moldavite">Tech 3 Armored Assault Tank</a>
 * <a href="SAL0319" title="Bilmon">Tech 3 Defense Engineer</a>
 * <a href="SAB2306" title="Orbos">Tech 3 Heavy Point Defense</a>
+* <a href="SAB4401" title="Pillar of Prominence">Tech 3 Heavy Shield Generator</a>
 * <a href="SAL0320" title="Armillary">Tech 3 Mobile Anti-Air Defense</a>
 * <a href="SAL0324" title="Metatron">Tech 3 Mobile Sensor Array</a>
 * <a href="SAL0321" title="Scarab">Tech 3 Mobile Strategic Missile Defense</a>
 * <a href="SAB2222" title="Mountain">Tech 3 Nuclear Mine</a>
+* <a href="SAA0313" title="Helios">Tech 3 Penetration Fighter</a>
 * <a href="SAA0314" title="Shrieker">Tech 3 Penetrator Bomber</a>
 * <a href="SAB5301" title="Aegis">Tech 3 Shield Wall Section</a>
 * <a href="SAB2308" title="Flash Flood">Tech 3 Torpedo Launcher</a>
 * <a href="SAA0201" title="Beguiler">Tech 2 Decoy Plane</a>
 * <a href="SAL0209" title="Butler">Tech 2 Defense Engineer</a>
-* <a href="SAB5210" title="SAB5210">Tech 2 Medium Wall Segment</a>
 * <a href="SAL0323" title="Rupture">Tech 2 Mobile Tactical Missile Defense</a>
 * <a href="SAB2221" title="Mound">Tech 2 Proximity Mine</a>
+* <a href="SAB5210" title="SAB5210">Tech 2 Quad Medium Wall Segment</a>
 * <a href="SAA0211" title="Impaler">Tech 2 Tactical Bomber</a>
 * <a href="SAB5104" title="Pedestal">Tech 1 Light Air Staging Facility</a>
 * <a href="SAB2103" title="Charis">Tech 1 Light Artillery Installation</a>
@@ -790,8 +797,7 @@
 * <a href="SRB0401" title="Arthrolab">Experimental Land Factory</a>
 * <a href="SRB4402" title="Darkness">Experimental Omni Disrupting Facility</a>
 * <a href="SRB2402" title="Neolith">Experimental Point Defence</a>
-* <a href="SRB4401" title="Iron Curtain">Experimental Shield Generator</a>
-* <a href="SRL0401" title="Abyss Crawler">Experimental Transport</a>
+* <a href="SRL0401" title="Abyss Crawler">Experimental Transport (Transport)</a>
 * <a href="SRB5380" title="Deadshot">Tech 3 Accuracy Boost Node</a>
 * <a href="SRL0320" title="Slink">Tech 3 Amphibious Anti-Air Defense</a>
 * <a href="SRB2311" title="Punisher">Tech 3 Anti-Armor Point Defense</a>
@@ -803,8 +809,10 @@
 * <a href="SRA0306" title="Night Skimmer">Tech 3 Heavy Air Transport</a>
 * <a href="SRB2306" title="Hades">Tech 3 Heavy Point Defense</a>
 * <a href="SRB2391" title="Tesla Coil">Tech 3 Heavy Point Defense</a>
+* <a href="SRB4401" title="Iron Curtain">Tech 3 Heavy Shield Generator</a>
 * <a href="SRA0315" title="Xiphos">Tech 3 Interdiction Gunship</a>
 * <a href="SRL0312" title="Toxotai">Tech 3 Missile Tank</a>
+* <a href="SRL0310" title="Othismash">Tech 3 Mobile EMP Missile Launcher</a>
 * <a href="SRL0311" title="Triseptitron">Tech 3 Mobile Rocket Platform</a>
 * <a href="SRL0324" title="Adramelech">Tech 3 Mobile Sensor Array</a>
 * <a href="SRL0316" title="Operative">Tech 3 Mobile Stealth Field System</a>
@@ -813,10 +821,11 @@
 * <a href="SRA0313" title="Twilight Patron">Tech 3 Penetration Fighter</a>
 * <a href="SRA0314" title="Sanguine Tyrant">Tech 3 Penetrator Bomber</a>
 * <a href="SRA0307" title="Zenith">Tech 3 Torpedo Bomber</a>
+* <a href="SRA0212" title="Dioscuri">Tech 2 Combat Fighter</a>
 * <a href="SRL0209" title="Wilson">Tech 2 Field Engineer</a>
 * <a href="SRS0219" title="Barwick Class">Tech 2 Field Engineering Ship</a>
-* <a href="SRB5210" title="Bulkhead">Tech 2 Medium Wall Segment</a>
 * <a href="SRB2221" title="Whisper">Tech 2 Proximity Mine</a>
+* <a href="SRB5210" title="SRB5210">Tech 2 Quad Medium Wall Segment</a>
 * <a href="SRA0201" title="Blade Raven">Tech 2 Stealth Plane</a>
 * <a href="SRA0211" title="Condor">Tech 2 Tactical Bomber</a>
 * <a href="SRB5104" title="Ravitailler">Tech 1 Light Air Staging Facility</a>
@@ -830,13 +839,13 @@
 <p>
 
 * <a href="SSA0001" title="SSA0001">Drone</a>
-* <a href="SSL0405" title="Suedath-Zmara">Experimental Heavy Arthrobot</a>
+* <a href="SSL0405" title="Suedath-Zmara">Experimental Heavy Arthrobot (Melee)</a>
 * <a href="SSB0401" title="Souiya">Experimental Naval Factory</a>
 * <a href="SSB5401" title="Chappa'ai">Experimental Quantum Gateway</a>
 * <a href="SSB2404" title="Suthanus">Experimental Rapid-Fire Artillery</a>
-* <a href="SSL0403" title="Iyadesu">Experimental Reconstruction Engineer</a>
-* <a href="SSB4401" title="Iaathan">Experimental Shield Generator</a>
-* <a href="SSL0404" title="Sisha-Ah">Experimental Sniper Bot</a>
+* <a href="SSL0403" title="Iyadesu">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <a href="SSL0404" title="Sisha-Ah">Experimental Sniper Bot (Sniper)</a>
+* <a href="SSB4401" title="Iaathan">Heavy Shield Generator</a>
 * <a href="SSB2311" title="Sinn Unthe">Tech 3 Anti-Armor Point Defense</a>
 * <a href="SSL0319" title="Iyazyne">Tech 3 Field Engineer</a>
 * <a href="SSA0306" title="Vishuum">Tech 3 Heavy Air Transport</a>
@@ -854,8 +863,8 @@
 * <a href="SSA0307" title="Souioz">Tech 3 Torpedo Bomber</a>
 * <a href="SSS0306" title="Uosthuum">Tech 3 Torpedo Launcher</a>
 * <a href="SSL0219" title="Iyazyn">Tech 2 Field Engineer</a>
-* <a href="SSB5210" title="Haas-haas">Tech 2 Medium Wall Segment</a>
 * <a href="SSB2221" title="Zhanasee">Tech 2 Proximity Mine</a>
+* <a href="SSB5210" title="SSB5210">Tech 2 Quad Medium Wall Segment</a>
 * <a href="SSA0201" title="Selia">Tech 2 Recon Plane</a>
 * <a href="SSA0211" title="Sinn">Tech 2 Tactical Bomber</a>
 * <a href="SSB5104" title="Iathu-uhthe">Tech 1 Light Air Staging Beacon</a>
@@ -984,7 +993,6 @@
 <summary>UEF</summary>
 <p>
 
-* <a href="LEA0401" title="Lucidity">Experimental Medium Fighter/Bomber</a>
 * <a href="UEBSSG02" title="SSD Hope">Experimental Squareshield & Storage</a>
 * <a href="UEBSSG01" title="SSD Hope">Experimental Squareshield</a>
 * <a href="UEB0305" title="UEB0305">Quantum Teleporter</a>
@@ -1000,7 +1008,7 @@
 * <a href="UALX401" title="Angel">Experimental Guardian</a>
 * <a href="UABSSG02" title="Luminesc">Experimental Squareshield & Storage</a>
 * <a href="UABSSG01" title="Luminesc">Experimental Squareshield</a>
-* <a href="WEL0405" title="King Kraptor">Experimental Ultra Heavy Assault Bot</a>
+* <a href="WEL0405" title="King Kraptor">Experimental Ultra Heavy Assault Bot (Brawler)</a>
 * <a href="UAB0305" title="UAB0305">Quantum Teleporter</a>
 * <a href="UAB8765" title="UAB8765">Resource Storage Facility</a>
 * <a href="VAB2302" title="Apparitioner">T4 SAM Launcher</a>
@@ -1012,9 +1020,9 @@
 <summary>Cybran</summary>
 <p>
 
+* <a href="WRL0404" title="Megaroach">Experimental Heavy Battle Roachbot (Brawler)</a>
 * <a href="URBSSG02" title="ED-X">Experimental Squareshield & Storage</a>
 * <a href="URBSSG01" title="ED-X">Experimental Squareshield</a>
-* <a href="WRL0404" title="Megaroach">Experimental Ultra Heavy Battle Roachbot</a>
 * <a href="URB0305" title="URB0305">Quantum Teleporter</a>
 * <a href="URB8765" title="URB8765">Resource Storage Facility</a>
 * <a href="VRB2302" title="Sky Bloom">T4 AA Gun</a>
@@ -1025,10 +1033,9 @@
 <summary>Seraphim</summary>
 <p>
 
-* <a href="XSS0403" title="Vergra">Experimental Medium AA Cruiser</a>
+* <a href="xSS0403" title="Vergra">Experimental Medium AA Cruiser (Cruiser/Support)</a>
 * <a href="XSBSSG02" title="Thanatos">Experimental Squareshield & Storage</a>
 * <a href="XSBSSG01" title="Thanatos">Experimental Squareshield</a>
-* <a href="WSL0405" title="Echibum">Experimental Ultra Heavy Hover Tank</a>
 * <a href="XSB0305" title="XSB0305">Quantum Teleporter</a>
 * <a href="XSB8765" title="Hala-Vishual">Resource Storage Facility</a>
 * <a href="VSB2302" title="Tuvatham">T4 SAM Launcher</a>
@@ -1159,9 +1166,8 @@
 <summary>UEF</summary>
 <p>
 
-* <a href="BRNT3SHBM" title="Mayhem">Experimental Heavy Battle Mech</a>
-* <a href="BRNT3OW" title="Owens">Experimental Light Support Mech</a>
-* <a href="BRNT3BLASP" title="Blood Asp">Experimental Medium Assault Mech</a>
+* <a href="BRNT3SHBM" title="Mayhem">Experimental Heavy Battle Mech (Brawler)</a>
+* <a href="BRNT3BLASP" title="Blood Asp">Experimental Medium Assault Mech (Assault)</a>
 * <a href="BRNT3SHPD" title="Blockhouse">Heavy Fortification</a>
 * <a href="BRNT3ABB" title="IronFist">Tech 3 Armored Battle Bot</a>
 * <a href="BRNT3BT" title="Bull">Tech 3 Rapid Assault Tank</a>
@@ -1179,9 +1185,8 @@
 <summary>Aeon</summary>
 <p>
 
-* <a href="BROT3NCM" title="Eliash">Experimental Heavy Assault Mech</a>
-* <a href="BROT3HAM" title="Ezriel">Experimental Light Battle Mech</a>
-* <a href="BROT3SHBM" title="Elias">Experimental Medium Assault Mech</a>
+* <a href="BROT3NCM" title="Eliash">Experimental Heavy Assault Mech (Assault)</a>
+* <a href="BROT3SHBM" title="Elias">Experimental Medium Assault Mech (Assault)</a>
 * <a href="BROT3SHPD" title="Mothra">Heavy Defense Battery</a>
 * <a href="BROT3BT" title="Transoma">Tech 3 Amphibious Battle Tank</a>
 * <a href="BROT3PDRO" title="Zheela">Tech 3 Plasma Mortar Battery</a>
@@ -1200,16 +1205,14 @@
 <summary>Cybran</summary>
 <p>
 
-* <a href="BRMT3MCM2" title="MadBolo">Experimental Heavy Assault Mech</a>
-* <a href="BRMT3VUL" title="Vulture">Experimental Light Battle Mech</a>
-* <a href="BRMT3MCM" title="MadCat">Experimental Medium Assault Mech</a>
-* <a href="BRMT3AVA" title="Avalanche">Experimental Ultra Heavy Assault Beetlebot</a>
+* <a href="BRMT3MCM2" title="MadBolo">Experimental Heavy Assault Mech (Assault)</a>
+* <a href="BRMT3VUL" title="Vulture">Experimental Light Battle Mech (Assault)</a>
+* <a href="BRMT3AVA" title="Avalanche Mk.2">Experimental Ultra Heavy Assault Beetlebot (Assault/Siege)</a>
 * <a href="BRMT3BM2" title="Dervish">Tech 3 Adv. Amphib. Battle Bot</a>
 * <a href="BRMT3BT" title="Mastodon">Tech 3 Adv. Assault Tank</a>
 * <a href="BRMT3LZT" title="Trilobyte">Tech 3 Amphib. AA/Support Tank</a>
 * <a href="BRMST3BOM" title="Magna Class">Tech 3 Bombardment Ship</a>
 * <a href="BRMT3PD" title="Tripple Threat">Tech 3 Heavy Point Defense</a>
-* <a href="BRMT3ML" title="Pavestone">Tech 3 Mobile Rocket Battery</a>
 * <a href="BRMT3PDRO" title="Agronar">Tech 3 Rocket Pod</a>
 * <a href="BRMT2EPD" title="Anode">Tech 2 Adv. Shielded PD/AA</a>
 * <a href="BRMT2MEDM" title="Immortal">Tech 2 Amphibious Medium Bot</a>
@@ -1226,24 +1229,23 @@
 <summary>Seraphim</summary>
 <p>
 
-* <a href="BRPEXBTBOT" title="Tha-Yath">Experimental Light AA Support Mech</a>
-* <a href="BRPEXTANK" title="Yath-Us">Experimental Light Assault Tank</a>
-* <a href="BRPEXBOT" title="Yenah-lao">Experimental Medium Assault Bot</a>
-* <a href="BRPEXHVBOT" title="Athusil">Experimental Medium Assault-Support Bot</a>
+* <a href="BRPEXBTBOT" title="Tha-Yath">Experimental Light AA Support Mech (Assault/Support)</a>
+* <a href="BRPEXTANK" title="Yath-Us">Experimental Light Assault Tank (Assault)</a>
+* <a href="BRPEXBOT" title="Yenah-lao">Experimental Medium Assault Bot (Assault)</a>
+* <a href="BRPEXHVBOT" title="Athusil">Experimental Medium Assault-Support Bot (Assault/Support)</a>
 * <a href="BRPEXPD" title="Heth-Athala">Experimental Multirole Point Defense</a>
-* <a href="BRPEXSHBM" title="Thaez-Atha">Experimental Ultra Heavy Artillery Support Bot</a>
+* <a href="BRPEXSHBM" title="Thaez-Atha">Experimental Ultra Heavy Artillery Support Bot (Artillery)</a>
 * <a href="BRPT3BOT" title="Thaam-Thuum">Tech 3 Advanced Battle Bot</a>
 * <a href="BRPT3BT" title="Hethaamah">Tech 3 Assault Tank</a>
-* <a href="BRPAT3GUNSHIP" title="Ia-Usla">Tech 3 Heavy Gunship</a>
 * <a href="BRPT3PD" title="Athaamla">Tech 3 Heavy Point Defense</a>
 * <a href="BRPT3ML" title="Heth-Zthuha">Tech 3 Thau Battery</a>
 * <a href="BRPT2BTBOT" title="Iltha">Tech 2 Amphibious Assault Bot</a>
 * <a href="BRPAT2BOMBER" title="Vesinnee">Tech 2 Improved Attack Bomber</a>
 * <a href="BRPAT2FIGBO" title="Uhthesinn">Tech 2 Improved Interceptor</a>
 * <a href="BRPT2PD" title="Ve-Us">Tech 2 Multirole Improved Point Defense</a>
-* <a href="BRPT1PD" title="Hethula-Uttaus">Tech 1 Heavy Point Defense</a>
+* <a href="BRPT1HT" title="Yenshavoh">Tech 1 Light Hovertank</a>
 * <a href="BRPT1EXM1" title="Othazyne">Tech 1 Medium Assault Bot</a>
-* <a href="BRPT1HT" title="Yenshavoh">Tech 1 Medium Hovertank</a>
+* <a href="BRPT1PD" title="Hethula-Uttaus">Tech 1 Point Defense</a>
 </p>
 </details>
 
@@ -1263,9 +1265,9 @@
 <summary>UEF</summary>
 <p>
 
-* <a href="WEL0401" title="Wyvern">Experimental Assault Artillery Platform</a>
-* <a href="WEL4404" title="Star Adder">Experimental Medium Assault Mech</a>
-* <a href="WEL0416" title="Dragonite">Experimental Regenerative Ultra Heavy Assault Mech</a>
+* <a href="WEL0401" title="Wyvern">Experimental Assault Artillery Platform (Artillery)</a>
+* <a href="WEL4404" title="Star Adder">Experimental Medium Assault Mech (Raider)</a>
+* <a href="WEL0416" title="Dragonite">Experimental Regenerative Ultra Heavy Assault Mech (Brawler)</a>
 * <a href="WEB0404" title="Turtle">Naval Defense Firestation</a>
 * <a href="WEL0304" title="Rommel">Tech 3 Amphibious Assault Tank</a>
 * <a href="WEL03041" title="Walrus">Tech 3 Amphibious Heavy Artillery</a>
@@ -1281,8 +1283,8 @@
 <summary>Aeon</summary>
 <p>
 
-* <a href="WAL0401" title="Universal Colossus">Experimental Heavy Assault Bot</a>
-* <a href="WAL4404" title="Maruda">Experimental Light Assault Bot</a>
+* <a href="WAL0401" title="Universal Colossus">Experimental Heavy Assault Bot (Brawler)</a>
+* <a href="WAL4404" title="Maruda">Experimental Light Assault Bot (Assault)</a>
 * <a href="WAS0332" title="Shadow of Intent">Tech 3 AA Support Cruiser</a>
 </p>
 </details>
@@ -1290,9 +1292,9 @@
 <summary>Cybran</summary>
 <p>
 
-* <a href="WRL1466" title="Storm Strider">Experimental Ultra Heavy Assault Roachbot</a>
-* <a href="WRA0401" title="Soul Ripper II">Experimental Ultra Heavy Siege-Assault Gunship</a>
-* <a href="WRL0301" title="SeaLion">Tech 3 Heavy Amphibious Stealth Tank</a>
+* <a href="WRL1466" title="Storm Strider">Experimental Heavy Assault Roachbot (Raider)</a>
+* <a href="WRA0401" title="Soul Ripper II">Experimental Siege-Assault Gunship (Gunship)</a>
+* <a href="WRL0301" title="SeaLion">Tech 3 Amphibious Stealth Tank</a>
 * <a href="WRL0309" title="Python">Tech 3 Mobile Anti-Air Tank</a>
 * <a href="WRL0305" title="Echidna">Tech 3 Sniper Bot</a>
 * <a href="WRL0207" title="Cocoon">Tech 2 Mobile Shield Generator</a>
@@ -1302,7 +1304,7 @@
 <summary>Seraphim</summary>
 <p>
 
-* <a href="WSL0404" title="Yath-Yen">Experimental Light Mobile Artillery</a>
+* <a href="WSL0404" title="Yath-Yen">Experimental Light Mobile Artillery (Artillery)</a>
 * <a href="WSL0308" title="Otheeka">Tech 3 Rapid Assault Tank</a>
 * <a href="WSL0202" title="Onyzum">Tech 2 Heavy Tank</a>
 * <a href="WSL0205" title="Beshlas">Tech 2 Shielded Protector Bot</a>

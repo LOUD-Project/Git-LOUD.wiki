@@ -1,4 +1,4 @@
-Units with the <code>ENGINEER</code> category.
+44 units have the <code>ENGINEER</code> category.
 <table>
     <tr>
         <td><a href="SEL0119"><img src="icons/units/SEL0119_icon.png" width="21px" /></a></td>

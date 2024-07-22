@@ -1,4 +1,4 @@
-Units with the <code>TECH2</code> category.
+232 units have the <code>TECH2</code> category.
 <table>
     <tr>
         <td><a href="BAB1202"><img src="icons/units/BAB1202_icon.png" width="21px" /></a></td>
@@ -238,7 +238,7 @@ Units with the <code>TECH2</code> category.
         <td><a href="DEA0202"><img src="icons/units/DEA0202_icon.png" width="21px" /></a></td>
         <td><code>dea0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="DEA0202">Janus: Tech 2 Fighter/Bomber</a></td>
+        <td><a href="DEA0202">Janus: Tech 2 Fighter</a></td>
     </tr>
     <tr>
         <td><a href="DEL0204"><img src="icons/units/DEL0204_icon.png" width="21px" /></a></td>
@@ -286,7 +286,7 @@ Units with the <code>TECH2</code> category.
         <td><a href="SAB5210"><img src="icons/units/SAB5210_icon.png" width="21px" /></a></td>
         <td><code>sab5210</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAB5210">Tech 2 Medium Wall Segment</a></td>
+        <td><a href="SAB5210">Tech 2 Quad Medium Wall Segment</a></td>
     </tr>
     <tr>
         <td><a href="SAB9201"><img src="icons/units/SAB9201_icon.png" width="21px" /></a></td>
@@ -319,6 +319,12 @@ Units with the <code>TECH2</code> category.
         <td><a href="SEA0211">Tornado: Tech 2 Tactical Bomber</a></td>
     </tr>
     <tr>
+        <td><a href="SEA0212"><img src="icons/units/SEA0212_icon.png" width="21px" /></a></td>
+        <td><code>sea0212</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SEA0212">Raptor: Tech 2 Combat Fighter</a></td>
+    </tr>
+    <tr>
         <td><a href="SEB1201"><img src="icons/units/SEB1201_icon.png" width="21px" /></a></td>
         <td><code>seb1201</code></td>
         <td><a href="Research & Daiquiris - LOUD Edition"><img src="icons/mods/research-&-daiquiris---loud-edition.png" width="21px" /></a></td>
@@ -340,7 +346,7 @@ Units with the <code>TECH2</code> category.
         <td><a href="SEB5210"><img src="icons/units/SEB5210_icon.png" width="21px" /></a></td>
         <td><code>seb5210</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEB5210">General Destruction Impasse: Tech 2 Medium Wall Segment</a></td>
+        <td><a href="SEB5210">Tech 2 Quad Medium Wall Segment</a></td>
     </tr>
     <tr>
         <td><a href="SEB9201"><img src="icons/units/SEB9201_icon.png" width="21px" /></a></td>
@@ -373,6 +379,12 @@ Units with the <code>TECH2</code> category.
         <td><a href="SRA0211">Condor: Tech 2 Tactical Bomber</a></td>
     </tr>
     <tr>
+        <td><a href="SRA0212"><img src="icons/units/SRA0212_icon.png" width="21px" /></a></td>
+        <td><code>sra0212</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SRA0212">Dioscuri: Tech 2 Combat Fighter</a></td>
+    </tr>
+    <tr>
         <td><a href="SRB1201"><img src="icons/units/SRB1201_icon.png" width="21px" /></a></td>
         <td><code>srb1201</code></td>
         <td><a href="Research & Daiquiris - LOUD Edition"><img src="icons/mods/research-&-daiquiris---loud-edition.png" width="21px" /></a></td>
@@ -388,7 +400,7 @@ Units with the <code>TECH2</code> category.
         <td><a href="SRB5210"><img src="icons/units/SRB5210_icon.png" width="21px" /></a></td>
         <td><code>srb5210</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SRB5210">Bulkhead: Tech 2 Medium Wall Segment</a></td>
+        <td><a href="SRB5210">Tech 2 Quad Medium Wall Segment</a></td>
     </tr>
     <tr>
         <td><a href="SRB9201"><img src="icons/units/SRB9201_icon.png" width="21px" /></a></td>
@@ -436,7 +448,7 @@ Units with the <code>TECH2</code> category.
         <td><a href="SSB5210"><img src="icons/units/SSB5210_icon.png" width="21px" /></a></td>
         <td><code>ssb5210</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SSB5210">Haas-haas: Tech 2 Medium Wall Segment</a></td>
+        <td><a href="SSB5210">Tech 2 Quad Medium Wall Segment</a></td>
     </tr>
     <tr>
         <td><a href="SSB9201"><img src="icons/units/SSB9201_icon.png" width="21px" /></a></td>
@@ -838,7 +850,7 @@ Units with the <code>TECH2</code> category.
         <td><a href="UEM0006"><img src="icons/units/UEM0006_icon.png" width="21px" /></a></td>
         <td><code>uem0006</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UEM0006">Calcicrete 2.0: Tech 2 Wall Section</a></td>
+        <td><a href="UEM0006">Tech 2 Wall Section</a></td>
     </tr>
     <tr>
         <td><a href="UES0201"><img src="icons/units/UES0201_icon.png" width="21px" /></a></td>
@@ -1366,7 +1378,7 @@ Units with the <code>TECH2</code> category.
         <td><a href="XSM0001"><img src="icons/units/XSM0001_icon.png" width="21px" /></a></td>
         <td><code>xsm0001</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSM0001">Sele-haas: Tech 2 Wall Section</a></td>
+        <td><a href="XSM0001">Tech 2 Wall Section</a></td>
     </tr>
     <tr>
         <td><a href="XSS0201"><img src="icons/units/XSS0201_icon.png" width="21px" /></a></td>

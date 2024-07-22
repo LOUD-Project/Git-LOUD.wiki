@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Bull unit icon" src="icons/units/BRNT3BT_icon.png" />Bull<br />Tech 3 Rapid Assault Tank
+                <img align="left" src="icons/units/BRNT3BT_icon.png" title="Bull unit icon" /><img align="right" src="icons/strategicicons/icon_land3_directfire_rest.png" title="icon_land3_directfire" />Bull<br />Tech 3 Rapid Assault Tank
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>brnt3bt</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/TotalMayhem/mods/TotalMayhem/units/BRNT3BT/BRNT3BT_unit.bp"><code>brnt3bt</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>UEF</td>
+            <td><a href="_categories.UEF">UEF</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -28,7 +28,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 3600 (+2/s)</td>
+            <td><img src="icons/health.png" title="Health" /> 3550 (+2/s)</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -37,7 +37,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 9500</td>
+            <td><img src="icons/energy.png" title="Energy" /> 9750</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
@@ -45,16 +45,16 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>4600 (<a href="#construction">Details</a>)</td>
+            <td>3680 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>30</td>
+            <td> <span title="640 m, 0.40 mi">32 (0.64 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -63,7 +63,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>3.0</td>
+            <td> <span title="216 km/h, 134 mph">3.0 (60 m/s)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Transport class:</strong></td>
@@ -76,7 +76,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 3240<br /><img src="icons/mass.png" title="Mass" /> 745.2<br /><img src="icons/energy.png" title="Energy" /> 1710</td>
+            <td><img src="icons/health.png" title="Health" /> 3195<br /><img src="icons/mass.png" title="Mass" /> 496.8<br /><img src="icons/energy.png" title="Energy" /> 1755</td>
         </tr>
     </tbody>
 </table>
@@ -100,13 +100,13 @@ It is classified as a tech 3 rapid assault tank unit.
 * Rocket Pods with Stun
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 00:46 ‒ <img src="icons/energy.png" title="Energy" /> 207/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="UEB0301">Tech 3 Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:28 ‒ <img src="icons/energy.png" title="Energy" /> 330/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="UEB0304">Tech 3 Quantum Gateway</a>
-* <img src="icons/time.png" title="Time" /> 00:25 ‒ <img src="icons/energy.png" title="Energy" /> 372/s ‒ <img src="icons/mass.png" title="Mass" /> 36/s — Built by <a href="SEB2404">Experimental Drop-Pod Artillery</a>
-* <img src="icons/time.png" title="Time" /> 00:28 ‒ <img src="icons/energy.png" title="Energy" /> 330/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="UEL0401">Experimental Heavy Mobile Artillery Platform</a>
-* <img src="icons/time.png" title="Time" /> 01:32 ‒ <img src="icons/energy.png" title="Energy" /> 103/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 05:06 ‒ <img src="icons/energy.png" title="Energy" /> 31/s ‒ <img src="icons/mass.png" title="Mass" /> 3/s — Built by <a href="SSA0001">Drone</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 00:36 ‒ <img src="icons/energy.png" title="Energy" /> 265/s ‒ <img src="icons/mass.png" title="Mass" /> 25/s — Built by <a href="UEB0301">Tech 3 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:23 ‒ <img src="icons/energy.png" title="Energy" /> 424/s ‒ <img src="icons/mass.png" title="Mass" /> 40/s — Built by <a href="UEB0304">Tech 3 Quantum Gateway</a>
+* <img src="icons/time.png" title="Time" /> 00:20 ‒ <img src="icons/energy.png" title="Energy" /> 477/s ‒ <img src="icons/mass.png" title="Mass" /> 45/s — Built by <a href="SEB2404">Experimental Drop-Pod Artillery</a>
+* <img src="icons/time.png" title="Time" /> 00:23 ‒ <img src="icons/energy.png" title="Energy" /> 424/s ‒ <img src="icons/mass.png" title="Mass" /> 40/s — Built by <a href="UEL0401">Experimental Heavy Mobile Artillery Platform (Support)</a>
+* <img src="icons/time.png" title="Time" /> 01:13 ‒ <img src="icons/energy.png" title="Energy" /> 132/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 04:05 ‒ <img src="icons/energy.png" title="Energy" /> 40/s ‒ <img src="icons/mass.png" title="Mass" /> 4/s — Built by <a href="SSA0001">Drone</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:
@@ -132,16 +132,20 @@ Load into or onto another unit" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#brnt-3btr-lproj"><code>BRNT3BTRLproj</code></a></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>100 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>100 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>2</td>
+            <td> <span title="0.04 km, 0.02 mi">2 (40 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
-            <td>8 projectiles</td>
+            <td>2 projectiles</td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -149,11 +153,11 @@ Load into or onto another unit" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>48</td>
+            <td> <span title="960 m, 0.60 mi">48 (0.96 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Min range:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -175,20 +179,16 @@ Load into or onto another unit" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>240 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#brnt-3b-tproj"><code>BRNT3BTproj</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>300 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>300 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>1.5</td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage instances:</strong></td>
-            <td>2 projectiles</td>
+            <td> <span title="0.03 km, 0.02 mi">1.5 (30 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -196,7 +196,7 @@ Load into or onto another unit" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>36</td>
+            <td> <span title="720 m, 0.45 mi">36 (0.72 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -210,11 +210,11 @@ Load into or onto another unit" /></td>
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 10 kills gives: <img src="icons/health.png" title="Health" /> +360 (+2/s)
-2. 20 kills gives: <img src="icons/health.png" title="Health" /> +720 (+4/s)
-3. 30 kills gives: <img src="icons/health.png" title="Health" /> +1080 (+6/s)
-4. 40 kills gives: <img src="icons/health.png" title="Health" /> +1440 (+8/s)
-5. 50 kills gives: <img src="icons/health.png" title="Health" /> +1800 (+10/s)
+1. 10 kills gives: <img src="icons/health.png" title="Health" /> +142 (+2/s)
+2. 20 kills gives: <img src="icons/health.png" title="Health" /> +284 (+4/s)
+3. 30 kills gives: <img src="icons/health.png" title="Health" /> +426 (+6/s)
+4. 40 kills gives: <img src="icons/health.png" title="Health" /> +568 (+8/s)
+5. 50 kills gives: <img src="icons/health.png" title="Health" /> +710 (+10/s)
 
 <table align="center">
 <td width="1215px">Categories : 

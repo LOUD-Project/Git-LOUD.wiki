@@ -1,10 +1,10 @@
-"Tha-Yath": Experimental Light AA Support Mech
+"Tha-Yath": Experimental Light AA Support Mech (Assault/Support)
 ----
 <table align="right">
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Tha-Yath unit icon" src="icons/units/BRPEXBTBOT_icon.png" />Tha-Yath<br />Experimental Light AA Support Mech
+                <img align="left" src="icons/units/BRPEXBTBOT_icon.png" title="Tha-Yath unit icon" /><img align="right" src="icons/strategicicons/icon_seabed4_antiair_rest.png" title="icon_seabed4_antiair" />Tha-Yath<br />Experimental Light AA Support Mech (Assault/Support)
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>brpexbtbot</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/TotalMayhem/mods/TotalMayhem/units/BRPEXBTBOT/BRPEXBTBOT_unit.bp"><code>brpexbtbot</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Seraphim</td>
+            <td><a href="_categories.SERAPHIM">Seraphim</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -36,6 +36,10 @@
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
+            <td align="right"><strong>Population cost:</strong></td>
+            <td><img src="icons/tank.png" title="Unit" /> 3</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Energy cost:</strong></td>
             <td><img src="icons/energy.png" title="Energy" /> 85000</td>
         </tr>
@@ -50,15 +54,15 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>34</td>
+            <td> <span title="720 m, 0.45 mi">36 (0.72 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.40 km, 0.25 mi">20 (400 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Radar radius:</strong></td>
-            <td>65</td>
+            <td> <span title="1280 m, 0.80 mi">64 (1.28 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Flags:</strong></td>
@@ -71,7 +75,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>3.3</td>
+            <td> <span title="238 km/h, 148 mph">3.3 (66 m/s)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -86,7 +90,7 @@
 </table>
 
 "Tha-Yath" is a Seraphim seabed amphibious unit included in *Total Mayhem for LOUD*.
-It is classified as a experimental light aa support mech unit.
+It is classified as a experimental light aa support mech (assault/support) unit.
 The build description for this unit is:
 
 <blockquote>Realizing a weakness in overall doctrine, the newly-seen Tha-Yath brings substantial AA, radar and good firepower in a Light Experimental package.</blockquote>
@@ -105,13 +109,13 @@ The build description for this unit is:
 
 * Amphibious
 * Anti-Air
-* Radar & Sonar Stealth
+* Personal Stealth
 * Radar
 
 ### Construction
-
+Build times and rate include [EvenFlow](EvenFlow).
 * <img src="icons/time.png" title="Time" /> 02:46 ‒ <img src="icons/energy.png" title="Energy" /> 510/s ‒ <img src="icons/mass.png" title="Mass" /> 60/s — Built by <a href="XSL0301">Tech 3 Support Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 03:20 ‒ <img src="icons/energy.png" title="Energy" /> 425/s ‒ <img src="icons/mass.png" title="Mass" /> 50/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
+* <img src="icons/time.png" title="Time" /> 03:20 ‒ <img src="icons/energy.png" title="Energy" /> 425/s ‒ <img src="icons/mass.png" title="Mass" /> 50/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
 * <img src="icons/time.png" title="Time" /> 11:06 ‒ <img src="icons/energy.png" title="Energy" /> 128/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="SSA0001">Drone</a>
 * <img src="icons/time.png" title="Time" /> 16:40 ‒ <img src="icons/energy.png" title="Energy" /> 85/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="ESL0001">Armored Command Unit</a>
 * <img src="icons/time.png" title="Time" /> 16:40 ‒ <img src="icons/energy.png" title="Energy" /> 85/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="XSL0001">Armored Command Unit</a>
@@ -136,12 +140,12 @@ The following orders can be issued to the unit:
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>600 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/SDFChronatronCannon01/SDFChronatronCannon01_proj.bp><code>SDFChronatronCannon01</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>180 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>180 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
@@ -153,7 +157,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>40</td>
+            <td> <span title="800 m, 0.50 mi">40 (0.8 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -163,7 +167,7 @@ The following orders can be issued to the unit:
 </p>
 </details>
 <details>
-<summary>Olaris AA Artillery Cannon</summary>
+<summary>AAGun</summary>
 <p>
     <table>
         <tr>
@@ -171,16 +175,16 @@ The following orders can be issued to the unit:
             <td><code>RULEWTT_Unit</code><br />(Anti-Air)</td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>240 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/SAAOlarisAAArtillery02/SAAOlarisAAArtillery02_proj.bp><code>SAAOlarisAAArtillery02</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>72 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>72 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>2.4</td>
+            <td> <span title="0.05 km, 0.03 mi">2.4 (48 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -188,7 +192,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>40</td>
+            <td> <span title="800 m, 0.50 mi">40 (0.8 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -207,7 +211,7 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>6</td>
+            <td> <span title="0.12 km, 0.07 mi">6 (120 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -225,11 +229,11 @@ The following orders can be issued to the unit:
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 15 kills gives: <img src="icons/health.png" title="Health" /> +3250 (+7/s)
-2. 30 kills gives: <img src="icons/health.png" title="Health" /> +6500 (+14/s)
-3. 45 kills gives: <img src="icons/health.png" title="Health" /> +9750 (+21/s)
-4. 60 kills gives: <img src="icons/health.png" title="Health" /> +13000 (+28/s)
-5. 75 kills gives: <img src="icons/health.png" title="Health" /> +16250 (+35/s)
+1. 15 kills gives: <img src="icons/health.png" title="Health" /> +1300 (+6/s)
+2. 30 kills gives: <img src="icons/health.png" title="Health" /> +2600 (+12/s)
+3. 45 kills gives: <img src="icons/health.png" title="Health" /> +3900 (+18/s)
+4. 60 kills gives: <img src="icons/health.png" title="Health" /> +5200 (+24/s)
+5. 75 kills gives: <img src="icons/health.png" title="Health" /> +6500 (+30/s)
 
 <table align="center">
 <td width="1215px">Categories : 

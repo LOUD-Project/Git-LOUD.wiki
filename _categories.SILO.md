@@ -1,4 +1,4 @@
-Units with the <code>SILO</code> category.
+28 units have the <code>SILO</code> category.
 <table>
     <tr>
         <td><a href="UAB2108"><img src="icons/units/UAB2108_icon.png" width="21px" /></a></td>
@@ -41,12 +41,6 @@ Units with the <code>SILO</code> category.
         <td><code>sel0321</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
         <td><a href="SEL0321">Aster: Tech 3 Mobile Strategic Missile Defense</a></td>
-    </tr>
-    <tr>
-        <td><a href="SRL0311"><img src="icons/units/SRL0311_icon.png" width="21px" /></a></td>
-        <td><code>srl0311</code></td>
-        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SRL0311">Triseptitron: Tech 3 Mobile Rocket Platform</a></td>
     </tr>
     <tr>
         <td><a href="SRL0321"><img src="icons/units/SRL0321_icon.png" width="21px" /></a></td>
@@ -142,7 +136,7 @@ Units with the <code>SILO</code> category.
         <td><a href="BSS0401"><img src="icons/units/BSS0401_icon.png" width="21px" /></a></td>
         <td><code>bss0401</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BSS0401">Hovatha-Hauthu: Experimental Battleship</a></td>
+        <td><a href="BSS0401">Hovatha-Hauthu: Experimental Battleship (Battleship)</a></td>
     </tr>
     <tr>
         <td><a href="UALX401"><img src="icons/units/UALX401_icon.png" width="21px" /></a></td>

@@ -1,4 +1,4 @@
-Units with the <code>CYBRAN</code> category.
+222 units have the <code>CYBRAN</code> category.
 <table>
     <tr>
         <td><a href="BRMT1BT"><img src="icons/units/BRMT1BT_icon.png" width="21px" /></a></td>
@@ -325,6 +325,12 @@ Units with the <code>CYBRAN</code> category.
         <td><a href="SRA0211">Condor: Tech 2 Tactical Bomber</a></td>
     </tr>
     <tr>
+        <td><a href="SRA0212"><img src="icons/units/SRA0212_icon.png" width="21px" /></a></td>
+        <td><code>sra0212</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SRA0212">Dioscuri: Tech 2 Combat Fighter</a></td>
+    </tr>
+    <tr>
         <td><a href="SRB1201"><img src="icons/units/SRB1201_icon.png" width="21px" /></a></td>
         <td><code>srb1201</code></td>
         <td><a href="Research & Daiquiris - LOUD Edition"><img src="icons/mods/research-&-daiquiris---loud-edition.png" width="21px" /></a></td>
@@ -340,7 +346,7 @@ Units with the <code>CYBRAN</code> category.
         <td><a href="SRB5210"><img src="icons/units/SRB5210_icon.png" width="21px" /></a></td>
         <td><code>srb5210</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SRB5210">Bulkhead: Tech 2 Medium Wall Segment</a></td>
+        <td><a href="SRB5210">Tech 2 Quad Medium Wall Segment</a></td>
     </tr>
     <tr>
         <td><a href="SRB9201"><img src="icons/units/SRB9201_icon.png" width="21px" /></a></td>
@@ -715,12 +721,6 @@ Units with the <code>CYBRAN</code> category.
         <td><a href="BRMT3LZT">Trilobyte: Tech 3 Amphib. AA/Support Tank</a></td>
     </tr>
     <tr>
-        <td><a href="BRMT3ML"><img src="icons/units/BRMT3ML_icon.png" width="21px" /></a></td>
-        <td><code>brmt3ml</code></td>
-        <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRMT3ML">Pavestone: Tech 3 Mobile Rocket Battery</a></td>
-    </tr>
-    <tr>
         <td><a href="BRMT3PD"><img src="icons/units/BRMT3PD_icon.png" width="21px" /></a></td>
         <td><code>brmt3pd</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
@@ -811,6 +811,12 @@ Units with the <code>CYBRAN</code> category.
         <td><a href="SRB3301">Qain: Tech 3 Omni Sensor Array</a></td>
     </tr>
     <tr>
+        <td><a href="SRB4401"><img src="icons/units/SRB4401_icon.png" width="21px" /></a></td>
+        <td><code>srb4401</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SRB4401">Iron Curtain: Tech 3 Heavy Shield Generator</a></td>
+    </tr>
+    <tr>
         <td><a href="SRB5310"><img src="icons/units/SRB5310_icon.png" width="21px" /></a></td>
         <td><code>srb5310</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
@@ -839,6 +845,12 @@ Units with the <code>CYBRAN</code> category.
         <td><code>srb9301</code></td>
         <td><a href="Research & Daiquiris - LOUD Edition"><img src="icons/mods/research-&-daiquiris---loud-edition.png" width="21px" /></a></td>
         <td><a href="SRB9301">Heisenberg Facility: Tech 3 Research Center</a></td>
+    </tr>
+    <tr>
+        <td><a href="SRL0310"><img src="icons/units/unidentified_icon.png" width="21px" /></a></td>
+        <td><code>srl0310</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SRL0310">Othismash: Tech 3 Mobile EMP Missile Launcher</a></td>
     </tr>
     <tr>
         <td><a href="SRL0311"><img src="icons/units/SRL0311_icon.png" width="21px" /></a></td>
@@ -1102,7 +1114,7 @@ Units with the <code>CYBRAN</code> category.
         <td><a href="WRL0301"><img src="icons/units/WRL0301_icon.png" width="21px" /></a></td>
         <td><code>wrl0301</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WRL0301">SeaLion: Tech 3 Heavy Amphibious Stealth Tank</a></td>
+        <td><a href="WRL0301">SeaLion: Tech 3 Amphibious Stealth Tank</a></td>
     </tr>
     <tr>
         <td><a href="WRL0305"><img src="icons/units/WRL0305_icon.png" width="21px" /></a></td>
@@ -1168,43 +1180,37 @@ Units with the <code>CYBRAN</code> category.
         <td><a href="BRA0409"><img src="icons/units/BRA0409_icon.png" width="21px" /></a></td>
         <td><code>bra0409</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRA0409">Gargantuan: Assault Transport</a></td>
+        <td><a href="BRA0409">Gargantuan: Assault Transport (Transport)</a></td>
     </tr>
     <tr>
         <td><a href="BRL0401"><img src="icons/units/BRL0401_icon.png" width="21px" /></a></td>
         <td><code>brl0401</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRL0401">Basilisk: Regenerative Ultra Heavy Siege Mech</a></td>
+        <td><a href="BRL0401">Basilisk: Regenerative Ultra Heavy Siege Mech (Brawler/Siege)</a></td>
     </tr>
     <tr>
         <td><a href="BRMT3AVA"><img src="icons/units/BRMT3AVA_icon.png" width="21px" /></a></td>
         <td><code>brmt3ava</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRMT3AVA">Avalanche: Experimental Ultra Heavy Assault Beetlebot</a></td>
-    </tr>
-    <tr>
-        <td><a href="BRMT3MCM"><img src="icons/units/BRMT3MCM_icon.png" width="21px" /></a></td>
-        <td><code>brmt3mcm</code></td>
-        <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRMT3MCM">MadCat: Experimental Medium Assault Mech</a></td>
+        <td><a href="BRMT3AVA">Avalanche Mk.2: Experimental Ultra Heavy Assault Beetlebot (Assault/Siege)</a></td>
     </tr>
     <tr>
         <td><a href="BRMT3MCM2"><img src="icons/units/BRMT3MCM2_icon.png" width="21px" /></a></td>
         <td><code>brmt3mcm2</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRMT3MCM2">MadBolo: Experimental Heavy Assault Mech</a></td>
+        <td><a href="BRMT3MCM2">MadBolo: Experimental Heavy Assault Mech (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BRMT3VUL"><img src="icons/units/BRMT3VUL_icon.png" width="21px" /></a></td>
         <td><code>brmt3vul</code></td>
         <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRMT3VUL">Vulture: Experimental Light Battle Mech</a></td>
+        <td><a href="BRMT3VUL">Vulture: Experimental Light Battle Mech (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="BRS0402"><img src="icons/units/BRS0402_icon.png" width="21px" /></a></td>
         <td><code>brs0402</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRS0402">SeaDragon MKII: Experimental Battleship</a></td>
+        <td><a href="BRS0402">SeaDragon MKII: Experimental Battleship (Battleship/Bombardment)</a></td>
     </tr>
     <tr>
         <td><a href="SRB0401"><img src="icons/units/SRB0401_icon.png" width="21px" /></a></td>
@@ -1225,12 +1231,6 @@ Units with the <code>CYBRAN</code> category.
         <td><a href="SRB2402">Neolith: Experimental Point Defence</a></td>
     </tr>
     <tr>
-        <td><a href="SRB4401"><img src="icons/units/SRB4401_icon.png" width="21px" /></a></td>
-        <td><code>srb4401</code></td>
-        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SRB4401">Iron Curtain: Experimental Shield Generator</a></td>
-    </tr>
-    <tr>
         <td><a href="SRB4402"><img src="icons/units/SRB4402_icon.png" width="21px" /></a></td>
         <td><code>srb4402</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
@@ -1240,13 +1240,13 @@ Units with the <code>CYBRAN</code> category.
         <td><a href="SRL0401"><img src="icons/units/SRL0401_icon.png" width="21px" /></a></td>
         <td><code>srl0401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SRL0401">Abyss Crawler: Experimental Transport</a></td>
+        <td><a href="SRL0401">Abyss Crawler: Experimental Transport (Transport)</a></td>
     </tr>
     <tr>
         <td><a href="URA0401"><img src="icons/units/URA0401_icon.png" width="21px" /></a></td>
         <td><code>ura0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URA0401">Soul Ripper: Experimental Heavy Gunship</a></td>
+        <td><a href="URA0401">Soul Ripper: Experimental Heavy Gunship (Raider)</a></td>
     </tr>
     <tr>
         <td><a href="URB0305"><img src="icons/units/URB0305_icon.png" width="21px" /></a></td>
@@ -1282,7 +1282,7 @@ Units with the <code>CYBRAN</code> category.
         <td><a href="URL0402"><img src="icons/units/URL0402_icon.png" width="21px" /></a></td>
         <td><code>url0402</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URL0402">Monkeylord: Experimental Medium Spiderbot</a></td>
+        <td><a href="URL0402">Monkeylord: Experimental Medium Spiderbot (Raider)</a></td>
     </tr>
     <tr>
         <td><a href="VRB2302"><img src="icons/units/VRB2302_icon.png" width="21px" /></a></td>
@@ -1294,31 +1294,31 @@ Units with the <code>CYBRAN</code> category.
         <td><a href="WRA0401"><img src="icons/units/WRA0401_icon.png" width="21px" /></a></td>
         <td><code>wra0401</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WRA0401">Soul Ripper II: Experimental Ultra Heavy Siege-Assault Gunship</a></td>
+        <td><a href="WRA0401">Soul Ripper II: Experimental Siege-Assault Gunship (Gunship)</a></td>
     </tr>
     <tr>
         <td><a href="WRL0404"><img src="icons/units/WRL0404_icon.png" width="21px" /></a></td>
         <td><code>wrl0404</code></td>
         <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
-        <td><a href="WRL0404">Megaroach: Experimental Ultra Heavy Battle Roachbot</a></td>
+        <td><a href="WRL0404">Megaroach: Experimental Heavy Battle Roachbot (Brawler)</a></td>
     </tr>
     <tr>
         <td><a href="WRL1466"><img src="icons/units/WRL1466_icon.png" width="21px" /></a></td>
         <td><code>wrl1466</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WRL1466">Storm Strider: Experimental Ultra Heavy Assault Roachbot</a></td>
+        <td><a href="WRL1466">Storm Strider: Experimental Heavy Assault Roachbot (Raider)</a></td>
     </tr>
     <tr>
         <td><a href="XRL0403"><img src="icons/units/XRL0403_icon.png" width="21px" /></a></td>
         <td><code>xrl0403</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XRL0403">Megalith: Experimental Heavy Assault Megabot</a></td>
+        <td><a href="XRL0403">Megalith: Experimental Heavy Assault Megabot (Assault)</a></td>
     </tr>
     <tr>
         <td><a href="XRS0402"><img src="icons/units/XRS0402_icon.png" width="21px" /></a></td>
         <td><code>xrs0402</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="XRS0402">SeaDragon Class: Experimental Heavy Bombardment Ship</a></td>
+        <td><a href="XRS0402">SeaDragon Class: Experimental Heavy Bombardment Ship (Bombardment)</a></td>
     </tr>
     <tr>
         <td><a href="ERL0001"><img src="icons/units/ERL0001_icon.png" width="21px" /></a></td>

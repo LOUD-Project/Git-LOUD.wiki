@@ -1,4 +1,4 @@
-Units with the <code>ARTILLERY</code> category.
+38 units have the <code>ARTILLERY</code> category.
 <table>
     <tr>
         <td><a href="SAB2103"><img src="icons/units/SAB2103_icon.png" width="21px" /></a></td>
@@ -127,6 +127,12 @@ Units with the <code>ARTILLERY</code> category.
         <td><a href="SAB2311">Nihiloid: Tech 3 Anti-Armor Point Defense</a></td>
     </tr>
     <tr>
+        <td><a href="SRL0311"><img src="icons/units/SRL0311_icon.png" width="21px" /></a></td>
+        <td><code>srl0311</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SRL0311">Triseptitron: Tech 3 Mobile Rocket Platform</a></td>
+    </tr>
+    <tr>
         <td><a href="UAB2302"><img src="icons/units/UAB2302_icon.png" width="21px" /></a></td>
         <td><code>uab2302</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
@@ -184,7 +190,7 @@ Units with the <code>ARTILLERY</code> category.
         <td><a href="SAL0401"><img src="icons/units/SAL0401_icon.png" width="21px" /></a></td>
         <td><code>sal0401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAL0401">Absolution: Experimental Siege Tank</a></td>
+        <td><a href="SAL0401">Absolution: Experimental Siege Tank (Artillery)</a></td>
     </tr>
     <tr>
         <td><a href="SEB2404"><img src="icons/units/SEB2404_icon.png" width="21px" /></a></td>
@@ -214,7 +220,7 @@ Units with the <code>ARTILLERY</code> category.
         <td><a href="WSL0404"><img src="icons/units/WSL0404_icon.png" width="21px" /></a></td>
         <td><code>wsl0404</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WSL0404">Yath-Yen: Experimental Light Mobile Artillery</a></td>
+        <td><a href="WSL0404">Yath-Yen: Experimental Light Mobile Artillery (Artillery)</a></td>
     </tr>
     <tr>
         <td><a href="XAB2307"><img src="icons/units/XAB2307_icon.png" width="21px" /></a></td>

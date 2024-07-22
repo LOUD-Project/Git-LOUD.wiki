@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Iltha unit icon" src="icons/units/BRPT2BTBOT_icon.png" />Iltha<br />Tech 2 Amphibious Assault Bot
+                <img align="left" src="icons/units/BRPT2BTBOT_icon.png" title="Iltha unit icon" /><img align="right" src="icons/strategicicons/icon_seabed2_directfire2_rest.png" title="icon_seabed2_directfire2" />Iltha<br />Tech 2 Amphibious Assault Bot
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>brpt2btbot</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/TotalMayhem/mods/TotalMayhem/units/BRPT2BTBOT/BRPT2BTBOT_unit.bp"><code>brpt2btbot</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Seraphim</td>
+            <td><a href="_categories.SERAPHIM">Seraphim</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -28,7 +28,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 2100 (+3/s)</td>
+            <td><img src="icons/health.png" title="Health" /> 1950 (+3/s)</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -45,20 +45,20 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>3750 (<a href="#construction">Details</a>)</td>
+            <td>3000 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>27</td>
+            <td> <span title="560 m, 0.35 mi">28 (0.56 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>20</td>
+            <td> <span title="0.40 km, 0.25 mi">20 (400 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Radar radius:</strong></td>
-            <td>50</td>
+            <td> <span title="960 m, 0.60 mi">48 (0.96 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Flags:</strong></td>
@@ -71,7 +71,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>2.8</td>
+            <td> <span title="202 km/h, 125 mph">2.8 (56 m/s)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Transport class:</strong></td>
@@ -84,7 +84,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 1890<br /><img src="icons/mass.png" title="Mass" /> 607.5<br /><img src="icons/energy.png" title="Energy" /> 864</td>
+            <td><img src="icons/health.png" title="Health" /> 1755<br /><img src="icons/mass.png" title="Mass" /> 405<br /><img src="icons/energy.png" title="Energy" /> 864</td>
         </tr>
     </tbody>
 </table>
@@ -109,15 +109,15 @@ The build description for this unit is:
 
 * Amphibious
 * Radar
-* Sonar Stealth
+* Personal Stealth
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 00:53 ‒ <img src="icons/energy.png" title="Energy" /> 60/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="XSB0201">Tech 2 Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:37 ‒ <img src="icons/energy.png" title="Energy" /> 85/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="XSB0301">Tech 3 Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:23 ‒ <img src="icons/energy.png" title="Energy" /> 137/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="XSB0304">Tech 3 Quantum Gateway</a>
-* <img src="icons/time.png" title="Time" /> 01:15 ‒ <img src="icons/energy.png" title="Energy" /> 43/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 04:10 ‒ <img src="icons/energy.png" title="Energy" /> 13/s ‒ <img src="icons/mass.png" title="Mass" /> 3/s — Built by <a href="SSA0001">Drone</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 00:42 ‒ <img src="icons/energy.png" title="Energy" /> 75/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="XSB0201">Tech 2 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:30 ‒ <img src="icons/energy.png" title="Energy" /> 107/s ‒ <img src="icons/mass.png" title="Mass" /> 25/s — Built by <a href="XSB0301">Tech 3 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:18 ‒ <img src="icons/energy.png" title="Energy" /> 171/s ‒ <img src="icons/mass.png" title="Mass" /> 40/s — Built by <a href="XSB0304">Tech 3 Quantum Gateway</a>
+* <img src="icons/time.png" title="Time" /> 01:00 ‒ <img src="icons/energy.png" title="Energy" /> 53/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 03:20 ‒ <img src="icons/energy.png" title="Energy" /> 16/s ‒ <img src="icons/mass.png" title="Mass" /> 4/s — Built by <a href="SSA0001">Drone</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:
@@ -143,16 +143,12 @@ Load into or onto another unit" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>120 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/SDFAireauBolter01/SDFAireauBolter01_proj.bp><code>SDFAireauBolter01</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>30 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>Damage radius:</strong></td>
-            <td>0</td>
+            <td>30 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -164,7 +160,7 @@ Load into or onto another unit" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>30</td>
+            <td> <span title="640 m, 0.40 mi">32 (0.64 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -178,11 +174,16 @@ Load into or onto another unit" /></td>
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 4 kills gives: <img src="icons/health.png" title="Health" /> +210 (+2/s)
-2. 8 kills gives: <img src="icons/health.png" title="Health" /> +420 (+4/s)
-3. 12 kills gives: <img src="icons/health.png" title="Health" /> +630 (+6/s)
-4. 16 kills gives: <img src="icons/health.png" title="Health" /> +840 (+8/s)
-5. 20 kills gives: <img src="icons/health.png" title="Health" /> +1050 (+10/s)
+1. 4 kills gives: <img src="icons/health.png" title="Health" /> +78 (+2/s)
+    *  Vision radius: 2
+2. 8 kills gives: <img src="icons/health.png" title="Health" /> +156 (+4/s)
+    *  Vision radius: 3
+3. 12 kills gives: <img src="icons/health.png" title="Health" /> +234 (+6/s)
+    *  Vision radius: 5
+4. 16 kills gives: <img src="icons/health.png" title="Health" /> +312 (+8/s)
+    *  Vision radius: 7
+5. 20 kills gives: <img src="icons/health.png" title="Health" /> +390 (+10/s)
+    *  Vision radius: 9
 
 <table align="center">
 <td width="1215px">Categories : 

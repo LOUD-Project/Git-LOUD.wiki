@@ -1,4 +1,4 @@
-Units with the <code>AIR</code> category.
+122 units have the <code>AIR</code> category.
 <table>
     <tr>
         <td><a href="SAA0106"><img src="icons/units/SAA0106_icon.png" width="21px" /></a></td>
@@ -196,7 +196,7 @@ Units with the <code>AIR</code> category.
         <td><a href="DEA0202"><img src="icons/units/DEA0202_icon.png" width="21px" /></a></td>
         <td><code>dea0202</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="DEA0202">Janus: Tech 2 Fighter/Bomber</a></td>
+        <td><a href="DEA0202">Janus: Tech 2 Fighter</a></td>
     </tr>
     <tr>
         <td><a href="DRA0202"><img src="icons/units/DRA0202_icon.png" width="21px" /></a></td>
@@ -229,6 +229,12 @@ Units with the <code>AIR</code> category.
         <td><a href="SEA0211">Tornado: Tech 2 Tactical Bomber</a></td>
     </tr>
     <tr>
+        <td><a href="SEA0212"><img src="icons/units/SEA0212_icon.png" width="21px" /></a></td>
+        <td><code>sea0212</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SEA0212">Raptor: Tech 2 Combat Fighter</a></td>
+    </tr>
+    <tr>
         <td><a href="SRA0201"><img src="icons/units/SRA0201_icon.png" width="21px" /></a></td>
         <td><code>sra0201</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
@@ -239,6 +245,12 @@ Units with the <code>AIR</code> category.
         <td><code>sra0211</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
         <td><a href="SRA0211">Condor: Tech 2 Tactical Bomber</a></td>
+    </tr>
+    <tr>
+        <td><a href="SRA0212"><img src="icons/units/SRA0212_icon.png" width="21px" /></a></td>
+        <td><code>sra0212</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SRA0212">Dioscuri: Tech 2 Combat Fighter</a></td>
     </tr>
     <tr>
         <td><a href="SSA0201"><img src="icons/units/SSA0201_icon.png" width="21px" /></a></td>
@@ -385,12 +397,6 @@ Units with the <code>AIR</code> category.
         <td><a href="BRA0309">Vanisher: Tech 3 Heavy Air Transport</a></td>
     </tr>
     <tr>
-        <td><a href="BRPAT3GUNSHIP"><img src="icons/units/BRPAT3GUNSHIP_icon.png" width="21px" /></a></td>
-        <td><code>brpat3gunship</code></td>
-        <td><a href="Total Mayhem for LOUD"><img src="icons/mods/total-mayhem-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRPAT3GUNSHIP">Ia-Usla: Tech 3 Heavy Gunship</a></td>
-    </tr>
-    <tr>
         <td><a href="BSA0309"><img src="icons/units/BSA0309_icon.png" width="21px" /></a></td>
         <td><code>bsa0309</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
@@ -401,6 +407,12 @@ Units with the <code>AIR</code> category.
         <td><code>bsa0310</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
         <td><a href="BSA0310">Vulthatha-Ioz: Tech 3 Missile Gunship</a></td>
+    </tr>
+    <tr>
+        <td><a href="SAA0313"><img src="icons/units/SAA0313_icon.png" width="21px" /></a></td>
+        <td><code>saa0313</code></td>
+        <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
+        <td><a href="SAA0313">Helios: Tech 3 Penetration Fighter</a></td>
     </tr>
     <tr>
         <td><a href="SAA0314"><img src="icons/units/SAA0314_icon.png" width="21px" /></a></td>
@@ -628,37 +640,31 @@ Units with the <code>AIR</code> category.
         <td><a href="BEA0402"><img src="icons/units/BEA0402_icon.png" width="21px" /></a></td>
         <td><code>bea0402</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BEA0402">Citadel Mk.2: Citadel II Aerial Fortress</a></td>
+        <td><a href="BEA0402">Citadel Mk.2: Citadel II Aerial Fortress (Defense)</a></td>
     </tr>
     <tr>
         <td><a href="BEA0403"><img src="icons/units/BEA0403_icon.png" width="21px" /></a></td>
         <td><code>bea0403</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BEA0403">Citadel Mk.1: Citadel I Aerial Fortress</a></td>
+        <td><a href="BEA0403">Citadel Mk.1: Citadel I Aerial Fortress (Defense)</a></td>
     </tr>
     <tr>
         <td><a href="BRA0409"><img src="icons/units/BRA0409_icon.png" width="21px" /></a></td>
         <td><code>bra0409</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRA0409">Gargantuan: Assault Transport</a></td>
-    </tr>
-    <tr>
-        <td><a href="LEA0401"><img src="icons/units/LEA0401_icon.png" width="21px" /></a></td>
-        <td><code>lea0401</code></td>
-        <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
-        <td><a href="LEA0401">Lucidity: Experimental Medium Fighter/Bomber</a></td>
+        <td><a href="BRA0409">Gargantuan: Assault Transport (Transport)</a></td>
     </tr>
     <tr>
         <td><a href="SAA0306"><img src="icons/units/SAA0306_icon.png" width="21px" /></a></td>
         <td><code>saa0306</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAA0306">Solaris: Heavy Air Transport</a></td>
+        <td><a href="SAA0306">Solaris: Experimental Air Transport (Transport)</a></td>
     </tr>
     <tr>
         <td><a href="SEA0401"><img src="icons/units/SEA0401_icon.png" width="21px" /></a></td>
         <td><code>sea0401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SEA0401">AC-500 Centurion: Experimental Medium AA Gunship</a></td>
+        <td><a href="SEA0401">AC-500 Centurion: Experimental Medium AA Gunship (Gunship)</a></td>
     </tr>
     <tr>
         <td><a href="SSA0001"><img src="icons/units/SSA0001_icon.png" width="21px" /></a></td>
@@ -670,25 +676,25 @@ Units with the <code>AIR</code> category.
         <td><a href="UAA0310"><img src="icons/units/UAA0310_icon.png" width="21px" /></a></td>
         <td><code>uaa0310</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="UAA0310">CZAR: Experimental Aircraft Carrier</a></td>
+        <td><a href="UAA0310">CZAR: Experimental Aircraft Carrier (Direct Strike)</a></td>
     </tr>
     <tr>
         <td><a href="URA0401"><img src="icons/units/URA0401_icon.png" width="21px" /></a></td>
         <td><code>ura0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="URA0401">Soul Ripper: Experimental Heavy Gunship</a></td>
+        <td><a href="URA0401">Soul Ripper: Experimental Heavy Gunship (Raider)</a></td>
     </tr>
     <tr>
         <td><a href="WRA0401"><img src="icons/units/WRA0401_icon.png" width="21px" /></a></td>
         <td><code>wra0401</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WRA0401">Soul Ripper II: Experimental Ultra Heavy Siege-Assault Gunship</a></td>
+        <td><a href="WRA0401">Soul Ripper II: Experimental Siege-Assault Gunship (Gunship)</a></td>
     </tr>
     <tr>
         <td><a href="XSA0402"><img src="icons/units/XSA0402_icon.png" width="21px" /></a></td>
         <td><code>xsa0402</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
-        <td><a href="XSA0402">Ahwassa: Experimental Heavy Bomber</a></td>
+        <td><a href="XSA0402">Ahwassa: Experimental Heavy Bomber (Bomber)</a></td>
     </tr>
     <tr>
         <td><a href="BAA0001"><img src="icons/units/BAA0001_icon.png" width="21px" /></a></td>
@@ -700,13 +706,13 @@ Units with the <code>AIR</code> category.
         <td><a href="BSA0004"><img src="icons/units/BSA0004_icon.png" width="21px" /></a></td>
         <td><code>bsa0004</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BSA0004">Heavy Attack Drone</a></td>
+        <td><a href="BSA0004">Attack Drone</a></td>
     </tr>
     <tr>
         <td><a href="EEA0002"><img src="icons/units/EEA0002_icon.png" width="21px" /></a></td>
         <td><code>eea0002</code></td>
         <td><a href="BlackOps Adv Command Units for LOUD"><img src="icons/mods/blackops-adv-command-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="EEA0002">Spy Satellite</a></td>
+        <td><a href="EEA0002">Recon Satellite</a></td>
     </tr>
     <tr>
         <td><a href="SSA0002"><img src="icons/units/SSA0002_icon.png" width="21px" /></a></td>

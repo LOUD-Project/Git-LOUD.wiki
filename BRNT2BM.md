@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Banshee unit icon" src="icons/units/BRNT2BM_icon.png" />Banshee<br />Tech 2 Amphibious Gatling Mech
+                <img align="left" src="icons/units/BRNT2BM_icon.png" title="Banshee unit icon" /><img align="right" src="icons/strategicicons/icon_seabed2_directfire2_rest.png" title="icon_seabed2_directfire2" />Banshee<br />Tech 2 Amphibious Gatling Mech
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>brnt2bm</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/TotalMayhem/mods/TotalMayhem/units/BRNT2BM/BRNT2BM_unit.bp"><code>brnt2bm</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>UEF</td>
+            <td><a href="_categories.UEF">UEF</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -45,20 +45,20 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>3925 (<a href="#construction">Details</a>)</td>
+            <td>3140 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>26</td>
+            <td> <span title="560 m, 0.35 mi">28 (0.56 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>20</td>
+            <td> <span title="0.40 km, 0.25 mi">20 (400 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Radar radius:</strong></td>
-            <td>50</td>
+            <td> <span title="960 m, 0.60 mi">48 (0.96 km)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -67,7 +67,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>2.5</td>
+            <td> <span title="202 km/h, 125 mph">2.8 (56 m/s)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Transport class:</strong></td>
@@ -76,11 +76,11 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Weapons:</strong></td>
-            <td>2 (<a href="#weapons">Details</a>)</td>
+            <td>3 (<a href="#weapons">Details</a>)</td>
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 1800<br /><img src="icons/mass.png" title="Mass" /> 635.85<br /><img src="icons/energy.png" title="Energy" /> 945</td>
+            <td><img src="icons/health.png" title="Health" /> 1800<br /><img src="icons/mass.png" title="Mass" /> 423.9<br /><img src="icons/energy.png" title="Energy" /> 945</td>
         </tr>
     </tbody>
 </table>
@@ -103,17 +103,17 @@ It is classified as a tech 2 amphibious gatling mech unit.
 
 * Radar
 * Amphibious
-* Dual Role Anti Air
+* Anti-Air
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 00:56 ‒ <img src="icons/energy.png" title="Energy" /> 62/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="UEB0201">Tech 2 Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:39 ‒ <img src="icons/energy.png" title="Energy" /> 89/s ‒ <img src="icons/mass.png" title="Mass" /> 20/s — Built by <a href="UEB0301">Tech 3 Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:24 ‒ <img src="icons/energy.png" title="Energy" /> 143/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="UEB0304">Tech 3 Quantum Gateway</a>
-* <img src="icons/time.png" title="Time" /> 00:21 ‒ <img src="icons/energy.png" title="Energy" /> 161/s ‒ <img src="icons/mass.png" title="Mass" /> 36/s — Built by <a href="SEB2404">Experimental Drop-Pod Artillery</a>
-* <img src="icons/time.png" title="Time" /> 00:24 ‒ <img src="icons/energy.png" title="Energy" /> 143/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="UEL0401">Experimental Heavy Mobile Artillery Platform</a>
-* <img src="icons/time.png" title="Time" /> 01:18 ‒ <img src="icons/energy.png" title="Energy" /> 45/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 04:21 ‒ <img src="icons/energy.png" title="Energy" /> 13/s ‒ <img src="icons/mass.png" title="Mass" /> 3/s — Built by <a href="SSA0001">Drone</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 00:44 ‒ <img src="icons/energy.png" title="Energy" /> 78/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="UEB0201">Tech 2 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:31 ‒ <img src="icons/energy.png" title="Energy" /> 111/s ‒ <img src="icons/mass.png" title="Mass" /> 25/s — Built by <a href="UEB0301">Tech 3 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:19 ‒ <img src="icons/energy.png" title="Energy" /> 178/s ‒ <img src="icons/mass.png" title="Mass" /> 40/s — Built by <a href="UEB0304">Tech 3 Quantum Gateway</a>
+* <img src="icons/time.png" title="Time" /> 00:17 ‒ <img src="icons/energy.png" title="Energy" /> 201/s ‒ <img src="icons/mass.png" title="Mass" /> 45/s — Built by <a href="SEB2404">Experimental Drop-Pod Artillery</a>
+* <img src="icons/time.png" title="Time" /> 00:19 ‒ <img src="icons/energy.png" title="Energy" /> 178/s ‒ <img src="icons/mass.png" title="Mass" /> 40/s — Built by <a href="UEL0401">Experimental Heavy Mobile Artillery Platform (Support)</a>
+* <img src="icons/time.png" title="Time" /> 01:02 ‒ <img src="icons/energy.png" title="Energy" /> 56/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 03:29 ‒ <img src="icons/energy.png" title="Energy" /> 17/s ‒ <img src="icons/mass.png" title="Mass" /> 4/s — Built by <a href="SSA0001">Drone</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:
@@ -133,7 +133,7 @@ Pause/unpause current construction order" /></td>
 
 ### Weapons
 <details>
-<summary>Gauss Cannon</summary>
+<summary>Rockets</summary>
 <p>
     <table>
         <tr>
@@ -141,12 +141,16 @@ Pause/unpause current construction order" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#brnt-3btr-lproj"><code>BRNT3BTRLproj</code></a></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>50 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>95 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>1</td>
+            <td> <span title="0.03 km, 0.02 mi">1.5 (30 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -158,15 +162,15 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>36</td>
+            <td> <span title="800 m, 0.50 mi">40 (0.8 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Min range:</strong></td>
-            <td>8</td>
+            <td> <span title="0.16 km, 0.10 mi">8 (160 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 12.5s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+            <td>Once every 10.0s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
         </tr>
     </table>
 </p>
@@ -180,12 +184,12 @@ Pause/unpause current construction order" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface, Low-Altidude Anti-Air)</td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>80 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/TDFHeavyPlasmaGatlingCannon01/TDFHeavyPlasmaGatlingCannon01_proj.bp><code>TDFHeavyPlasmaGatlingCannon01</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>20 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>6 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
@@ -193,7 +197,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
-            <td>4 projectiles</td>
+            <td>8 projectiles</td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -201,7 +205,50 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>32</td>
+            <td> <span title="640 m, 0.40 mi">32 (0.64 km)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing arc:</strong></td>
+            <td>8°</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 1.0s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>Gauss Cannon</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><br />(Anti-Surface, Low-Altidude Anti-Air)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/TDFHeavyPlasmaGatlingCannon01/TDFHeavyPlasmaGatlingCannon01_proj.bp><code>TDFHeavyPlasmaGatlingCannon01</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>6 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage instances:</strong></td>
+            <td>8 projectiles</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td> <span title="640 m, 0.40 mi">32 (0.64 km)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing arc:</strong></td>
+            <td>8°</td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
@@ -215,11 +262,16 @@ Pause/unpause current construction order" /></td>
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 5 kills gives: <img src="icons/health.png" title="Health" /> +200 (+2/s)
-2. 10 kills gives: <img src="icons/health.png" title="Health" /> +400 (+4/s)
-3. 15 kills gives: <img src="icons/health.png" title="Health" /> +600 (+6/s)
-4. 20 kills gives: <img src="icons/health.png" title="Health" /> +800 (+8/s)
-5. 25 kills gives: <img src="icons/health.png" title="Health" /> +1000 (+10/s)
+1. 5 kills gives: <img src="icons/health.png" title="Health" /> +80 (+1/s)
+    *  Vision radius: 2
+2. 10 kills gives: <img src="icons/health.png" title="Health" /> +160 (+3/s)
+    *  Vision radius: 3
+3. 15 kills gives: <img src="icons/health.png" title="Health" /> +240 (+4/s)
+    *  Vision radius: 5
+4. 20 kills gives: <img src="icons/health.png" title="Health" /> +320 (+6/s)
+    *  Vision radius: 7
+5. 25 kills gives: <img src="icons/health.png" title="Health" /> +400 (+7/s)
+    *  Vision radius: 9
 
 <table align="center">
 <td width="1215px">Categories : 

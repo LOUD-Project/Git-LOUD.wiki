@@ -1,10 +1,10 @@
-"Blood Asp": Experimental Medium Assault Mech
+"Blood Asp": Experimental Medium Assault Mech (Assault)
 ----
 <table align="right">
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Blood Asp unit icon" src="icons/units/BRNT3BLASP_icon.png" />Blood Asp<br />Experimental Medium Assault Mech
+                <img align="left" src="icons/units/BRNT3BLASP_icon.png" title="Blood Asp unit icon" /><img align="right" src="icons/strategicicons/icon_seabed4_directfire_rest.png" title="icon_seabed4_directfire" />Blood Asp<br />Experimental Medium Assault Mech (Assault)
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>brnt3blasp</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/TotalMayhem/mods/TotalMayhem/units/BRNT3BLASP/BRNT3BLASP_unit.bp"><code>brnt3blasp</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>UEF</td>
+            <td><a href="_categories.UEF">UEF</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -28,7 +28,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 59500 (+18/s)</td>
+            <td><img src="icons/health.png" title="Health" /> 59500 (+14/s)</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -36,8 +36,12 @@
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
+            <td align="right"><strong>Population cost:</strong></td>
+            <td><img src="icons/tank.png" title="Unit" /> 3.5</td>
+        </tr>
+        <tr>
             <td align="right"><strong>Energy cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 400000</td>
+            <td><img src="icons/energy.png" title="Energy" /> 411000</td>
         </tr>
         <tr>
             <td align="right"><strong>Mass cost:</strong></td>
@@ -45,16 +49,16 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>40000 (<a href="#construction">Details</a>)</td>
+            <td>41100 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>35</td>
+            <td> <span title="720 m, 0.45 mi">36 (0.72 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>21</td>
+            <td> <span title="0.32 km, 0.20 mi">16 (320 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -63,7 +67,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>2.8</td>
+            <td> <span title="216 km/h, 134 mph">3.0 (60 m/s)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -72,13 +76,13 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 53550<br /><img src="icons/mass.png" title="Mass" /> 17617.5<br /><img src="icons/energy.png" title="Energy" /> 36000</td>
+            <td><img src="icons/health.png" title="Health" /> 53550<br /><img src="icons/mass.png" title="Mass" /> 9787.5<br /><img src="icons/energy.png" title="Energy" /> 73980</td>
         </tr>
     </tbody>
 </table>
 
 "Blood Asp" is a UEF seabed amphibious unit included in *Total Mayhem for LOUD*.
-It is classified as a experimental medium assault mech unit.
+It is classified as a experimental medium assault mech (assault) unit.
 <p><error:buildable unit with no build description></p>
 
 <details>
@@ -99,12 +103,12 @@ It is classified as a experimental medium assault mech unit.
 * Dual Role Riot Guns
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 11:06 ‒ <img src="icons/energy.png" title="Energy" /> 600/s ‒ <img src="icons/mass.png" title="Mass" /> 33/s — Built by <a href="UEL0301">Tech 3 Support Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 13:20 ‒ <img src="icons/energy.png" title="Energy" /> 500/s ‒ <img src="icons/mass.png" title="Mass" /> 27/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 44:26 ‒ <img src="icons/energy.png" title="Energy" /> 150/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="SSA0001">Drone</a>
-* <img src="icons/time.png" title="Time" /> 1:06:40 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="EEL0001">Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 1:06:40 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="UEL0001">Armored Command Unit</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 11:25 ‒ <img src="icons/energy.png" title="Energy" /> 600/s ‒ <img src="icons/mass.png" title="Mass" /> 32/s — Built by <a href="UEL0301">Tech 3 Support Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 13:42 ‒ <img src="icons/energy.png" title="Energy" /> 500/s ‒ <img src="icons/mass.png" title="Mass" /> 26/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 45:40 ‒ <img src="icons/energy.png" title="Energy" /> 150/s ‒ <img src="icons/mass.png" title="Mass" /> 8/s — Built by <a href="SSA0001">Drone</a>
+* <img src="icons/time.png" title="Time" /> 1:08:30 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="EEL0001">Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 1:08:30 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="UEL0001">Armored Command Unit</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:
@@ -122,25 +126,24 @@ Pause/unpause current construction order" /></td>
 
 ### Weapons
 <details>
-<summary>Gauss Rifle (×2)</summary>
+<summary>Gauss Rifle</summary>
 <p>
     <table>
-        <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
         <tr>
             <td align="right"><strong>Target type:</strong></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>500 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#brnt-3blas-pproj"><code>BRNT3BLASPproj</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>500 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>500 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>1.5</td>
+            <td> <span title="0.03 km, 0.02 mi">1.5 (30 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -152,15 +155,70 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>50</td>
+            <td> <span title="1000 m, 0.62 mi">50 (1 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Min range:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
             <td>Once every 2.0s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Buffs:</strong></td>
+            <td><code>STUN</code><br /><code>STUN</code></td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>Gauss Cannon</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#brnt-3blas-pproj"><code>BRNT3BLASPproj</code></a></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>DPS estimate:</strong></td>
+            <td>500 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>500 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage radius:</strong></td>
+            <td> <span title="0.03 km, 0.02 mi">1.5 (30 m)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage instances:</strong></td>
+            <td>2 projectiles</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td> <span title="1000 m, 0.62 mi">50 (1 km)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Min range:</strong></td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 2.0s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Buffs:</strong></td>
+            <td><code>STUN</code><br /><code>STUN</code><br /><code>STUN</code></td>
         </tr>
     </table>
 </p>
@@ -176,7 +234,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>150 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>150 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
@@ -184,7 +242,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
-            <td>10 beam collisions</td>
+            <td>2 beams<br />10 beam collisions</td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -192,11 +250,11 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>50</td>
+            <td> <span title="1000 m, 0.62 mi">50 (1 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Min range:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
@@ -208,7 +266,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cost:</strong></td>
-            <td><img src="icons/energy.png" title="Energy" /> 500 (125/s for 4.0s)</td>
+            <td><img src="icons/energy.png" title="Energy" /> 500 (125/s for 4s)</td>
         </tr>
     </table>
 </p>
@@ -223,12 +281,16 @@ Pause/unpause current construction order" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface, Low-Altidude Anti-Air)</td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>300 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/TDFRiot02/TDFRiot02_proj.bp><code>TDFRiot02</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>30 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>30 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage instances:</strong></td>
+            <td>8 projectiles</td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -236,7 +298,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>35</td>
+            <td> <span title="700 m, 0.43 mi">35 (0.7 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
@@ -244,7 +306,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 0.1s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+            <td>Once every 1.0s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
         </tr>
     </table>
 </p>
@@ -258,12 +320,16 @@ Pause/unpause current construction order" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Surface)</td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><a href="Projectiles#brnt-3btr-lproj"><code>BRNT3BTRLproj</code></a></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>200 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>200 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>3</td>
+            <td> <span title="0.05 km, 0.03 mi">2.5 (50 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
@@ -275,7 +341,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>58</td>
+            <td> <span title="1200 m, 0.75 mi">60 (1.2 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing arc:</strong></td>
@@ -298,7 +364,7 @@ Pause/unpause current construction order" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
-            <td>6</td>
+            <td> <span title="0.12 km, 0.07 mi">6 (120 m)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -316,11 +382,11 @@ Pause/unpause current construction order" /></td>
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 25 kills gives: <img src="icons/health.png" title="Health" /> +5950 (+12/s)
-2. 50 kills gives: <img src="icons/health.png" title="Health" /> +11900 (+24/s)
-3. 75 kills gives: <img src="icons/health.png" title="Health" /> +17850 (+36/s)
-4. 100 kills gives: <img src="icons/health.png" title="Health" /> +23800 (+48/s)
-5. 125 kills gives: <img src="icons/health.png" title="Health" /> +29750 (+60/s)
+1. 25 kills gives: <img src="icons/health.png" title="Health" /> +2380 (+7/s)
+2. 50 kills gives: <img src="icons/health.png" title="Health" /> +4760 (+14/s)
+3. 75 kills gives: <img src="icons/health.png" title="Health" /> +7140 (+21/s)
+4. 100 kills gives: <img src="icons/health.png" title="Health" /> +9520 (+28/s)
+5. 125 kills gives: <img src="icons/health.png" title="Health" /> +11900 (+35/s)
 
 <table align="center">
 <td width="1215px">Categories : 

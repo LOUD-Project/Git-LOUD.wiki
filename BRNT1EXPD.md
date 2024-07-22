@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Mayor unit icon" src="icons/units/BRNT1EXPD_icon.png" />Mayor<br />Tech 1 Gatling Defense System
+                <img align="left" src="icons/units/BRNT1EXPD_icon.png" title="Mayor unit icon" /><img align="right" src="icons/strategicicons/icon_structure1_directfire_rest.png" title="icon_structure1_directfire" />Mayor<br />Tech 1 Gatling Defense System
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>brnt1expd</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/TotalMayhem/mods/TotalMayhem/units/BRNT1EXPD/BRNT1EXPD_unit.bp"><code>brnt1expd</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>UEF</td>
+            <td><a href="_categories.UEF">UEF</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -45,16 +45,16 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>600 (<a href="#construction">Details</a>)</td>
+            <td>660 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>26</td>
+            <td> <span title="560 m, 0.35 mi">28 (0.56 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -72,7 +72,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 1548<br /><img src="icons/mass.png" title="Mass" /> 486<br /><img src="icons/energy.png" title="Energy" /> 3861</td>
+            <td><img src="icons/health.png" title="Health" /> 1548<br /><img src="icons/mass.png" title="Mass" /> 324<br /><img src="icons/energy.png" title="Energy" /> 3861</td>
         </tr>
     </tbody>
 </table>
@@ -97,22 +97,22 @@ It is classified as a tech 1 gatling defense system unit.
 * Aquatic
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 55/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="UEL0105">Tech 1 Engineer</a>
-* <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 55/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="SEL0119">Tech 1 Field Engineer</a>
-* <img src="icons/time.png" title="Time" /> 02:00 ‒ <img src="icons/energy.png" title="Energy" /> 55/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="UEA0001">Tech 1 Engineering Drone</a>
-* <img src="icons/time.png" title="Time" /> 00:24 ‒ <img src="icons/energy.png" title="Energy" /> 275/s ‒ <img src="icons/mass.png" title="Mass" /> 25/s — Built by <a href="UEA0003">Tech 1 Engineering Drone</a>
-* <img src="icons/time.png" title="Time" /> 01:00 ‒ <img src="icons/energy.png" title="Energy" /> 110/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="UEL0208">Tech 2 Engineer</a>
-* <img src="icons/time.png" title="Time" /> 00:42 ‒ <img src="icons/energy.png" title="Energy" /> 154/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="XEL0209">Tech 2 Field Engineer</a>
-* <img src="icons/time.png" title="Time" /> 00:33 ‒ <img src="icons/energy.png" title="Energy" /> 198/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="SES0219">Tech 2 Field Engineering Ship</a>
-* <img src="icons/time.png" title="Time" /> 00:10 ‒ <img src="icons/energy.png" title="Energy" /> 660/s ‒ <img src="icons/mass.png" title="Mass" /> 60/s — Built by <a href="UEL0301">Tech 3 Support Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 00:40 ‒ <img src="icons/energy.png" title="Energy" /> 165/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="UEL0309">Tech 3 Engineer</a>
-* <img src="icons/time.png" title="Time" /> 00:33 ‒ <img src="icons/energy.png" title="Energy" /> 198/s ‒ <img src="icons/mass.png" title="Mass" /> 18/s — Built by <a href="SEL0319">Tech 3 Field Engineer</a>
-* <img src="icons/time.png" title="Time" /> 00:16 ‒ <img src="icons/energy.png" title="Energy" /> 396/s ‒ <img src="icons/mass.png" title="Mass" /> 36/s — Built by <a href="SES0319">Tech 3 Field Engineering Ship</a>
-* <img src="icons/time.png" title="Time" /> 00:12 ‒ <img src="icons/energy.png" title="Energy" /> 550/s ‒ <img src="icons/mass.png" title="Mass" /> 50/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 00:40 ‒ <img src="icons/energy.png" title="Energy" /> 165/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="SSA0001">Drone</a>
-* <img src="icons/time.png" title="Time" /> 01:00 ‒ <img src="icons/energy.png" title="Energy" /> 110/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="EEL0001">Armored Command Unit</a>
-* <img src="icons/time.png" title="Time" /> 01:00 ‒ <img src="icons/energy.png" title="Energy" /> 110/s ‒ <img src="icons/mass.png" title="Mass" /> 10/s — Built by <a href="UEL0001">Armored Command Unit</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 02:12 ‒ <img src="icons/energy.png" title="Energy" /> 50/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="UEL0105">Tech 1 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 01:50 ‒ <img src="icons/energy.png" title="Energy" /> 60/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="SEL0119">Tech 1 Field Engineer</a>
+* <img src="icons/time.png" title="Time" /> 02:12 ‒ <img src="icons/energy.png" title="Energy" /> 50/s ‒ <img src="icons/mass.png" title="Mass" /> 5/s — Built by <a href="UEA0001">Tech 1 Engineering Drone</a>
+* <img src="icons/time.png" title="Time" /> 00:26 ‒ <img src="icons/energy.png" title="Energy" /> 250/s ‒ <img src="icons/mass.png" title="Mass" /> 23/s — Built by <a href="UEA0003">Tech 1 Engineering Drone</a>
+* <img src="icons/time.png" title="Time" /> 01:06 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 9/s — Built by <a href="UEL0208">Tech 2 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 00:47 ‒ <img src="icons/energy.png" title="Energy" /> 140/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="XEL0209">Tech 2 Field Engineer</a>
+* <img src="icons/time.png" title="Time" /> 00:36 ‒ <img src="icons/energy.png" title="Energy" /> 180/s ‒ <img src="icons/mass.png" title="Mass" /> 16/s — Built by <a href="SES0219">Tech 2 Field Engineering Ship</a>
+* <img src="icons/time.png" title="Time" /> 00:11 ‒ <img src="icons/energy.png" title="Energy" /> 600/s ‒ <img src="icons/mass.png" title="Mass" /> 55/s — Built by <a href="UEL0301">Tech 3 Support Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 00:44 ‒ <img src="icons/energy.png" title="Energy" /> 150/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="UEL0309">Tech 3 Engineer</a>
+* <img src="icons/time.png" title="Time" /> 00:38 ‒ <img src="icons/energy.png" title="Energy" /> 170/s ‒ <img src="icons/mass.png" title="Mass" /> 15/s — Built by <a href="SEL0319">Tech 3 Field Engineer</a>
+* <img src="icons/time.png" title="Time" /> 00:18 ‒ <img src="icons/energy.png" title="Energy" /> 360/s ‒ <img src="icons/mass.png" title="Mass" /> 33/s — Built by <a href="SES0319">Tech 3 Field Engineering Ship</a>
+* <img src="icons/time.png" title="Time" /> 00:13 ‒ <img src="icons/energy.png" title="Energy" /> 500/s ‒ <img src="icons/mass.png" title="Mass" /> 45/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 00:44 ‒ <img src="icons/energy.png" title="Energy" /> 150/s ‒ <img src="icons/mass.png" title="Mass" /> 14/s — Built by <a href="SSA0001">Drone</a>
+* <img src="icons/time.png" title="Time" /> 01:06 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 9/s — Built by <a href="EEL0001">Armored Command Unit</a>
+* <img src="icons/time.png" title="Time" /> 01:06 ‒ <img src="icons/energy.png" title="Energy" /> 100/s ‒ <img src="icons/mass.png" title="Mass" /> 9/s — Built by <a href="UEL0001">Armored Command Unit</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:
@@ -124,21 +124,24 @@ The following orders can be issued to the unit:
 
 ### Weapons
 <details>
-<summary>Gatling Right (×2)</summary>
+<summary>Gatling Right</summary>
 <p>
     <table>
-        <tr><td align="center" colspan="2">Note: Stats are per instance of the weapon.</td></tr>
         <tr>
             <td align="right"><strong>Target type:</strong></td>
             <td><code>RULEWTT_Unit</code><error:Weapon hits high alt air and other stuff></td>
         </tr>
         <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/TDFHeavyPlasmaGatlingCannon01/TDFHeavyPlasmaGatlingCannon01_proj.bp><code>TDFHeavyPlasmaGatlingCannon01</code></td>
+        </tr>
+        <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>15 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>15 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage instances:</strong></td>
-            <td>10 projectiles</td>
+            <td>8 projectiles</td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -146,11 +149,50 @@ The following orders can be issued to the unit:
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>34</td>
+            <td> <span title="640 m, 0.40 mi">32 (0.64 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
             <td>Once every 1.0s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>Gatling Left</summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Target type:</strong></td>
+            <td><code>RULEWTT_Unit</code><error:Weapon hits high alt air and other stuff></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/TDFHeavyPlasmaGatlingCannon01/TDFHeavyPlasmaGatlingCannon01_proj.bp><code>TDFHeavyPlasmaGatlingCannon01</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage:</strong></td>
+            <td>15 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage instances:</strong></td>
+            <td>8 projectiles</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage type:</strong></td>
+            <td><code>Normal</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max range:</strong></td>
+            <td> <span title="640 m, 0.40 mi">32 (0.64 km)</span></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing arc:</strong></td>
+            <td>6°</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing cycle:</strong></td>
+            <td>Once every 0.5s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
         </tr>
     </table>
 </p>
@@ -160,11 +202,11 @@ The following orders can be issued to the unit:
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 6 kills gives: <img src="icons/health.png" title="Health" /> +172
-2. 12 kills gives: <img src="icons/health.png" title="Health" /> +344
-3. 18 kills gives: <img src="icons/health.png" title="Health" /> +516
-4. 24 kills gives: <img src="icons/health.png" title="Health" /> +688
-5. 30 kills gives: <img src="icons/health.png" title="Health" /> +860
+1. 6 kills gives: <img src="icons/health.png" title="Health" /> +68.8
+2. 12 kills gives: <img src="icons/health.png" title="Health" /> +137.6
+3. 18 kills gives: <img src="icons/health.png" title="Health" /> +206.4
+4. 24 kills gives: <img src="icons/health.png" title="Health" /> +275.2
+5. 30 kills gives: <img src="icons/health.png" title="Health" /> +344
 
 <table align="center">
 <td width="1215px">Categories : 

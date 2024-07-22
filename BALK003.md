@@ -4,7 +4,7 @@
     <thead>
         <tr>
             <th align="left" colspan="2">
-                <img align="left" title="Redeemer unit icon" src="icons/units/BALK003_icon.png" />Redeemer<br />Tech 3 Mobile Missile Anti-Air
+                <img align="left" src="icons/units/BALK003_icon.png" title="Redeemer unit icon" /><img align="right" src="icons/strategicicons/icon_land3_antiair_rest.png" title="icon_land3_antiair" />Redeemer<br />Tech 3 Mobile Missile Anti-Air
             </th>
         </tr>
     </thead>
@@ -15,11 +15,11 @@
         </tr>
         <tr>
             <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>balk003</code></td>
+            <td><a href="https://github.com/LOUD-Project/Git-LOUD/tree/master/gamedata/BlackOps/mods/BlackOpsUnleashed/units/BALK003/BALK003_unit.bp"><code>balk003</code></a></td>
         </tr>
         <tr>
             <td align="right"><strong>Faction:</strong></td>
-            <td>Aeon</td>
+            <td><a href="_categories.AEON">Aeon</a></td>
         </tr>
         <tr>
             <td align="right"><strong>Tech level:</strong></td>
@@ -45,16 +45,16 @@
         </tr>
         <tr>
             <td align="right"><strong>Build time:</strong></td>
-            <td>3200 (<a href="#construction">Details</a>)</td>
+            <td>2880 (<a href="#construction">Details</a>)</td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Vision radius:</strong></td>
-            <td>32</td>
+            <td> <span title="640 m, 0.40 mi">32 (0.64 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Water vision radius:</strong></td>
-            <td>10</td>
+            <td> <span title="0.20 km, 0.12 mi">10 (200 m)</span></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
@@ -63,7 +63,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Movement speed:</strong></td>
-            <td>3.5</td>
+            <td> <span title="252 km/h, 157 mph">3.5 (70 m/s)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Transport class:</strong></td>
@@ -85,7 +85,7 @@
 It is classified as a tech 3 mobile missile anti-air unit.
 The build description for this unit is:
 
-<blockquote>Advanced mobile anti-air unit. The Redeemer carries safely inside its covers a modified anti-air variant of the powerful Serpentine missile.</blockquote>
+<blockquote>Advanced mobile anti-air unit. The Redeemer fires a modified version of the powerful Zealot AA missile.</blockquote>
 
 <details>
 <summary>Contents</summary>
@@ -102,11 +102,11 @@ The build description for this unit is:
 * Anti-Air
 
 ### Construction
-
-* <img src="icons/time.png" title="Time" /> 00:32 ‒ <img src="icons/energy.png" title="Energy" /> 250/s ‒ <img src="icons/mass.png" title="Mass" /> 23/s — Built by <a href="UAB0301">Tech 3 Land Factory</a>
-* <img src="icons/time.png" title="Time" /> 00:20 ‒ <img src="icons/energy.png" title="Energy" /> 400/s ‒ <img src="icons/mass.png" title="Mass" /> 36/s — Built by <a href="UAB0304">Tech 3 Quantum Gateway</a>
-* <img src="icons/time.png" title="Time" /> 01:04 ‒ <img src="icons/energy.png" title="Energy" /> 125/s ‒ <img src="icons/mass.png" title="Mass" /> 11/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer</a>
-* <img src="icons/time.png" title="Time" /> 03:33 ‒ <img src="icons/energy.png" title="Energy" /> 38/s ‒ <img src="icons/mass.png" title="Mass" /> 3/s — Built by <a href="SSA0001">Drone</a>
+Build times and rate include [EvenFlow](EvenFlow).
+* <img src="icons/time.png" title="Time" /> 00:28 ‒ <img src="icons/energy.png" title="Energy" /> 278/s ‒ <img src="icons/mass.png" title="Mass" /> 25/s — Built by <a href="UAB0301">Tech 3 Land Factory</a>
+* <img src="icons/time.png" title="Time" /> 00:18 ‒ <img src="icons/energy.png" title="Energy" /> 444/s ‒ <img src="icons/mass.png" title="Mass" /> 40/s — Built by <a href="UAB0304">Tech 3 Quantum Gateway</a>
+* <img src="icons/time.png" title="Time" /> 00:57 ‒ <img src="icons/energy.png" title="Energy" /> 139/s ‒ <img src="icons/mass.png" title="Mass" /> 13/s — Built by <a href="SSL0403">Experimental Reconstruction Engineer (Technology Reclaimer)</a>
+* <img src="icons/time.png" title="Time" /> 03:12 ‒ <img src="icons/energy.png" title="Energy" /> 42/s ‒ <img src="icons/mass.png" title="Mass" /> 4/s — Built by <a href="SSA0001">Drone</a>
 
 ### Order capabilities
 The following orders can be issued to the unit:
@@ -132,16 +132,20 @@ Load into or onto another unit" /></td>
             <td><code>RULEWTT_Unit</code><br />(Anti-Air)</td>
         </tr>
         <tr>
-            <td align="right"><strong>DPS estimate:</strong></td>
-            <td>100 <span title="Note: This only counts listed stats.">(<u>?</u>)</span></td>
+            <td align="right"><strong>Projectile:</strong></td>
+            <td><error: can't find projectile: /projectiles/AAAZealotMissile02/AAAZealotMissile02_proj.bp><code>AAAZealotMissile02</code></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage:</strong></td>
-            <td>200 <span title="Note: This doesn't count additional scripted effects, such as splintering projectiles, and variable scripted damage.">(<u>?</u>)</span></td>
+            <td>200 <span title="Note: This doesn't count some scripted effects.">(<u>?</u>)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Damage radius:</strong></td>
             <td>0</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage instances:</strong></td>
+            <td>3 projectiles</td>
         </tr>
         <tr>
             <td align="right"><strong>Damage type:</strong></td>
@@ -149,11 +153,11 @@ Load into or onto another unit" /></td>
         </tr>
         <tr>
             <td align="right"><strong>Max range:</strong></td>
-            <td>44</td>
+            <td> <span title="880 m, 0.55 mi">44 (0.88 km)</span></td>
         </tr>
         <tr>
             <td align="right"><strong>Firing cycle:</strong></td>
-            <td>Once every 2.0s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
+            <td>Once every 0.5s <span title="Note: This doesn't count additional delays such as charging, reloading, and others.">(<u>?</u>)</span></td>
         </tr>
     </table>
 </p>
@@ -163,11 +167,11 @@ Load into or onto another unit" /></td>
 ### Veteran levels
 Note: Each veteran level buff replaces the previous by default; values are shown here as written.
 
-1. 10 kills gives: <img src="icons/health.png" title="Health" /> +180 (+2/s)
-2. 20 kills gives: <img src="icons/health.png" title="Health" /> +360 (+4/s)
-3. 30 kills gives: <img src="icons/health.png" title="Health" /> +540 (+6/s)
-4. 40 kills gives: <img src="icons/health.png" title="Health" /> +720 (+8/s)
-5. 50 kills gives: <img src="icons/health.png" title="Health" /> +900 (+10/s)
+1. 10 kills gives: <img src="icons/health.png" title="Health" /> +72 (+2/s)
+2. 20 kills gives: <img src="icons/health.png" title="Health" /> +144 (+4/s)
+3. 30 kills gives: <img src="icons/health.png" title="Health" /> +216 (+6/s)
+4. 40 kills gives: <img src="icons/health.png" title="Health" /> +288 (+8/s)
+5. 50 kills gives: <img src="icons/health.png" title="Health" /> +360 (+10/s)
 
 <table align="center">
 <td width="1215px">Categories : 

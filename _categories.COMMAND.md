@@ -1,4 +1,4 @@
-Units with the <code>COMMAND</code> category.
+8 units have the <code>COMMAND</code> category.
 <table>
     <tr>
         <td><a href="EAL0001"><img src="icons/units/EAL0001_icon.png" width="21px" /></a></td>

@@ -1,4 +1,4 @@
-Units with the <code>TRANSPORTATION</code> category.
+18 units have the <code>TRANSPORTATION</code> category.
 <table>
     <tr>
         <td><a href="UAA0107"><img src="icons/units/UAA0107_icon.png" width="21px" /></a></td>
@@ -94,18 +94,18 @@ Units with the <code>TRANSPORTATION</code> category.
         <td><a href="BRA0409"><img src="icons/units/BRA0409_icon.png" width="21px" /></a></td>
         <td><code>bra0409</code></td>
         <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BRA0409">Gargantuan: Assault Transport</a></td>
+        <td><a href="BRA0409">Gargantuan: Assault Transport (Transport)</a></td>
     </tr>
     <tr>
         <td><a href="SAA0306"><img src="icons/units/SAA0306_icon.png" width="21px" /></a></td>
         <td><code>saa0306</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SAA0306">Solaris: Heavy Air Transport</a></td>
+        <td><a href="SAA0306">Solaris: Experimental Air Transport (Transport)</a></td>
     </tr>
     <tr>
         <td><a href="SRL0401"><img src="icons/units/SRL0401_icon.png" width="21px" /></a></td>
         <td><code>srl0401</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
-        <td><a href="SRL0401">Abyss Crawler: Experimental Transport</a></td>
+        <td><a href="SRL0401">Abyss Crawler: Experimental Transport (Transport)</a></td>
     </tr>
 </table>
