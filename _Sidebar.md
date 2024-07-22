@@ -3,7 +3,7 @@
 
 - [Game Setup Tips](Game-setup-tips)
 - [EvenFlow](Evenflow)
-- [Integrated Storage](LOUD Integrated Storage)
+- [Integrated Storage](LOUD%20Integrated%20Storage)
 - [Structure Enhancements](Structure-enhancements)
 - [Zulan's Hotbuild](Zulan's-Hotbuild)
 
