@@ -136,7 +136,7 @@ Version 6.3 contains the following units:
         <td><a href="XSBSSG01"><img src="icons/units/XSBSSG01_icon.png" title="Experimental Squareshield" width="64px" /></a></td>
         <td><a href="XSB0305"><img src="icons/units/XSB0305_icon.png" title="Quantum Teleporter" width="64px" /></a></td>
         <td><a href="XSBSSG02"><img src="icons/units/XSBSSG02_icon.png" title="Experimental Squareshield & Storage" width="64px" /></a></td>
-        <td><a href="xSS0403"><img src="icons/units/xSS0403_icon.png" title="Experimental Medium AA Cruiser (Cruiser/Support)" width="64px" /></a></td>
+        <td><a href="XSS0403"><img src="icons/units/XSS0403_icon.png" title="Experimental Medium AA Cruiser (Cruiser/Support)" width="64px" /></a></td>
     </tr>
 </table>
 </brewwikimodunits>

@@ -2287,10 +2287,10 @@
         <td><a href="XSL0402">Unidentified Residual Energy Signature</a></td>
     </tr>
     <tr>
-        <td><a href="xSS0403"><img src="icons/units/xSS0403_icon.png" width="21px" /></a></td>
+        <td><a href="XSS0403"><img src="icons/units/XSS0403_icon.png" width="21px" /></a></td>
         <td><code>xss0403</code></td>
         <td><a href="LOUD Unit Additions"><img src="icons/mods/loud-unit-additions.png" width="21px" /></a></td>
-        <td><a href="xSS0403">Vergra: Experimental Medium AA Cruiser (Cruiser/Support)</a></td>
+        <td><a href="XSS0403">Vergra: Experimental Medium AA Cruiser (Cruiser/Support)</a></td>
     </tr>
     <tr>
         <td><a href="BAA0001"><img src="icons/units/BAA0001_icon.png" width="21px" /></a></td>

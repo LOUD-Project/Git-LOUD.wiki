@@ -1033,7 +1033,7 @@
 <summary>Seraphim</summary>
 <p>
 
-* <a href="xSS0403" title="Vergra">Experimental Medium AA Cruiser (Cruiser/Support)</a>
+* <a href="XSS0403" title="Vergra">Experimental Medium AA Cruiser (Cruiser/Support)</a>
 * <a href="XSBSSG02" title="Thanatos">Experimental Squareshield & Storage</a>
 * <a href="XSBSSG01" title="Thanatos">Experimental Squareshield</a>
 * <a href="XSB0305" title="XSB0305">Quantum Teleporter</a>
