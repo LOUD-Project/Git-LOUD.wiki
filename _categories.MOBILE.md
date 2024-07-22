@@ -1345,7 +1345,7 @@
         <td><a href="SRA0315">Xiphos: Tech 3 Interdiction Gunship</a></td>
     </tr>
     <tr>
-        <td><a href="SRL0310"><img src="icons/units/unidentified_icon.png" width="21px" /></a></td>
+        <td><a href="SRL0310"><img src="icons/units/SRL0310_icon.png" width="21px" /></a></td>
         <td><code>srl0310</code></td>
         <td><a href="BrewLAN for LOUD"><img src="icons/mods/brewlan-for-loud.png" width="21px" /></a></td>
         <td><a href="SRL0310">Othismash: Tech 3 Mobile EMP Missile Launcher</a></td>

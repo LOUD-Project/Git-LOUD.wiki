@@ -211,7 +211,7 @@ Version 6.3 contains the following units:
         <td><a href="SRL0320"><img src="icons/units/SRL0320_icon.png" title="Tech 3 Amphibious Anti-Air Defense" width="64px" /></a></td>
         <td><a href="SRL0311"><img src="icons/units/SRL0311_icon.png" title="Tech 3 Mobile Rocket Platform" width="64px" /></a></td>
         <td><a href="SRA0313"><img src="icons/units/SRA0313_icon.png" title="Tech 3 Penetration Fighter" width="64px" /></a></td>
-        <td><a href="SRL0310"><img src="icons/units/unidentified_icon.png" title="Tech 3 Mobile EMP Missile Launcher" width="64px" /></a></td>
+        <td><a href="SRL0310"><img src="icons/units/SRL0310_icon.png" title="Tech 3 Mobile EMP Missile Launcher" width="64px" /></a></td>
         <td><a href="SRL0312"><img src="icons/units/SRL0312_icon.png" title="Tech 3 Missile Tank" width="64px" /></a></td>
     </tr>
     <tr>
