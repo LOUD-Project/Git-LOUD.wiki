@@ -119,7 +119,7 @@ The build description for this unit is:
 This unit counts as `SIZE16` for adjacency effects from other structures. This theoretically means that it can be surrounded by exactly 16 structures the size of a standard tech 1 power generator, which is accurate; meaning it can get the maximum intended buff effects. 
 
 ### Balance
-This unit has the folloing blueprint merge affecting it:
+This unit has the following blueprint merge affecting it:
 <details>
 <summary>From <i>LOUD Integrated Storage</i></summary>
 <p>
