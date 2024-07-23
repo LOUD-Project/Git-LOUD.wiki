@@ -6235,6 +6235,218 @@ Upgradeable<br />Stealth Field</td>
 
 ### Seraphim
 <details>
+<summary>[Show] <a href="xsa0402">Experimental Heavy Bomber (Bomber)</a></summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xsa0402</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Air</b></td></tr>
+        <tr>
+            <td align="right"><strong>Auto Land Time</strong></td>
+            <td>3.9</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Bank Factor</strong></td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Bank Forward</strong></td>
+            <td><code>false</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Break Off<br />Distance</strong></td>
+            <td>60</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Break Off If<br />Near New Target</strong></td>
+            <td><code>true</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Break Off<br />Trigger</strong></td>
+            <td>30</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Can Fly</strong></td>
+            <td><code>true</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Combat Turn<br />Speed</strong></td>
+            <td>0.8</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Engage Distance</strong></td>
+            <td>60</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>K Lift</strong></td>
+            <td>3.6</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>K Lift Damping</strong></td>
+            <td>2.9</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>K Move</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>K Move Damping</strong></td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>K Roll</strong></td>
+            <td>1.9</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>K Roll Damping</strong></td>
+            <td>2.5</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>K Turn</strong></td>
+            <td>0.81</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>K Turn Damping</strong></td>
+            <td>1.6</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Lift Factor</strong></td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Airspeed</strong></td>
+            <td>20</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Min Airspeed</strong></td>
+            <td>18</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Predict Ahead<br />For Bomb Drop</strong></td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Random Break<br />Off Distance Mult</strong></td>
+            <td>1.2</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Start Turn<br />Distance</strong></td>
+            <td>19</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Sustained Turn<br />Threshold</strong></td>
+            <td>16</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Tight Turn<br />Multiplier</strong></td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Turn Speed</strong></td>
+            <td>0.69</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Winged</strong></td>
+            <td><code>true</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Physics</b></td></tr>
+        <tr>
+            <td align="right"><strong>Attack<br />Elevation</strong></td>
+            <td>21</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Back Up<br />Distance</strong></td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Elevation</strong></td>
+            <td>27.5</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Weapon 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Attack Ground<br />Tries</strong></td>
+            <td>2</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Auto Initiate<br />Attack Command</strong></td>
+            <td><code>true</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Ballistic Arc</strong></td>
+            <td>RULEUBA_None</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Bomb Drop<br />Threshold</strong></td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage</strong></td>
+            <td>12000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage Friendly</strong></td>
+            <td><code>true</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage Radius</strong></td>
+            <td>14</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Damage Type</strong></td>
+            <td>Normal</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Display Name</strong></td>
+            <td>Ohwalli Strategic Bomb</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Effective<br />Radius</strong></td>
+            <td>48</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Energy Drain<br />Per Second</strong></td>
+            <td>2100</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Energy Required</strong></td>
+            <td>37800</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing<br />Randomness</strong></td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Firing<br />Tolerance</strong></td>
+            <td>0.9</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Max Radius</strong></td>
+            <td>60</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Muzzle Velocity</strong></td>
+            <td>0</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Need To Compute<br />Bomb Drop</strong></td>
+            <td><code>true</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slaved To Body<br />Arc Range</strong></td>
+            <td>14</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Tracking Radius</strong></td>
+            <td>1</td>
+        </tr>
+    </table>
+</p>
+</details>
+<details>
 <summary>[Show] <a href="xsb0302">Tech 3 Air Factory</a></summary>
 <p>
     <table>
