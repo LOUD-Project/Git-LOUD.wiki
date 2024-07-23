@@ -1,4 +1,4 @@
-17 units have the <code>AIRSTAGINGPLATFORM</code> category.
+16 units have the <code>AIRSTAGINGPLATFORM</code> category.
 <table>
     <tr>
         <td><a href="SAB5104"><img src="icons/units/SAB5104_icon.png" width="21px" /></a></td>
@@ -95,11 +95,5 @@
         <td><code>ues0401</code></td>
         <td><a href="LOUD"><img src="icons/mods/loud.png" width="21px" /></a></td>
         <td><a href="UES0401">Atlantis: Experimental Aircraft Carrier (Support)</a></td>
-    </tr>
-    <tr>
-        <td><a href="BEB0001"><img src="icons/units/BEB0001_icon.png" width="21px" /></a></td>
-        <td><code>beb0001</code></td>
-        <td><a href="BlackOps Unleashed Units for LOUD"><img src="icons/mods/blackops-unleashed-units-for-loud.png" width="21px" /></a></td>
-        <td><a href="BEB0001">Citadel II Airpad</a></td>
     </tr>
 </table>

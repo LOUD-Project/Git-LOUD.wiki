@@ -650,13 +650,6 @@
 * <a href="BSA0004" title="BSA0004">Attack Drone</a>
 </p>
 </details>
-<details>
-<summary>Other</summary>
-<p>
-
-* <a href="BEB0001" title="BEB0001">Citadel II Airpad</a>
-</p>
-</details>
 
 </td>
 </tr>

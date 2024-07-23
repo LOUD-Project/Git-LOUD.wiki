@@ -40,12 +40,8 @@
             <td>31</td>
         </tr>
         <tr>
-            <td align="right"><strong>Other:</strong></td>
-            <td>1</td>
-        </tr>
-        <tr>
             <td align="right"><strong>Total:</strong></td>
-            <td>87</td>
+            <td>86</td>
         </tr>
     </tbody>
 </table>
@@ -66,7 +62,6 @@
     * – <a href="#aeon">Aeon</a>
     * – <a href="#cybran">Cybran</a>
     * – <a href="#seraphim">Seraphim</a>
-    * – <a href="#other">Other</a>
 </details>
 </brewwikitoc>
 </brewwikileadtext>
@@ -223,14 +218,6 @@ Version 6.3 contains the following units:
     <tr>
         <td></td>
         <td><a href="BSA0004"><img src="icons/units/BSA0004_icon.png" title="Attack Drone" width="64px" /></a></td>
-    </tr>
-</table>
-
-### Other
-<table>
-    <tr>
-        <td></td>
-        <td><a href="BEB0001"><img src="icons/units/BEB0001_icon.png" title="Citadel II Airpad" width="64px" /></a></td>
     </tr>
 </table>
 </brewwikimodunits>
