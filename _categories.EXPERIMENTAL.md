@@ -544,7 +544,7 @@
         <td><a href="WEL0401"><img src="icons/units/WEL0401_icon.png" width="21px" /></a></td>
         <td><code>wel0401</code></td>
         <td><a href="Wyvern Battle Pack for LOUD"><img src="icons/mods/wyvern-battle-pack-for-loud.png" width="21px" /></a></td>
-        <td><a href="WEL0401">Wyvern: Experimental Assault Artillery Platform (Artillery)</a></td>
+        <td><a href="WEL0401">Littleman: Experimental Assault Artillery Platform (Artillery)</a></td>
     </tr>
     <tr>
         <td><a href="WEL0405"><img src="icons/units/WEL0405_icon.png" width="21px" /></a></td>

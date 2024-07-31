@@ -1258,7 +1258,7 @@
 <summary>UEF</summary>
 <p>
 
-* <a href="WEL0401" title="Wyvern">Experimental Assault Artillery Platform (Artillery)</a>
+* <a href="WEL0401" title="Littleman">Experimental Assault Artillery Platform (Artillery)</a>
 * <a href="WEL4404" title="Star Adder">Experimental Medium Assault Mech (Raider)</a>
 * <a href="WEL0416" title="Dragonite">Experimental Regenerative Ultra Heavy Assault Mech (Brawler)</a>
 * <a href="WEB0404" title="Turtle">Naval Defense Firestation</a>

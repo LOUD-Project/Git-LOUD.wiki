@@ -28,7 +28,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 44000 (+15/s)</td>
+            <td><img src="icons/health.png" title="Health" /> 42500 (+15/s)</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -100,7 +100,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 22000<br /><img src="icons/mass.png" title="Mass" /> 10875<br /><img src="icons/energy.png" title="Energy" /> 41250</td>
+            <td><img src="icons/health.png" title="Health" /> 21250<br /><img src="icons/mass.png" title="Mass" /> 10875<br /><img src="icons/energy.png" title="Energy" /> 41250</td>
         </tr>
     </tbody>
 </table>
