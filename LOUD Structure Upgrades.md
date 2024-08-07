@@ -666,6 +666,74 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><b>Enhancements</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Armor<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>2000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>300</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Armor</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Armor Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>RCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>UEB2304</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>UEB2304</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Regen<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>5000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>150</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Regen</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Regen Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>UEB2304</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>UEB2304</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><b>InstallT 2<br />Radar</b></td></tr>
         <tr>
             <td align="right"><strong>Build Cost<br />Energy</strong></td>
@@ -693,7 +761,7 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
         </tr>
         <tr>
             <td align="right"><strong>Slot</strong></td>
-            <td>LCH</td>
+            <td>Command</td>
         </tr>
         <tr>
             <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
@@ -704,6 +772,11 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
             <td><code>UEB2304</code></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Sequence</strong></td>
+            <td>
+InstallArmorPackage1<br />InstallRegenPackage1</td>
+        </tr>
         <tr><td align="center" colspan="2"><b>Slots</b></td></tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><b>Intel</b></td></tr>
@@ -719,6 +792,98 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
             <td align="right"><strong>Reactivate Time</strong></td>
             <td>5</td>
         </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] <a href="ueb3304">Tech 3 Heavy AA Flak Artillery</a></summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>ueb3304</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Economy</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Rate</strong></td>
+            <td>15</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Enhancements</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Armor<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>2200</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>350</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Armor</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Armor Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>RCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>UEB2204</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>UEB2204</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Regen<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>5000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>175</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Regen</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Regen Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>UEB2204</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>UEB2204</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Sequence</strong></td>
+            <td>
+InstallArmorPackage1<br />InstallRegenPackage1</td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Slots</b></td></tr>
     </table>
 </p>
 </details>
@@ -2705,6 +2870,74 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><b>Enhancements</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Armor<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>2000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>300</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Armor</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Armor Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>RCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>UAB2304</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>UAB2304</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Regen<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>5000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>150</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Regen</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Regen Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>UAB2304</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>UAB2304</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><b>InstallT 2<br />Radar</b></td></tr>
         <tr>
             <td align="right"><strong>Build Cost<br />Energy</strong></td>
@@ -2732,7 +2965,7 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
         </tr>
         <tr>
             <td align="right"><strong>Slot</strong></td>
-            <td>LCH</td>
+            <td>Command</td>
         </tr>
         <tr>
             <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
@@ -2743,6 +2976,11 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
             <td><code>UAB2304</code></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Sequence</strong></td>
+            <td>
+InstallArmorPackage1<br />InstallRegenPackage1</td>
+        </tr>
         <tr><td align="center" colspan="2"><b>Slots</b></td></tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><b>Intel</b></td></tr>
@@ -2758,6 +2996,98 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
             <td align="right"><strong>Reactivate Time</strong></td>
             <td>5</td>
         </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] <a href="uab3304">Tech 3 Heavy AA Flak Battery</a></summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>uab3304</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Economy</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Rate</strong></td>
+            <td>15</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Enhancements</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Armor<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>2200</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>350</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Armor</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Armor Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>RCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>UAB2204</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>UAB2204</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Regen<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>5000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>175</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Regen</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Regen Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>UAB2204</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>UAB2204</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Sequence</strong></td>
+            <td>
+InstallArmorPackage1<br />InstallRegenPackage1</td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Slots</b></td></tr>
     </table>
 </p>
 </details>
@@ -4822,6 +5152,74 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><b>Enhancements</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Armor<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>2000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>300</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Armor</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Armor Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>RCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>URB2304</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>URB2304</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Regen<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>5000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>150</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Regen</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Regen Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>URB2304</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>URB2304</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><b>InstallT 2<br />Radar</b></td></tr>
         <tr>
             <td align="right"><strong>Build Cost<br />Energy</strong></td>
@@ -4849,7 +5247,7 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
         </tr>
         <tr>
             <td align="right"><strong>Slot</strong></td>
-            <td>LCH</td>
+            <td>Command</td>
         </tr>
         <tr>
             <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
@@ -4860,6 +5258,11 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
             <td><code>URB2304</code></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Sequence</strong></td>
+            <td>
+InstallArmorPackage1<br />InstallRegenPackage1</td>
+        </tr>
         <tr><td align="center" colspan="2"><b>Slots</b></td></tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><b>Intel</b></td></tr>
@@ -4875,6 +5278,98 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
             <td align="right"><strong>Reactivate Time</strong></td>
             <td>5</td>
         </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] <a href="urb3304">Tech 3 Heavy AA Flak Artillery</a></summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>urb3304</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Economy</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Rate</strong></td>
+            <td>15</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Enhancements</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Armor<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>2200</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>350</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Armor</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Armor Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>RCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>URB2204</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>URB2204</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Regen<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>5000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>175</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Regen</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Regen Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>URB2204</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>URB2204</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Sequence</strong></td>
+            <td>
+InstallArmorPackage1<br />InstallRegenPackage1</td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Slots</b></td></tr>
     </table>
 </p>
 </details>
@@ -6999,6 +7494,74 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><b>Enhancements</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Armor<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>2000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>300</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Armor</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Armor Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>RCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>XSB2304</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>XSB2304</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Regen<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>5000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>150</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Regen</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Regen Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>XSB2304</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>XSB2304</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><b>InstallT 2<br />Radar</b></td></tr>
         <tr>
             <td align="right"><strong>Build Cost<br />Energy</strong></td>
@@ -7026,7 +7589,7 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
         </tr>
         <tr>
             <td align="right"><strong>Slot</strong></td>
-            <td>LCH</td>
+            <td>Command</td>
         </tr>
         <tr>
             <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
@@ -7037,6 +7600,11 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
             <td><code>XSB2304</code></td>
         </tr>
         <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Sequence</strong></td>
+            <td>
+InstallArmorPackage1<br />InstallRegenPackage1</td>
+        </tr>
         <tr><td align="center" colspan="2"><b>Slots</b></td></tr>
         <tr><td align="center" colspan="2"></td></tr>
         <tr><td align="center" colspan="2"><b>Intel</b></td></tr>
@@ -7052,6 +7620,98 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
             <td align="right"><strong>Reactivate Time</strong></td>
             <td>5</td>
         </tr>
+    </table>
+</p>
+</details>
+<details>
+<summary>[Show] <a href="xsb3304">Tech 3 Heavy AA Flak Artillery</a></summary>
+<p>
+    <table>
+        <tr>
+            <td align="right"><strong>Unit ID:</strong></td>
+            <td><code>xsb3304</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Economy</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Rate</strong></td>
+            <td>15</td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Enhancements</b></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Armor<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>2200</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>350</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Armor</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Armor Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>RCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>XSB2204</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>XSB2204</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr><td align="center" colspan="2"><b>Install Regen<br />Package 1</b></td></tr>
+        <tr>
+            <td align="right"><strong>Build Cost<br />Energy</strong></td>
+            <td>5000</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Cost Mass</strong></td>
+            <td>175</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Build Time</strong></td>
+            <td>600</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Icon</strong></td>
+            <td>Regen</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Name</strong></td>
+            <td>Regen Package 1</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Slot</strong></td>
+            <td>LCH</td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Effect<br />Bones</strong></td>
+            <td><code>XSB2204</code></td>
+        </tr>
+        <tr>
+            <td align="right"><strong>Upgrade Unit<br />Ambient Bones</strong></td>
+            <td><code>XSB2204</code></td>
+        </tr>
+        <tr><td align="center" colspan="2"></td></tr>
+        <tr>
+            <td align="right"><strong>Sequence</strong></td>
+            <td>
+InstallArmorPackage1<br />InstallRegenPackage1</td>
+        </tr>
+        <tr><td align="center" colspan="2"><b>Slots</b></td></tr>
     </table>
 </p>
 </details>
@@ -8116,27 +8776,6 @@ ImprovedMateriels<br />AdvancedMateriels<br />InstallFactoryShield<br />Improved
         <tr>
             <td align="right"><strong>Sonar Radius</strong></td>
             <td>1</td>
-        </tr>
-    </table>
-</p>
-</details>
-<details>
-<summary>[Show] <a href="sss0306">Tech 3 Torpedo Launcher</a></summary>
-<p>
-    <table>
-        <tr>
-            <td align="right"><strong>Unit ID:</strong></td>
-            <td><code>sss0306</code></td>
-        </tr>
-        <tr><td align="center" colspan="2"><b>Physics</b></td></tr>
-        <tr><td align="center" colspan="2"><b>Build On Layer<br />Caps</b></td></tr>
-        <tr>
-            <td align="right"><strong>LAYER Land</strong></td>
-            <td><code>true</code></td>
-        </tr>
-        <tr>
-            <td align="right"><strong>LAYER Water</strong></td>
-            <td><code>true</code></td>
         </tr>
     </table>
 </p>

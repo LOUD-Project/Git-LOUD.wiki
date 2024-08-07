@@ -29,7 +29,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Health:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 1200 (+2/s)</td>
+            <td><img src="icons/health.png" title="Health" /> 800 (+2/s)</td>
         </tr>
         <tr>
             <td align="right"><strong>Armour:</strong></td>
@@ -37,7 +37,7 @@
         </tr>
         <tr>
             <td align="right"><strong>Shield health:</strong></td>
-            <td><img src="icons/shield.png" title="Shield" /> 17500 (+136/s)</td>
+            <td><img src="icons/shield.png" title="Shield" /> 17500 (+137/s)</td>
         </tr>
         <tr>
             <td align="right"><strong>Shield radius:</strong></td>
@@ -89,7 +89,7 @@
         <tr><td align="center" colspan="2"></td></tr>
         <tr>
             <td align="right"><strong>Wreckage:</strong></td>
-            <td><img src="icons/health.png" title="Health" /> 1080</td>
+            <td><img src="icons/health.png" title="Health" /> 720</td>
         </tr>
     </tbody>
 </table>
