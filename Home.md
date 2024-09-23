@@ -53,7 +53,7 @@ Here are the most important points;
 - Includes specifically tailored versions of many popular mods (Black Ops, Total Mayhem, etc.) optimized for use with the LOUD Project.
 - Not a MOD but a complete replacement/re-write of the core code.
 
-More than 5 years ago, I had grown tired of Supreme Commander: Forged Alliance. While I loved the concept, and much of the execution, the game had serious shortcomings. While it offered grand scale and massive battles, the reality was that the performance just wasn't there to really enjoy those kind of games. The AI was weak, and didn't offer much of a challenge, even with huge bonuses. Certain design choices were questionable, often resulting in 'sure-win' tactics, and while it was clear that there was enormous vision on the part of the developers, there were unfinished and barely-implemented ideas all around.
+More than 9 years ago, I had grown tired of Supreme Commander: Forged Alliance. While I loved the concept, and much of the execution, the game had serious shortcomings. While it offered grand scale and massive battles, the reality was that the performance just wasn't there to really enjoy those kind of games. The AI was weak, and didn't offer much of a challenge, even with huge bonuses. Certain design choices were questionable, often resulting in 'sure-win' tactics, and while it was clear that there was enormous vision on the part of the developers, there were unfinished and barely-implemented ideas all around.
 
 The strength of the modding community has kept this title vibrant since then, but a good number of the issues I've mentioned were never addressed and it was clear that there was an opportunity to do something about those problems and benefit the community while doing it.
 
